@@ -312,3 +312,6 @@ body.beta-open{overflow:hidden}
 .testflight-badge{cursor:pointer;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
 .testflight-badge:hover{transform:translateY(-2px);box-shadow:0 5px 14px rgba(0,0,0,.2)}
 .testflight-badge:focus-visible{outline:3px solid #ff9800;outline-offset:3px}
+
+/* Clear platform eligibility on the Early Access registration popup. */
+.pop-platform-notice{max-width:570px;margin:12px auto 14px;padding:10px 14px;border-radius:14px;background:#fff1d5;border:1px solid #f6d899;color:#774915;font-size:clamp(13px,2.7vw,15px);font-weight:700;line-height:1.5;text-align:center}
