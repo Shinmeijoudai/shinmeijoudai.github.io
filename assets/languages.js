@@ -487,6 +487,21 @@ const translations = {
     "th": "ลงทะเบียนเลย",
     "zh-CN": "立即报名"
   },
+  "Limited iOS beta": {
+    "es": "Beta iOS limitada",
+    "th": "ทดสอบ iOS จำนวนจำกัด",
+    "zh-CN": "iOS 限量测试"
+  },
+  "TestFlight": {
+    "es": "TestFlight",
+    "th": "TestFlight",
+    "zh-CN": "TestFlight"
+  },
+  "Ages 3–7 · Android & iOS beta": {
+    "es": "3–7 años · Android y beta iOS",
+    "th": "วัย 3–7 ปี · Android และ iOS เบต้า",
+    "zh-CN": "3–7岁 · Android 与 iOS 测试版"
+  },
   "Coming soon on the": {
     "es": "Próximamente en",
     "th": "เร็ว ๆ นี้บน",
