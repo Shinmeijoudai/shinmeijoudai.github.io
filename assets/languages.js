@@ -488,9 +488,9 @@ const translations = {
     "zh-CN": "立即报名"
   },
   "iOS Early Access": {
-    "es": "Beta iOS limitada",
-    "th": "ทดสอบ iOS จำนวนจำกัด",
-    "zh-CN": "iOS 限量测试"
+    "es": "Acceso anticipado iOS",
+    "th": "เปิดให้เล่น iOS ก่อนใคร",
+    "zh-CN": "iOS 抢先体验"
   },
   "TestFlight": {
     "es": "TestFlight",
@@ -498,9 +498,9 @@ const translations = {
     "zh-CN": "TestFlight"
   },
   "Ages 3–7 · Android & iOS Early Access": {
-    "es": "3–7 años · Android y beta iOS",
-    "th": "วัย 3–7 ปี · Android และ iOS เบต้า",
-    "zh-CN": "3–7岁 · Android 与 iOS 测试版"
+    "es": "3–7 años · Android y acceso anticipado iOS",
+    "th": "วัย 3–7 ปี · Android และ iOS Early Access",
+    "zh-CN": "3–7岁 · Android 与 iOS 抢先体验"
   },
   "Coming soon on the": {
     "es": "Próximamente en",
