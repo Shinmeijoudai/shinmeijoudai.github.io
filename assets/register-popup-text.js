@@ -1,6 +1,7 @@
 /* Registration pop-up text in four languages. Form wording is copied from the registration site (momo-kids-lab-register.pages.dev) so parents agree to the same statements. */
 window.MOMO_POPUP_TEXT = {
  "en": {
+   "pop.platformNotice": "Android registration only. Using iPhone or iPad? Please close this pop-up and join through the iOS TestFlight links on our game pages.",
   "form.title": "Register for game links",
   "form.intro": "Registration is free and takes about a minute. Please don’t enter your child’s name, birth date or email address.",
   "form.required": "Fields marked * are required.",
@@ -64,6 +65,7 @@ window.MOMO_POPUP_TEXT = {
   "pop.note": "Register your interest.\nSelection isn't guaranteed.\nSelected testers receive a code and\ntesting instructions by email."
  },
  "es": {
+   "pop.platformNotice": "Registro solo para Android. ¿Usas iPhone o iPad? Cierra esta ventana y únete mediante los enlaces de TestFlight en nuestras páginas de juegos.",
   "form.title": "Regístrate para recibir los enlaces",
   "form.intro": "El registro es gratuito y toma aproximadamente un minuto. Por favor, no escribas el nombre, la fecha de nacimiento ni el correo de tu hijo o hija.",
   "form.required": "Los campos marcados con * son obligatorios.",
@@ -127,6 +129,7 @@ window.MOMO_POPUP_TEXT = {
   "pop.note": "La inscripción es gratuita y no garantiza un código. Enviaremos por correo el código y las instrucciones a quienes sean seleccionados."
  },
  "th": {
+   "pop.platformNotice": "แบบฟอร์มนี้สำหรับ Android เท่านั้น หากใช้ iPhone หรือ iPad กรุณาปิดหน้าต่างนี้ แล้วสมัครผ่านลิงก์ TestFlight ในหน้าเกมได้เลยค่ะ",
   "form.title": "ลงทะเบียนเพื่อรับลิงก์เกม",
   "form.intro": "ลงทะเบียนฟรีและใช้เวลาประมาณหนึ่งนาที โปรดอย่ากรอกชื่อ วันเกิด หรืออีเมลของบุตรหลาน",
   "form.required": "ช่องที่มีเครื่องหมาย * จำเป็นต้องกรอก",
@@ -190,6 +193,7 @@ window.MOMO_POPUP_TEXT = {
   "pop.note": "ลงทะเบียนได้ฟรี ผู้ที่ได้รับเลือกจะได้รับโค้ดและวิธีเข้าร่วมทดสอบทางอีเมล"
  },
  "zh-CN": {
+   "pop.platformNotice": "此报名仅适用于 Android。使用 iPhone 或 iPad？请关闭弹窗，通过游戏页面上的 TestFlight 链接加入 iOS 测试。",
   "form.title": "报名获取游戏链接",
   "form.intro": "报名免费，约需一分钟。请勿填写孩子的姓名、出生日期或电子邮箱。",
   "form.required": "标有 * 的为必填项。",
