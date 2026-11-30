@@ -16,43 +16,6 @@
 <link rel="preload" as="image" href="assets/img/hero.webp">
 <link rel="stylesheet" href="assets/site.css?v=20261129-android-notice">
 <link rel="stylesheet" href="assets/immersive.css?v=20261126-immersive">
-<style>
-.hero-story-duo{--momo-w:clamp(120px,22vw,285px);position:absolute;inset:auto 7% 4% auto;z-index:3;display:flex;align-items:flex-end;pointer-events:none}
-.hero-story-duo .sprite-bibi{animation:story-bob 4s ease-in-out infinite}
-.hero.fx-paused .hero-story-duo .sprite-bibi{animation-play-state:paused}
-@keyframes story-bob{50%{translate:0 -9px}}
-.hero .hero-copy-inner{position:relative;z-index:4}
-.hero-copy-inner h1{width:fit-content;padding:.2em .45em;border:2px solid #f8db9e;border-radius:14px;color:#fff7da;background:linear-gradient(170deg,#9c5735,#603322);box-shadow:0 4px 0 #492719,0 9px 20px #301b4440}
-@media(max-width:720px){.hero-copy-inner h1{margin-inline:auto}}
-.story-tabs{display:flex;justify-content:center;gap:12px;margin:24px auto;flex-wrap:wrap}
-.story-tabs[hidden]{display:none}.story-tabs button{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:14px;border:2px solid #ddcceb;background:#fff;color:#442753;font:inherit;font-weight:700;cursor:pointer}
-.story-tabs img{width:42px;height:42px;object-fit:contain}
-.story-tabs button[aria-pressed=true]{border-color:#744a9d;background:#f4eaff}
-.story-tabs button:focus-visible{outline:3px solid #744a9d;outline-offset:3px}
-.game-grid [hidden]{display:none!important}
-.game-grid.story-enabled .story-feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
-.story-feature .card-media{position:relative;overflow:hidden}
-.story-feature .card-media>img{height:100%;width:100%;object-fit:cover}
-.story-effects{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
-.story-effects span{position:absolute;display:grid;place-items:center;width:clamp(34px,6vw,62px);aspect-ratio:1;border-radius:30%;color:#4a2665;background:#ffefad;border:2px solid #fff9df;font-size:clamp(18px,4vw,32px);font-weight:900;box-shadow:0 5px 14px #30214944}
-.story-effects span:nth-child(1){left:12%;top:23%;--sx:-65px;--sy:-25px}
-.story-effects span:nth-child(2){right:12%;top:36%;--sx:65px;--sy:-28px;background:#d9f7ff}
-.story-effects span:nth-child(3){left:27%;bottom:13%;--sx:-30px;--sy:65px;background:#f8d9ff}
-.story-feature.is-entering .card-media>img{animation:story-scene 700ms ease-out both}
-.story-feature.is-entering .story-effects span{animation:story-piece 750ms cubic-bezier(.2,.7,.3,1) both}
-.story-feature.is-entering .story-effects span:nth-child(2){animation-delay:100ms}
-.story-feature.is-entering .story-effects span:nth-child(3){animation-delay:180ms}
-.story-puzzle-logo{inset:auto 7% 8% auto;width:clamp(110px,17vw,200px);aspect-ratio:1;filter:drop-shadow(0 4px 9px #301b4b60)}
-.story-puzzle-logo span:nth-child(n){inset:0;width:100%;height:100%;border:0;border-radius:0;box-shadow:none;background:url('assets/img/puzzle-world-logo.webp') center/contain no-repeat}
-.story-puzzle-logo span:nth-child(1){clip-path:polygon(0 0,50% 0,50% 34%,58% 34%,58% 50%,0 50%);--sx:-60px;--sy:-40px}
-.story-puzzle-logo span:nth-child(2){clip-path:polygon(50% 0,100% 0,100% 50%,58% 50%,58% 34%,50% 34%);--sx:65px;--sy:-30px}
-.story-puzzle-logo span:nth-child(3){clip-path:polygon(0 50%,50% 50%,50% 70%,42% 70%,42% 100%,0 100%);--sx:-40px;--sy:35px}
-.story-puzzle-logo span:nth-child(4){clip-path:polygon(50% 50%,100% 50%,100% 100%,42% 100%,42% 70%,50% 70%);--sx:55px;--sy:55px;animation-delay:140ms}
-@keyframes story-scene{from{opacity:.65;transform:scale(1.06)}}
-@keyframes story-piece{from{opacity:0;transform:translate(var(--sx),var(--sy)) rotate(-14deg) scale(.65)}}
-@media(max-width:720px){.hero-story-duo{--momo-w:clamp(86px,25vw,145px);inset:auto 3% 2% auto}.game-grid.story-enabled .story-feature{grid-template-columns:1fr}.story-tabs button{font-size:.88rem}}
-@media(prefers-reduced-motion:reduce){.hero-story-duo .sprite-bibi,.story-feature.is-entering .card-media>img,.story-feature.is-entering .story-effects span{animation:none}}
-</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -89,10 +52,6 @@
     </select></label>
   </nav>
 
-  <div class="hero-story-duo" aria-hidden="true">
-    <div class="sprite sprite-momo" data-sprite="momo"><img class="on" src="assets/img/sprites/momo-idle.webp" width="360" height="638" alt="" decoding="async"></div>
-    <div class="sprite sprite-bibi" data-sprite="bibi"><img class="on" src="assets/img/sprites/bibi-idle.webp" width="260" height="348" alt="" decoding="async"></div>
-  </div>
   <div class="hero-copy">
     <div class="hero-copy-inner">
       <span class="pill">
@@ -137,16 +96,10 @@
       <p class="lead">Each Momo game focuses on one kind of learning, so kids can grow one skill at a time.</p>
     </div>
 
-    <div class="story-tabs" hidden>
-      <button type="button" aria-controls="story-math" aria-pressed="true"><img src="assets/img/math-island-logo.webp" alt="" width="42" height="42">Momo Math Island</button>
-      <button type="button" aria-controls="story-puzzle" aria-pressed="false"><img src="assets/img/puzzle-world-logo.webp" alt="" width="42" height="42">Momo Puzzle World</button>
-    </div>
-
     <div class="grid-2 game-grid">
-      <article class="card story-feature" id="story-math">
+      <article class="card">
         <div class="card-media">
           <img src="assets/img/act-add.webp" alt="Momo and her buddy ride a friendly green dragon past floating islands with apples and plus signs" loading="lazy" width="768" height="512">
-          <div class="story-effects" aria-hidden="true"><span>1</span><span>+</span><span>3</span></div>
           <span class="badge">Registration open</span>
         </div>
         <div class="card-body">
@@ -157,10 +110,9 @@
         </div>
       </article>
 
-      <article class="card story-feature" id="story-puzzle">
+      <article class="card">
         <div class="card-media">
           <img src="assets/img/act-count.webp" alt="Momo sits in a sunny forest with her buddy, stacking colorful shape blocks" loading="lazy" width="768" height="512">
-          <div class="story-effects story-puzzle-logo" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
           <span class="badge">Registration open</span>
         </div>
         <div class="card-body">
@@ -437,41 +389,6 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
 })();
 </script>
 <script src="assets/site-music.js?v=20261126-quieter" defer></script>
-<script>
-(() => {
-  const tabs = document.querySelector('.story-tabs');
-  const buttons = [...tabs.querySelectorAll('button')];
-  const cards = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
-  const show = (index, animate) => {
-    buttons.forEach((button, i) => {
-      button.setAttribute('aria-pressed', String(i === index));
-      cards[i].hidden = i !== index;
-      cards[i].classList.remove('is-entering');
-    });
-    if (animate) cards[index].classList.add('is-entering');
-  };
-  tabs.parentElement.querySelector('.game-grid').classList.add('story-enabled');
-  tabs.hidden = false;
-  show(0, false);
-  buttons.forEach((button, i) => button.addEventListener('click', () => {
-    if (button.getAttribute('aria-pressed') === 'false') show(i, true);
-  }));
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      const visible = cards.find(card => !card.hidden);
-      visible.classList.add('is-entering');
-    }, { threshold: .18 });
-    observer.observe(tabs);
-  }
-  window.addEventListener('load', () => {
-    if (document.querySelector('.hero').getBoundingClientRect().bottom > 0) {
-      window.MomoSprites?.act(document.querySelector('.hero-story-duo'), 'wave');
-    }
-  }, { once: true });
-})();
-</script>
 </body>
 </html>
 
