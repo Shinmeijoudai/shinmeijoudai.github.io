@@ -477,31 +477,9 @@ const translations = {
     "th": "© 2026 Momo Kids Lab สงวนลิขสิทธิ์",
     "zh-CN": "© 2026 Momo Kids Lab。保留所有权利。"
   },
-  "Registration open": {
-    "es": "Inscripciones abiertas",
-    "th": "เปิดลงทะเบียนแล้ว",
-    "zh-CN": "现已开放报名"
-  },
-  "Register now": {
-    "es": "Regístrate ahora",
-    "th": "ลงทะเบียนเลย",
-    "zh-CN": "立即报名"
-  },
-  "iOS Early Access": {
-    "es": "Acceso anticipado iOS",
-    "th": "เปิดให้เล่น iOS ก่อนใคร",
-    "zh-CN": "iOS 抢先体验"
-  },
-  "TestFlight": {
-    "es": "TestFlight",
-    "th": "TestFlight",
-    "zh-CN": "TestFlight"
-  },
-  "Ages 3–7 · Android & iOS Early Access": {
-    "es": "3–7 años · Android y acceso anticipado iOS",
-    "th": "วัย 3–7 ปี · Android และ iOS Early Access",
-    "zh-CN": "3–7岁 · Android 与 iOS 抢先体验"
-  },
+  "Get the game": {"es":"Ver el juego","th":"ดูเกม","zh-CN":"查看游戏"},
+  "TestFlight": {"es":"TestFlight","th":"TestFlight","zh-CN":"TestFlight"},
+  "Ages 3–7 · Android & iOS": {"es":"3–7 años · Android e iOS","th":"วัย 3–7 ปี · Android และ iOS","zh-CN":"3–7岁 · Android 与 iOS"},
   "Coming soon on the": {
     "es": "Próximamente en",
     "th": "เร็ว ๆ นี้บน",
