@@ -319,3 +319,10 @@ body.beta-open{overflow:hidden}
 /* Region-specific IARC rating displayed with the rated game, not as a site-wide claim. */
 .game-rating{display:flex;align-items:center;margin-top:12px;padding:2px 0}
 .game-rating img{display:block;width:40px;height:60px;object-fit:contain;background:#fff}
+
+/* Footer: place Puzzle World ESRB rating at the right, beneath Contact. */
+.footer .footer-bottom{flex:0 0 100%;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-top:1px solid #1E4A75;padding-top:20px}
+.footer .footer-bottom small{flex:1 1 auto;min-width:0;border:0;padding:0;margin:0;font-size:14px;line-height:1.6}
+.footer .footer-esrb{flex:0 0 auto;display:flex;align-items:flex-end;justify-content:flex-end;min-width:40px}
+.footer .footer-esrb img{display:block;width:40px;height:60px;object-fit:contain;background:#fff}
+@media(max-width:480px){.footer .footer-bottom{gap:14px}.footer .footer-esrb img{width:36px;height:54px}}
