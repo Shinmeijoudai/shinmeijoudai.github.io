@@ -43,7 +43,7 @@
       <a href="#parents">For Parents</a>
       <a href="#contact">Contact</a>
     </div>
-    <a class="btn btn-sun" href="#games">Play with Momo</a>
+    <button class="btn btn-sun" type="button" data-open-news>Register</button>
     <label class="language-picker"><span aria-hidden="true">🌐</span><select id="site-language" aria-label="Choose language">
       <option value="en" lang="en">English</option>
       <option value="es" lang="es">Español</option>
@@ -298,8 +298,33 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
   placeBubble();
 })();
 </script>
-<script src="/assets/languages.js?v=20261202-click-fix2" defer></script>
+<script src="/assets/languages.js?v=20261202-register" defer></script>
 <script src="assets/site-music.js?v=20261202-volume-resume" defer></script>
+<dialog class="pop-dialog" id="news-dialog" aria-labelledby="news-title">
+<div class="pop-card">
+<button class="pop-close" type="button" data-news-close aria-label="Close">×</button>
+<div class="pop-hero" aria-hidden="true"><span class="pop-glow"></span><div class="duo" data-duo="pop"><span class="duo-ground"></span><div class="sprite sprite-momo" data-sprite="momo"><img src="assets/img/sprites/momo-idle.webp" width="360" height="638" alt="" loading="lazy"></div><div class="sprite sprite-bibi" data-sprite="bibi"><img src="assets/img/sprites/bibi-idle.webp" width="260" height="348" alt="" loading="lazy"></div></div></div>
+<div class="pop-body">
+<div id="pop-form-panel">
+<span class="pop-badge" data-news="1">STAY IN THE LOOP</span>
+<h2 id="news-title" data-news="2">More Momo adventures await!</h2>
+<p class="pop-desc" data-news="3">Register for game updates, new releases and future testing opportunities.</p>
+<p class="pop-offer" data-news="4">Selected testers may receive a free download or promo code for a future game. Invitations depend on availability; registering does not guarantee selection or a free game.</p>
+<form id="pop-form" novalidate>
+<div class="pop-field"><label for="news-email" data-news="5">Parent or guardian’s email</label><p class="pop-help" id="news-email-help" data-news="6">Enter an email you check regularly. Android and Apple families are welcome.</p><input id="news-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="news-email-help" placeholder="name@example.com"></div>
+<label class="pop-check"><input id="news-tester" type="checkbox" name="futureTester"><span data-news="7">I’d like to be considered as a tester for future Momo games. (Optional)</span></label>
+<label class="pop-check"><input id="news-consent" type="checkbox" name="consent" required><span data-news="8">I am a parent or guardian aged 18 or older, and I agree to receive Momo Kids Lab game news, updates and any testing invitations I have requested.</span></label>
+<details class="pop-ack"><summary data-news="9">Registration privacy</summary><p class="pop-help" data-news="10">Your email, tester preference and language are sent through FormSubmit to Momokidslab@gmail.com to manage these messages. No child’s personal information is requested. You can unsubscribe or request deletion by emailing us.</p><p class="pop-help" data-news="20">You can unsubscribe at any time by contacting Momokidslab@gmail.com.</p></details>
+<div class="pop-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div id="news-status" class="pop-status" role="alert" hidden></div>
+<button class="btn btn-sun pop-submit" type="submit" id="news-submit" data-news="0">Register</button>
+<p class="pop-foot" data-news="11">Free to register · No purchase required</p>
+</form>
+<button class="pop-later" type="button" data-news-close data-news="12">Maybe later</button>
+</div>
+<div id="pop-done-panel" hidden><h2 id="news-done-title" tabindex="-1" data-news="17">Thank you for registering!</h2><p data-news="18">We’ll email you about game updates and new releases. If you requested testing opportunities, we may contact you when a suitable game is ready. Please check your inbox and spam folder.</p><p class="pop-help" data-news="19">Tester invitations and free downloads are subject to availability.</p><button class="btn btn-sun" type="button" data-news-close data-news="13">Close</button></div>
+</div></div></dialog>
+<script src="assets/news-popup.js?v=20261202-news-registration" defer></script>
 </body>
 </html>
 

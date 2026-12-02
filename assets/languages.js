@@ -1,5 +1,6 @@
 /* Local translations for all Momo Kids Lab website pages. */
 const translations = {
+"Register":{"es":"Regístrate","th":"ลงทะเบียน","zh-CN":"报名","ja":"登録する"},
   "Little adventures.": {
     "es": "Pequeñas aventuras.",
     "th": "ผจญภัยเล็ก ๆ",
