@@ -1522,8 +1522,7 @@ const translations = {
     trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
     const icon=document.createElement('span');icon.textContent='🌐';icon.setAttribute('aria-hidden','true');
     const name=document.createElement('span');name.setAttribute('data-language-name','');
-    const arrow=document.createElement('span');arrow.textContent='⌄';arrow.setAttribute('aria-hidden','true');
-    trigger.append(icon,name,arrow);picker.appendChild(trigger);
+    trigger.append(icon,name);picker.appendChild(trigger);
     const list=document.createElement('div');list.className='language-menu';list.setAttribute('role','listbox');
     const options=[];
     supported.forEach(code=>{
