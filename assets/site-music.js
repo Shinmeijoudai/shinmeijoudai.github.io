@@ -7,6 +7,7 @@
   var picker = language.closest('.language-picker');
   if (!picker) return;
   var labels = {
+    ja: {play:'BGMを再生', mute:'BGMをミュート', error:'音楽を再生できませんでした。再生ボタンを押してもう一度お試しください。'},
     en: {play:'Play background music', mute:'Mute background music', error:'Music could not start. Please press Play to try again.'},
     es: {play:'Reproducir música de fondo', mute:'Silenciar música de fondo', error:'No se pudo iniciar la música. Pulsa reproducir para volver a intentarlo.'},
     th: {play:'เปิดเพลงประกอบ', mute:'ปิดเสียงเพลงประกอบ', error:'ไม่สามารถเปิดเพลงได้ โปรดกดเล่นเพื่อลองอีกครั้ง'},
