@@ -1501,7 +1501,7 @@ const translations = {
     .language-picker>select{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
     .language-menu-trigger{display:flex;align-items:center;gap:9px;background:none;color:inherit;border:0;padding:0;font:inherit;font-weight:700;cursor:pointer;min-height:24px}
     .language-menu{display:none;position:absolute;right:0;top:100%;padding:8px 0;min-width:180px;z-index:2000;background:#fff;border:1px solid #c7dce7;border-radius:18px;box-shadow:0 10px 28px #17496926;color:#174969;text-align:left}
-    .language-picker:hover .language-menu,.language-picker:focus-within .language-menu,.language-picker.is-open .language-menu{display:block}
+    .language-picker.is-open .language-menu{display:block}
     .language-menu-option{display:block;width:100%;border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:10px 18px;cursor:pointer;white-space:nowrap}
     .language-menu-option:hover,.language-menu-option:focus-visible,.language-menu-option[aria-selected="true"]{background:#eaf6ff}
     .language-menu-trigger:focus-visible{outline:3px solid #164c80;outline-offset:5px;border-radius:8px}
@@ -1534,13 +1534,10 @@ const translations = {
     });
     picker.appendChild(list);
     trigger.addEventListener('click',()=>{picker.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(picker.classList.contains('is-open')))});
-    picker.addEventListener('mouseenter',()=>trigger.setAttribute('aria-expanded','true'));
-    picker.addEventListener('mouseleave',()=>{picker.classList.remove('is-open');trigger.setAttribute('aria-expanded',String(picker.contains(document.activeElement)))});
-    picker.addEventListener('focusin',()=>trigger.setAttribute('aria-expanded','true'));
     picker.addEventListener('focusout',event=>{if(!picker.contains(event.relatedTarget)){picker.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}});
     picker.addEventListener('keydown',event=>{
-      if(event.key==='Escape'){picker.classList.remove('is-open');document.activeElement?.blur();trigger.setAttribute('aria-expanded','false')}
-      if(event.key==='ArrowDown'&&event.target===trigger){event.preventDefault();options[0].option.focus()}
+      if(event.key==='Escape'){picker.classList.remove('is-open');trigger.focus();trigger.setAttribute('aria-expanded','false')}
+      if(event.key==='ArrowDown'&&event.target===trigger){event.preventDefault();picker.classList.add('is-open');trigger.setAttribute('aria-expanded','true');options[0].option.focus()}
     });
     document.addEventListener('click',event=>{if(!picker.contains(event.target)){picker.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}});
     menus.push({name,trigger,list,options});
