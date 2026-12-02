@@ -1119,11 +1119,11 @@ const translations = {
     "zh-CN": "角色语音、音乐与音效",
     "ja": "キャラクターの声・音楽・効果音"
   },
-  "Our Games may include prerecorded character voices, such as Momo's voice, as well as background music and sound effects. These come inside the Game. Some Momo Kids Lab games include Momo's voice: prerecorded audio made with AI voice tools. Nothing is recorded from your child — the games never use the microphone or collect anyone's voice. Our Games do not record, collect, or store players' voices, and they do not use the microphone.": {
-    "es": "Los juegos pueden incluir voces de personajes pregrabadas, como la de Momo, música y efectos de sonido incluidos en el propio juego. Algunos incluyen grabaciones de Momo creadas con herramientas de voz de IA. No grabamos a tu hijo: los juegos nunca usan el micrófono ni recopilan voces. No grabamos, recopilamos ni almacenamos voces de jugadores.",
-    "th": "เกมอาจมีเสียงตัวละครที่บันทึกไว้ เช่น เสียงโมโม่ ดนตรีและเอฟเฟกต์ที่มาพร้อมเกม บางเกมใช้เสียงโมโม่ที่บันทึกล่วงหน้าด้วยเครื่องมือเสียง AI ไม่มีการบันทึกเสียงจากเด็ก เกมไม่ใช้ไมโครโฟนหรือเก็บเสียงของใคร และไม่บันทึก เก็บรวบรวม หรือจัดเก็บเสียงผู้เล่น",
-    "zh-CN": "游戏可能内置 Momo 等角色的预录语音、背景音乐和音效。部分游戏含用 AI 语音工具制作的 Momo 预录声音。不会录制儿童声音：游戏从不使用麦克风或收集任何人的声音。我们不录制、收集或存储玩家声音。",
-    "ja": "モモなどのキャラクターの録音済み音声、BGM、効果音をゲーム内に含む場合があります。一部のゲームではAI音声ツールで制作したモモの録音音声を使用します。お子さまの声を録音することはなく、ゲームはマイクを使用せず、誰の声も収集しません。プレイヤーの音声を録音・収集・保存しません。"
+  "Our Games may include prerecorded character voices, such as Momo's voice, as well as background music and sound effects. These come inside the Game. Character voices are prerecorded audio made with AI voice tools. Nothing is recorded from your child — the games never use the microphone or collect anyone's voice. Our Games do not record, collect, or store players' voices, and they do not use the microphone.": {
+    "es": "Los juegos pueden incluir voces de personajes pregrabadas, como la de Momo, música y efectos de sonido incluidos en el propio juego. Las voces de los personajes son audio pregrabado creado con herramientas de voz con IA. No grabamos a tu hijo: los juegos nunca usan el micrófono ni recopilan voces. No grabamos, recopilamos ni almacenamos voces de jugadores.",
+    "th": "เกมอาจมีเสียงตัวละครที่บันทึกไว้ เช่น เสียงโมโม่ ดนตรีและเอฟเฟกต์ที่มาพร้อมเกม เสียงของตัวละครเป็นเสียงที่บันทึกไว้ล่วงหน้า สร้างด้วยเครื่องมือเสียง AI ไม่มีการบันทึกเสียงจากเด็ก เกมไม่ใช้ไมโครโฟนหรือเก็บเสียงของใคร และไม่บันทึก เก็บรวบรวม หรือจัดเก็บเสียงผู้เล่น",
+    "zh-CN": "游戏可能内置 Momo 等角色的预录语音、背景音乐和音效。角色语音是用 AI 语音工具制作的预录音频。不会录制儿童声音：游戏从不使用麦克风或收集任何人的声音。我们不录制、收集或存储玩家声音。",
+    "ja": "モモなどのキャラクターの録音済み音声、BGM、効果音をゲーム内に含む場合があります。キャラクターの声は、AI音声ツールで制作した録音済みの音声です。お子さまの声を録音することはなく、ゲームはマイクを使用せず、誰の声も収集しません。プレイヤーの音声を録音・収集・保存しません。"
   },
   "Third-Party Platforms": {
     "es": "Plataformas de terceros",
