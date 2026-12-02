@@ -3,9 +3,7 @@
   'use strict';
   if (document.getElementById('momo-music-toggle')) return;
   var language = document.querySelector('#site-language');
-  if (!language) return;
-  var picker = language.closest('.language-picker');
-  if (!picker) return;
+  var picker = language && language.closest('.language-picker');
   var labels = {
     ja: {play:'BGMを再生', mute:'BGMをミュート', error:'音楽を再生できませんでした。再生ボタンを押してもう一度お試しください。'},
     en: {play:'Play background music', mute:'Mute background music', error:'Music could not start. Please press Play to try again.'},
@@ -18,8 +16,13 @@
   document.head.appendChild(style);
   var group = document.createElement('div');
   group.className = 'nav-audio-controls';
-  picker.parentNode.insertBefore(group, picker);
-  group.appendChild(picker);
+  if (picker) {
+    picker.parentNode.insertBefore(group, picker);
+    group.appendChild(picker);
+  } else {
+    group.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:1000';
+    document.body.appendChild(group);
+  }
   var button = document.createElement('button');
   button.id = 'momo-music-toggle';
   button.className = 'momo-music-toggle';
@@ -34,24 +37,47 @@
   group.appendChild(status);
   var music = document.createElement('audio');
   music.id = 'momo-background-music';
-  var playlist = ['assets/audio/momo-happy-little-universe.mp3', 'assets/audio/momo-piano-welcome-theme.mp3', 'assets/audio/momo-theme.mp3'];
-  var track = 0;
-  music.src = playlist[track];
-  music.preload = 'auto';
-  music.autoplay = true;
-  music.loop = false;
-  music.volume = 0.12;
-  music.muted = false;
-  music.setAttribute('aria-hidden','true');
-  document.body.appendChild(music);
+  var playlist = ['/assets/audio/momo-happy-little-universe.mp3', '/assets/audio/momo-piano-welcome-theme.mp3', '/assets/audio/momo-theme.mp3'];
+  var saved = {};
+  try { saved = JSON.parse(sessionStorage.getItem('momo-music-session') || '{}') || {}; } catch (_) {}
+  var track = Number.isInteger(saved.track) && saved.track >= 0 && saved.track < playlist.length ? saved.track : 0;
+  var enabled = saved.enabled !== false;
+  var resumeAt = Number.isFinite(saved.time) && saved.time >= 0 ? saved.time : 0;
   var busy = false;
-  // When a song ends, start the next one; after the last song, go back to the first.
+  var blocked = false;
+  music.preload = 'auto';
+  music.autoplay = false;
+  music.loop = false;
+  music.volume = 0.5;
+  music.muted = !enabled;
+  music.setAttribute('aria-hidden','true');
+  function remember(){
+    try { sessionStorage.setItem('momo-music-session', JSON.stringify({track:track,time:resumeAt || music.currentTime || 0,enabled:enabled})); } catch (_) {}
+  }
+  function restorePosition(){
+    if (!resumeAt || !Number.isFinite(music.duration)) return;
+    music.currentTime = Math.min(resumeAt, Math.max(0,music.duration - 0.1));
+    resumeAt = 0;
+  }
+  music.addEventListener('loadedmetadata',restorePosition);
+  music.src = playlist[track];
+  document.body.appendChild(music);
+  async function startMusic(){
+    if (busy || !enabled) return;
+    busy = true;
+    try { restorePosition(); music.muted=false; await music.play(); blocked=false; }
+    catch (_) { blocked=true; music.muted=true; music.pause(); }
+    finally { busy=false; render(); }
+  }
+  music.addEventListener('timeupdate',remember);
   music.addEventListener('ended',function(){
     track = (track + 1) % playlist.length;
+    resumeAt = 0;
     music.src = playlist[track];
-    music.play().catch(function(){ music.muted = true; music.pause(); render(); });
+    remember();
+    startMusic();
   });
-  function copy(){ return labels[language.value] || labels.en; }
+  function copy(){ return labels[language ? language.value : document.documentElement.lang] || labels.en; }
   function render(){
     var playing = !music.paused && !music.muted;
     button.dataset.playing = String(playing);
@@ -60,27 +86,23 @@
     button.title = playing ? copy().mute : copy().play;
   }
   button.addEventListener('click',async function(){
-    if(busy) return;
     status.textContent = '';
-    if(!music.paused && !music.muted){ music.muted=true; music.pause(); render(); return; }
-    busy=true;
-    try{music.muted=false; await music.play();}
-    catch(error){music.muted=true; music.pause();status.textContent=copy().error;}
-    finally{busy=false;render();}
+    if (!music.paused && !music.muted) {
+      enabled=false; blocked=false; music.muted=true; music.pause(); remember(); render(); return;
+    }
+    enabled=true; remember(); await startMusic();
+    if (blocked) status.textContent=copy().error;
   });
   ['play','pause','volumechange'].forEach(function(event){music.addEventListener(event,render);});
   music.addEventListener('error',function(){music.pause();music.muted=true;status.textContent=copy().error;render();});
-  language.addEventListener('change',render);
+  if (language) language.addEventListener('change',render);
   new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-  window.addEventListener('pagehide',function(){music.muted=true;music.pause();render();});
-  render();
-  // Try audible autoplay; keep the control truthful if the browser blocks it.
-  busy = true;
-  music.play().catch(function(){
-    music.muted = true;
-    music.pause();
-  }).finally(function(){
-    busy = false;
-    render();
+  window.addEventListener('pagehide',remember);
+  window.addEventListener('pageshow',function(event){if(event.persisted && enabled) startMusic();});
+  // Retry permitted playback on the visitor's first interaction after a browser block.
+  document.addEventListener('click',function(event){
+    if (blocked && enabled && !button.contains(event.target)) startMusic();
   });
+  render();
+  startMusic();
 })();
