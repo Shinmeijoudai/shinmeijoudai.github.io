@@ -1492,6 +1492,60 @@ const translations = {
   const dictionary = new Map(Object.entries(translations).map(([key,value])=>[normalize(key),value]));
   const selectors = Array.from(document.querySelectorAll('[data-site-language],#site-language'));
   if (!selectors.length) return;
+
+  const languageNames={en:'English',es:'Español',th:'ไทย','zh-CN':'简体中文',ja:'日本語'};
+  const menus=[];
+  const menuStyle=document.createElement('style');
+  menuStyle.textContent=`
+    .language-picker{position:relative!important;overflow:visible!important}
+    .language-picker>select{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
+    .language-menu-trigger{display:flex;align-items:center;gap:9px;background:none;color:inherit;border:0;padding:0;font:inherit;font-weight:700;cursor:pointer;min-height:24px}
+    .language-menu{display:none;position:absolute;right:0;top:100%;padding:8px 0;min-width:180px;z-index:2000;background:#fff;border:1px solid #c7dce7;border-radius:18px;box-shadow:0 10px 28px #17496926;color:#174969;text-align:left}
+    .language-picker:hover .language-menu,.language-picker:focus-within .language-menu,.language-picker.is-open .language-menu{display:block}
+    .language-menu-option{display:block;width:100%;border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:10px 18px;cursor:pointer;white-space:nowrap}
+    .language-menu-option:hover,.language-menu-option:focus-visible,.language-menu-option[aria-selected="true"]{background:#eaf6ff}
+    .language-menu-trigger:focus-visible{outline:3px solid #164c80;outline-offset:5px;border-radius:8px}
+  `;
+  document.head.appendChild(menuStyle);
+  selectors.forEach(selector=>{
+    let picker=selector.closest('.language-picker');
+    if(!picker)return;
+    if(picker.tagName==='LABEL'){
+      const replacement=document.createElement('div');
+      for(const attribute of picker.attributes)replacement.setAttribute(attribute.name,attribute.value);
+      while(picker.firstChild)replacement.appendChild(picker.firstChild);
+      picker.replaceWith(replacement);picker=replacement;
+    }
+    selector.setAttribute('aria-hidden','true');selector.tabIndex=-1;
+    Array.from(picker.children).forEach(child=>{if(child!==selector)child.remove()});
+    const trigger=document.createElement('button');trigger.type='button';trigger.className='language-menu-trigger';
+    trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
+    const icon=document.createElement('span');icon.textContent='🌐';icon.setAttribute('aria-hidden','true');
+    const name=document.createElement('span');name.setAttribute('data-language-name','');
+    const arrow=document.createElement('span');arrow.textContent='⌄';arrow.setAttribute('aria-hidden','true');
+    trigger.append(icon,name,arrow);picker.appendChild(trigger);
+    const list=document.createElement('div');list.className='language-menu';list.setAttribute('role','listbox');
+    const options=[];
+    supported.forEach(code=>{
+      const option=document.createElement('button');option.type='button';option.className='language-menu-option';
+      option.textContent=languageNames[code];option.lang=code;option.setAttribute('role','option');
+      option.addEventListener('click',()=>{selector.value=code;picker.classList.remove('is-open');selector.dispatchEvent(new Event('change',{bubbles:true}))});
+      list.appendChild(option);options.push({code,option});
+    });
+    picker.appendChild(list);
+    trigger.addEventListener('click',()=>{picker.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(picker.classList.contains('is-open')))});
+    picker.addEventListener('mouseenter',()=>trigger.setAttribute('aria-expanded','true'));
+    picker.addEventListener('mouseleave',()=>{picker.classList.remove('is-open');trigger.setAttribute('aria-expanded',String(picker.contains(document.activeElement)))});
+    picker.addEventListener('focusin',()=>trigger.setAttribute('aria-expanded','true'));
+    picker.addEventListener('focusout',event=>{if(!picker.contains(event.relatedTarget)){picker.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}});
+    picker.addEventListener('keydown',event=>{
+      if(event.key==='Escape'){picker.classList.remove('is-open');document.activeElement?.blur();trigger.setAttribute('aria-expanded','false')}
+      if(event.key==='ArrowDown'&&event.target===trigger){event.preventDefault();options[0].option.focus()}
+    });
+    document.addEventListener('click',event=>{if(!picker.contains(event.target)){picker.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}});
+    menus.push({name,trigger,list,options});
+  });
+
   const nodes = [];
   const walker = document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
   while(walker.nextNode()){
@@ -1520,6 +1574,10 @@ const translations = {
     attributes.forEach(item=>item.element.setAttribute(item.name,translate(item.original,item.key,language)));
     document.documentElement.lang=language;
     selectors.forEach(selector=>{selector.value=language;selector.setAttribute('aria-label',labels[language])});
+    menus.forEach(menu=>{
+      menu.name.textContent=languageNames[language];menu.trigger.setAttribute('aria-label',labels[language]);menu.list.setAttribute('aria-label',labels[language]);
+      menu.options.forEach(item=>item.option.setAttribute('aria-selected',String(item.code===language)));
+    });
     const titles={
       en:originalTitle,
       es:originalTitle.includes('Privacy')?'Momo Kids Lab — Política de privacidad':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — Juegos para niños curiosos',
