@@ -1,5 +1,7 @@
 /* Local translations for all Momo Kids Lab website pages. */
 const translations = {
+"Register for updates":{"es":"Regístrate para novedades","th":"ลงทะเบียนรับข่าวอัปเดต","zh-CN":"报名接收更新","ja":"更新情報に登録"},
+"Ages 3–7":{"es":"De 3 a 7 años","th":"วัย 3–7 ปี","zh-CN":"3–7岁","ja":"3〜7歳"},
 "Register":{"es":"Regístrate","th":"ลงทะเบียน","zh-CN":"报名","ja":"登録する"},
   "Little adventures.": {
     "es": "Pequeñas aventuras.",
