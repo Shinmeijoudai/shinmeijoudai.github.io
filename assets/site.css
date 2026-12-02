@@ -315,3 +315,7 @@ body.beta-open{overflow:hidden}
 
 /* Clear platform eligibility on the Early Access registration popup. */
 .pop-platform-notice{max-width:570px;margin:12px auto 14px;padding:10px 14px;border-radius:14px;background:#fff1d5;border:1px solid #f6d899;color:#774915;font-size:clamp(13px,2.7vw,15px);font-weight:700;line-height:1.5;text-align:center}
+
+/* Region-specific IARC rating displayed with the rated game, not as a site-wide claim. */
+.game-rating{display:flex;align-items:center;margin-top:12px;padding:2px 0}
+.game-rating img{display:block;width:40px;height:60px;object-fit:contain;background:#fff}
