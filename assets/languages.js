@@ -1531,9 +1531,14 @@ const translations = {
     try{localStorage.setItem('momo-site-language',language)}catch(_){}
     document.dispatchEvent(new CustomEvent('momo-language-change',{detail:{language}}));
   }
+  let languageReloadPending = false;
   selectors.forEach(selector=>{
-    selector.addEventListener('input',()=>applyLanguage(selector.value));
-    selector.addEventListener('change',()=>applyLanguage(selector.value));
+    selector.addEventListener('change',()=>{
+      if (languageReloadPending || selector.value === document.documentElement.lang) return;
+      applyLanguage(selector.value);
+      languageReloadPending = true;
+      window.location.reload();
+    });
   });
   let saved='en';try{saved=localStorage.getItem('momo-site-language')||'en'}catch(_){}
   applyLanguage(saved);
