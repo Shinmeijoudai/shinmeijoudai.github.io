@@ -1497,7 +1497,8 @@ const translations = {
   const menus=[];
   const menuStyle=document.createElement('style');
   menuStyle.textContent=`
-    .language-picker{position:relative!important;overflow:visible!important}
+    .hero .nav,.nav-solid .nav{position:relative;z-index:100!important}
+    .language-picker{position:relative!important;overflow:visible!important;z-index:101}
     .language-picker>select{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
     .language-menu-trigger{display:flex;align-items:center;gap:9px;background:none;color:inherit;border:0;padding:0;font:inherit;font-weight:700;cursor:pointer;min-height:24px}
     .language-menu{display:none;position:absolute;right:0;top:100%;padding:8px 0;min-width:180px;z-index:2000;background:#fff;border:1px solid #c7dce7;border-radius:18px;box-shadow:0 10px 28px #17496926;color:#174969;text-align:left}
@@ -1533,7 +1534,6 @@ const translations = {
     });
     picker.appendChild(list);
     trigger.addEventListener('click',()=>{picker.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(picker.classList.contains('is-open')))});
-    picker.addEventListener('focusout',event=>{if(!picker.contains(event.relatedTarget)){picker.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}});
     picker.addEventListener('keydown',event=>{
       if(event.key==='Escape'){picker.classList.remove('is-open');trigger.focus();trigger.setAttribute('aria-expanded','false')}
       if(event.key==='ArrowDown'&&event.target===trigger){event.preventDefault();picker.classList.add('is-open');trigger.setAttribute('aria-expanded','true');options[0].option.focus()}
