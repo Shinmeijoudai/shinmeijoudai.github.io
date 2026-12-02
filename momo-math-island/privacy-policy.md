@@ -1,7 +1,7 @@
 # Momo Kids Lab Privacy Policy
 
 **Effective Date: October 27, 2026**
-**Last Updated: November 18, 2026**
+**Last Updated: December 2, 2026**
 
 ## About Momo Kids Lab
 
@@ -36,6 +36,8 @@ Our Games are designed to be played offline, and an internet connection is not r
 Game progress, scores, stars, collected rewards, settings, and other game-related information may be stored locally on the player's device so that the Game can save and remember gameplay progress.
 
 Game progress is saved only on the player's device. Locally stored gameplay information is not intentionally transmitted to Momo Kids Lab.
+
+Some Games have an optional screen time limit for parents. The limit and its timer are stored only on the player's device, and nothing is sent anywhere.
 
 A parent or guardian can delete all locally stored game information at any time by resetting it in the Game's grown-up settings (where a Game has this option), by clearing the app's data in the device settings, or by uninstalling the Game.
 

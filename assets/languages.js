@@ -885,11 +885,11 @@ const translations = {
     "zh-CN": "生效日期：2026年10月27日",
     "ja": "施行日：2026年10月27日"
   },
-  "Last Updated: November 20, 2026": {
-    "es": "Última actualización: 20 de noviembre de 2026",
-    "th": "ปรับปรุงล่าสุด: 20 พฤศจิกายน 2026",
-    "zh-CN": "最后更新：2026年11月20日",
-    "ja": "最終更新日：2026年11月20日"
+  "Last Updated: December 2, 2026": {
+    "es": "Última actualización: 2 de diciembre de 2026",
+    "th": "ปรับปรุงล่าสุด: 2 ธันวาคม 2026",
+    "zh-CN": "最后更新：2026年12月2日",
+    "ja": "最終更新日：2026年12月2日"
   },
   "About Momo Kids Lab": {
     "es": "Acerca de Momo Kids Lab",
@@ -1004,6 +1004,12 @@ const translations = {
     "th": "ความคืบหน้า คะแนน ดาว รางวัล การตั้งค่า และข้อมูลเกมอื่นอาจบันทึกในอุปกรณ์เพื่อจดจำความคืบหน้า",
     "zh-CN": "进度、分数、星星、奖励、设置及其他游戏信息可能存储在玩家设备本地，以保存和记住游戏进度。",
     "ja": "進行状況、スコア、星、獲得したごほうび、設定などのゲーム情報は、進み具合を記録するため端末内に保存される場合があります。"
+  },
+  "Some Games have an optional screen time limit for parents. The limit and its timer are stored only on the player's device, and nothing is sent anywhere.": {
+    "es": "Algunos juegos tienen un límite opcional de tiempo de pantalla para padres. El límite y su temporizador se guardan solo en el dispositivo y no se envía nada a ningún lugar.",
+    "th": "บางเกมมีตัวเลือกจำกัดเวลาเล่นสำหรับผู้ปกครอง การจำกัดเวลาและตัวจับเวลาเก็บไว้ในอุปกรณ์ของผู้เล่นเท่านั้น และไม่มีการส่งข้อมูลออกไปที่ใด",
+    "zh-CN": "部分游戏提供可选的家长游戏时间限制。该限制和计时器只保存在玩家的设备上，不会发送到任何地方。",
+    "ja": "一部のゲームには、保護者の方が設定できる、あそぶ時間の制限があります。制限とタイマーはプレイヤーの端末だけに保存され、どこにも送信されません。"
   },
   "Game progress is saved only on the player's device. Locally stored gameplay information is not intentionally transmitted to Momo Kids Lab.": {
     "es": "El progreso solo se guarda en el dispositivo. No transmitimos intencionadamente esa información local a Momo Kids Lab.",
