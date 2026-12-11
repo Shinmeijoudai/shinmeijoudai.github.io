@@ -16,6 +16,7 @@
 <link rel="preload" as="image" href="assets/img/hero.webp">
 <link rel="stylesheet" href="assets/site.css?v=20261202-footer-esrb">
 <link rel="stylesheet" href="assets/immersive.css?v=20261126-immersive">
+<link rel="stylesheet" href="/assets/dreamy-beta.css?v=20261211-beta">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -140,13 +141,13 @@
       <article class="card">
         <div class="card-media">
           <img src="assets/img/game-dreamy-puzzleland.webp" alt="Momo and Bibi assemble a colorful castle jigsaw in a magical garden" loading="lazy" width="768" height="512">
-          <span class="badge soft">Coming soon</span>
+          <span class="badge soft" data-dd-state>Android · Closed beta</span>
         </div>
         <div class="card-body">
           <h3>Momo Dreamy Puzzleland</h3>
           <p>Put together cheerful picture jigsaws with Momo and Bibi in 10 dreamy worlds, from Animal Garden and ABC World to Ocean and Puzzle Master. Hints and peeks are always there, with no timers.</p>
           <ul class="tags blue"><li>Jigsaw puzzles</li><li>ABC</li><li>Numbers 1–20</li><li>Shapes &amp; colors</li></ul>
-          <div class="card-foot"><button class="btn btn-cloud" type="button" data-open-news data-news-game="Momo Dreamy Puzzleland">Register for updates</button></div>
+          <p class="dd-card-note" data-dd-label="badge">LIMITED TESTER PLACES</p><div class="card-foot"><button class="btn btn-sun" type="button" data-open-dreamy data-dd-cta>Join Dreamy closed beta</button></div>
         </div>
       </article>
     </div>
@@ -330,6 +331,7 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
 <div id="pop-done-panel" hidden><h2 id="news-done-title" tabindex="-1" data-news="17">Thank you for registering!</h2><p data-news="18">We’ll email you about game updates and new releases. If you requested testing opportunities, we may contact you when a suitable game is ready. Please check your inbox and spam folder.</p><p class="pop-help" data-news="19">Tester invitations and free downloads are subject to availability.</p><button class="btn btn-sun" type="button" data-news-close data-news="13">Close</button></div>
 </div></div></dialog>
 <script src="assets/news-popup.js?v=20261202-platform-testing" defer></script>
+<script src="/assets/dreamy-beta.js?v=20261211-beta" defer></script>
 </body>
 </html>
 
