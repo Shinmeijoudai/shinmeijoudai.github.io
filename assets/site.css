@@ -326,3 +326,13 @@ body.beta-open{overflow:hidden}
 .footer .footer-esrb{flex:0 0 auto;display:flex;align-items:flex-end;justify-content:flex-end;min-width:40px}
 .footer .footer-esrb img{display:block;width:40px;height:60px;object-fit:contain;background:#fff}
 @media(max-width:480px){.footer .footer-bottom{gap:14px}.footer .footer-esrb img{width:36px;height:54px}}
+
+/* Official game previews, with the supplied Momo play artwork. */
+.game-grid>.card:has(.game-trailer-link){position:relative}
+.game-grid>.card:has(.game-trailer-link)>.card-body{padding-bottom:112px}
+.game-trailer-link{position:absolute;right:24px;bottom:24px;width:72px;height:72px;display:block;border-radius:50%;transition:transform .15s ease;z-index:2}
+.game-trailer-link img{display:block;width:100%;height:100%;object-fit:contain}
+.game-trailer-link:hover{transform:scale(1.07)}
+.game-trailer-link:focus-visible{outline:3px solid #164c80;outline-offset:5px}
+@media(max-width:480px){.game-trailer-link{width:62px;height:62px;right:20px;bottom:20px}.game-grid>.card:has(.game-trailer-link)>.card-body{padding-bottom:102px}}
+@media(prefers-reduced-motion:reduce){.game-trailer-link{transition:none}.game-trailer-link:hover{transform:none}}
