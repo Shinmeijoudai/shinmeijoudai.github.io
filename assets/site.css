@@ -336,3 +336,10 @@ body.beta-open{overflow:hidden}
 .game-trailer-link:focus-visible{outline:3px solid #164c80;outline-offset:4px}
 @media(max-width:480px){.game-title-row{gap:9px}.game-trailer-link{flex-basis:48px;width:48px;height:48px}}
 @media(prefers-reduced-motion:reduce){.game-trailer-link{transition:none}.game-trailer-link:hover{transform:none}}
+
+/* Tactile click feedback, without delaying or replacing the YouTube link. */
+.game-trailer-link{position:relative;isolation:isolate;touch-action:manipulation}
+.game-trailer-link:active>img{transform:scale(.86);filter:brightness(1.08)}
+.trailer-click-burst{position:absolute;inset:-13px;border:3px solid #ffca3a;border-radius:50%;pointer-events:none;animation:trailer-sparkle .55s ease-out forwards;background:radial-gradient(circle at 16% 18%,#fff3a5 0 3px,transparent 4px),radial-gradient(circle at 87% 20%,#ffbf2c 0 4px,transparent 5px),radial-gradient(circle at 90% 84%,#fff3a5 0 3px,transparent 4px),radial-gradient(circle at 13% 83%,#ffbf2c 0 3px,transparent 4px)}
+@keyframes trailer-sparkle{0%{opacity:.95;transform:scale(.55) rotate(-12deg)}60%{opacity:.7}100%{opacity:0;transform:scale(1.35) rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){.game-trailer-link:active>img{transform:none}.trailer-click-burst{display:none}}
