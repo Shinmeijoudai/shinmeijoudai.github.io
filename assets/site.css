@@ -328,11 +328,11 @@ body.beta-open{overflow:hidden}
 @media(max-width:480px){.footer .footer-bottom{gap:14px}.footer .footer-esrb img{width:36px;height:54px}}
 
 /* Official game previews, with the supplied Momo play artwork. */
-.game-grid>.card:has(.game-trailer-link){position:relative}
-.game-grid>.card:has(.game-trailer-link)>.card-body{padding-bottom:112px}
-.game-trailer-link{position:absolute;right:24px;bottom:24px;width:72px;height:72px;display:block;border-radius:50%;transition:transform .15s ease;z-index:2}
+.game-title-row{display:flex;align-items:center;gap:12px}
+.game-title-row h3{margin:0;min-width:0;flex:0 1 auto}
+.game-trailer-link{display:block;flex:0 0 56px;width:56px;height:56px;border-radius:50%;transition:transform .15s ease}
 .game-trailer-link img{display:block;width:100%;height:100%;object-fit:contain}
 .game-trailer-link:hover{transform:scale(1.07)}
-.game-trailer-link:focus-visible{outline:3px solid #164c80;outline-offset:5px}
-@media(max-width:480px){.game-trailer-link{width:62px;height:62px;right:20px;bottom:20px}.game-grid>.card:has(.game-trailer-link)>.card-body{padding-bottom:102px}}
+.game-trailer-link:focus-visible{outline:3px solid #164c80;outline-offset:4px}
+@media(max-width:480px){.game-title-row{gap:9px}.game-trailer-link{flex-basis:48px;width:48px;height:48px}}
 @media(prefers-reduced-motion:reduce){.game-trailer-link{transition:none}.game-trailer-link:hover{transform:none}}
