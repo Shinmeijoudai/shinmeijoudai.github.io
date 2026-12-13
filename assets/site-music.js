@@ -42,14 +42,15 @@
   try { saved = JSON.parse(sessionStorage.getItem('momo-music-session') || '{}') || {}; } catch (_) {}
   var track = Number.isInteger(saved.track) && saved.track >= 0 && saved.track < playlist.length ? saved.track : 0;
   var enabled = saved.enabled !== false;
+  var pageMuted = document.body.dataset.backgroundMusic === 'off';
   var resumeAt = Number.isFinite(saved.time) && saved.time >= 0 ? saved.time : 0;
   var busy = false;
   var blocked = false;
-  music.preload = 'auto';
+  music.preload = pageMuted ? 'none' : 'auto';
   music.autoplay = false;
   music.loop = false;
   music.volume = 0.5;
-  music.muted = !enabled;
+  music.muted = pageMuted || !enabled;
   music.setAttribute('aria-hidden','true');
   function remember(){
     try { sessionStorage.setItem('momo-music-session', JSON.stringify({track:track,time:resumeAt || music.currentTime || 0,enabled:enabled})); } catch (_) {}
@@ -63,7 +64,7 @@
   music.src = playlist[track];
   document.body.appendChild(music);
   async function startMusic(){
-    if (busy || !enabled) return;
+    if (pageMuted || busy || !enabled) return;
     busy = true;
     try { restorePosition(); music.muted=false; await music.play(); blocked=false; }
     catch (_) { blocked=true; music.muted=true; music.pause(); }
@@ -81,12 +82,15 @@
   function render(){
     var playing = !music.paused && !music.muted;
     button.dataset.playing = String(playing);
+    button.disabled = pageMuted;
     button.setAttribute('aria-pressed',String(playing));
     button.setAttribute('aria-label',playing ? copy().mute : copy().play);
     button.title = playing ? copy().mute : copy().play;
+    if(pageMuted){var silentLabels={en:'Background music is off for bedtime stories',th:'ปิดเพลงพื้นหลังในหน้านิทานก่อนนอน',es:'La música de fondo está desactivada en los cuentos','zh-CN':'睡前故事页面已关闭背景音乐',ja:'お話のページではBGMはオフです'};button.title=silentLabels[document.documentElement.lang]||silentLabels.en;button.setAttribute('aria-label',button.title)}
   }
   button.addEventListener('click',async function(){
     status.textContent = '';
+    if (pageMuted) return;
     if (!music.paused && !music.muted) {
       enabled=false; blocked=false; music.muted=true; music.pause(); remember(); render(); return;
     }
