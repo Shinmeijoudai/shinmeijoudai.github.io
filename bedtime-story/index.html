@@ -36,15 +36,16 @@
 @media(max-width:640px){.story-grid{grid-template-columns:1fr;gap:26px}.story-body{padding:20px}}
 @media(prefers-reduced-motion:reduce){.story-cover img{transition:none}.story-cover:hover img{transform:none}}
 
-.story-player{position:relative;background:#fff}
-.story-start{position:relative;display:block;width:100%;height:auto;border:0;padding:0 0 68px;background:#fff;cursor:pointer;text-align:left}
-.story-thumbnail{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain;background:#101b36}
-.story-play-icon{position:absolute;right:14px;bottom:7px;left:auto;top:auto;transform:none;width:clamp(46px,5vw,58px);height:clamp(46px,5vw,58px);border-radius:50%;filter:drop-shadow(0 3px 8px #24104c80);transition:scale .15s;pointer-events:none}
-.story-player:has(iframe){aspect-ratio:1672/941;background:#101b36}
-.story-play-icon img{display:block;width:100%;height:100%;object-fit:contain}
-.story-start:hover .story-play-icon{scale:1.1}
-.story-start:focus-visible{outline:4px solid #ffbd35;outline-offset:-5px}
+.story-player{position:relative;aspect-ratio:1672/941;background:#101b36;overflow:hidden}
+.story-thumbnail{display:block;width:100%;height:100%;object-fit:contain}
 .story-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.story-episode-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px}
+.story-start{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:58px;height:58px;border:0;border-radius:50%;padding:0;background:transparent;cursor:pointer}
+.story-play-icon{display:block;width:58px;height:58px;border-radius:50%;filter:drop-shadow(0 3px 8px #24104c80);transition:transform .15s}
+.story-play-icon img{display:block;width:100%;height:100%;object-fit:contain}
+.story-start:hover .story-play-icon{transform:scale(1.08)}
+.story-start:focus-visible{outline:3px solid #ffbd35;outline-offset:2px}
+@media(max-width:480px){.story-start,.story-play-icon{width:50px;height:50px}.story-episode-row{min-height:50px}}
 .story-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 .bedtime-main .story-description{font-size:18px;line-height:1.65;margin:0;max-width:none}
 .story-lesson{width:100%;padding:16px;border-radius:16px;background:#f3edff;color:#60428c;margin-top:auto}
@@ -87,14 +88,12 @@
 <p>Settle in with Momo and Bibi for a gentle story together.</p>
 <section class="story-grid" aria-label="Bedtime stories">
 <article class="story-card">
-<div class="story-player" data-video="3wISfxsVHcs" data-start="12" data-story-title="The Little Star Who Couldn’t Sleep">
-<button class="story-start" type="button" aria-labelledby="ep01-play ep01-title"><img class="story-thumbnail" src="/assets/img/stories/little-star.webp" width="1672" height="941" alt="" loading="lazy"><span class="story-play-icon" aria-hidden="true"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></span><span class="story-sr" id="ep01-play">Play story</span></button></div>
-<div class="story-body"><span class="story-episode">EP.01</span><h2 id="ep01-title">The Little Star Who Couldn’t Sleep</h2>
+<div class="story-player" data-video="3wISfxsVHcs" data-start="12" data-story-title="The Little Star Who Couldn’t Sleep"><img class="story-thumbnail" src="/assets/img/stories/little-star.webp" width="1672" height="941" alt="" loading="lazy"></div>
+<div class="story-body"><div class="story-episode-row"><span class="story-episode">EP.01</span><button class="story-start" type="button" aria-label="Play episode 01" aria-describedby="ep01-title"><span class="story-play-icon" aria-hidden="true"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></span></button></div><h2 id="ep01-title">The Little Star Who Couldn’t Sleep</h2>
 <p class="story-description">A magical bedtime story about a little star who struggles to fall asleep and discovers the peaceful magic of slowing down, relaxing, and finding comfort in the night.</p><div class="story-lesson"><strong>Learning theme</strong><p>Relaxation, bedtime routines &amp; emotional comfort.</p></div></div></article>
 <article class="story-card">
-<div class="story-player" data-video="VaK7KSj5YcY" data-start="5" data-story-title="The Little Cloud Who Was Afraid to Rain">
-<button class="story-start" type="button" aria-labelledby="ep02-play ep02-title"><img class="story-thumbnail" src="/assets/img/stories/little-rain-cloud.webp" width="1672" height="941" alt="" loading="lazy"><span class="story-play-icon" aria-hidden="true"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></span><span class="story-sr" id="ep02-play">Play story</span></button></div>
-<div class="story-body"><span class="story-episode">EP.02</span><h2 id="ep02-title">The Little Cloud Who Was Afraid to Rain</h2>
+<div class="story-player" data-video="VaK7KSj5YcY" data-start="5" data-story-title="The Little Cloud Who Was Afraid to Rain"><img class="story-thumbnail" src="/assets/img/stories/little-rain-cloud.webp" width="1672" height="941" alt="" loading="lazy"></div>
+<div class="story-body"><div class="story-episode-row"><span class="story-episode">EP.02</span><button class="story-start" type="button" aria-label="Play episode 02" aria-describedby="ep02-title"><span class="story-play-icon" aria-hidden="true"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></span></button></div><h2 id="ep02-title">The Little Cloud Who Was Afraid to Rain</h2>
 <p class="story-description">A heartwarming story about a little cloud who learns that it's okay to express feelings, let go of worries, and embrace every emotion.</p><div class="story-lesson"><strong>Learning theme</strong><p>Understanding feelings &amp; emotional expression.</p></div></div></article>
 <article class="story-card">
 <div class="story-soon-art" aria-hidden="true"><span>🐉</span><span class="story-soon-label">Coming soon</span></div>
@@ -121,6 +120,6 @@
 <footer class="bedtime-footer"><a href="/privacy-policy.html">Privacy Policy</a><p>© 2026 Momo Kids Lab. All rights reserved.</p></footer>
 <script src="/assets/languages.js?v=20261213-six-stories" defer></script>
 <script src="/assets/site-music.js?v=20261213-story-silence" defer></script>
-<script src="/assets/bedtime-stories.js?v=20261213-inline-play" defer></script>
+<script src="/assets/bedtime-stories.js?v=20261213-static-row-play" defer></script>
 </body>
 </html>
