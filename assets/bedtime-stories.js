@@ -1,21 +1,34 @@
-/* Load stories only after a click. Only one story plays at a time. */
+/* Keep the video box and episode/action row the same size while playing. */
 (function(){
 'use strict';
 const players=Array.from(document.querySelectorAll('.story-player'));
-const covers=new Map(players.map(p=>[p,p.innerHTML]));
-function stop(player){const frame=player.querySelector('iframe');if(frame){frame.remove();player.innerHTML=covers.get(player);}}
+const covers=new Map(players.map(player=>[player,player.innerHTML]));
+function stop(player){
+  const frame=player.querySelector('iframe');
+  if(frame)player.innerHTML=covers.get(player);
+  const button=player.closest('.story-card')?.querySelector('.story-start');
+  if(button){button.disabled=false;button.setAttribute('aria-pressed','false');}
+}
 document.addEventListener('click',function(event){
-const button=event.target.closest('.story-start');if(!button)return;
-const player=button.closest('.story-player');
-players.forEach(other=>{if(other!==player)stop(other)});
-const music=document.getElementById('momo-background-music');if(music){music.muted=true;music.pause()}
-const frame=document.createElement('iframe');
-const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',start:player.dataset.start||'0'});
-frame.src='https://www.youtube-nocookie.com/embed/'+player.dataset.video+'?'+params;
-frame.title=player.querySelector('h2')?.textContent||document.getElementById(button.getAttribute('aria-labelledby').split(' ')[1]).textContent;
-frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
-frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
-player.replaceChildren(frame);
+  const button=event.target.closest('.story-start');
+  if(!button)return;
+  const card=button.closest('.story-card');
+  const player=card?.querySelector('.story-player[data-video]');
+  if(!player)return;
+  players.forEach(other=>{if(other!==player)stop(other)});
+  const music=document.getElementById('momo-background-music');
+  if(music){music.muted=true;music.pause();}
+  if(player.querySelector('iframe'))return;
+  const frame=document.createElement('iframe');
+  const params=new URLSearchParams({autoplay:'1',playsinline:'1',rel:'0',start:player.dataset.start||'0'});
+  frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(player.dataset.video)+'?'+params;
+  frame.title=player.dataset.storyTitle||'Bedtime story';
+  frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.allowFullscreen=true;
+  frame.referrerPolicy='strict-origin-when-cross-origin';
+  player.replaceChildren(frame);
+  button.disabled=true;
+  button.setAttribute('aria-pressed','true');
 });
 window.addEventListener('pagehide',()=>players.forEach(stop));
 })();
