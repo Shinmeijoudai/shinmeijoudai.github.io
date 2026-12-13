@@ -23,6 +23,18 @@
 .bedtime-footer{text-align:center;padding:24px;color:#594577;font-size:15px}
 .bedtime-footer a{color:inherit}
 @media(max-width:600px){.bedtime-main{padding:18px 16px 48px}.bedtime-page .nav-links{order:3;width:100%;font-size:15px}.bedtime-page .nav-links a{padding:8px 10px}.bedtime-art{margin-bottom:20px}}
+
+.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:36px 0}
+.story-card{display:flex;flex-direction:column;overflow:hidden;text-align:left;background:#fff;border:2px solid #e7d9fa;border-radius:24px;box-shadow:0 6px 0 #dfcff3}
+.story-cover{display:block;overflow:hidden;line-height:0}
+.story-cover img{width:100%;height:auto;aspect-ratio:1672/941;transition:transform .2s ease}
+.story-cover:hover img{transform:scale(1.025)}
+.story-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:22px;flex:1}
+.story-episode{font-weight:800;color:#7043a2;font-size:15px}
+.bedtime-main .story-card h2{font-size:clamp(24px,2.5vw,30px);line-height:1.2;margin:0}
+.story-body .btn{margin-top:auto}
+@media(max-width:640px){.story-grid{grid-template-columns:1fr;gap:26px}.story-body{padding:20px}}
+@media(prefers-reduced-motion:reduce){.story-cover img{transition:none}.story-cover:hover img{transform:none}}
 </style>
 </head>
 <body class="bedtime-page">
@@ -53,13 +65,29 @@
 <h1>Bedtime Story</h1>
 <h2>A little story before sweet dreams.</h2>
 <p>Settle in with Momo and Bibi for a gentle story together.</p>
+<section class="story-grid" aria-label="Bedtime stories">
+<article class="story-card">
+<a class="story-cover" href="https://www.youtube.com/watch?v=3wISfxsVHcs&amp;t=12s" target="_blank" rel="noopener noreferrer" aria-labelledby="3wISfxsVHcs-title">
+<img src="/assets/img/stories/little-star.webp" width="1672" height="941" alt="The Little Star Who Couldn’t Sleep" loading="lazy">
+</a>
+<div class="story-body"><span class="story-episode">Episode 01</span><h2 id="3wISfxsVHcs-title">The Little Star Who Couldn’t Sleep</h2>
+<a class="btn btn-sun" href="https://www.youtube.com/watch?v=3wISfxsVHcs&amp;t=12s" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+</article>
+<article class="story-card">
+<a class="story-cover" href="https://www.youtube.com/watch?v=VaK7KSj5YcY&amp;t=5s" target="_blank" rel="noopener noreferrer" aria-labelledby="VaK7KSj5YcY-title">
+<img src="/assets/img/stories/little-rain-cloud.webp" width="1672" height="941" alt="The Little Cloud Who Was Afraid to Rain" loading="lazy">
+</a>
+<div class="story-body"><span class="story-episode">Episode 02</span><h2 id="VaK7KSj5YcY-title">The Little Cloud Who Was Afraid to Rain</h2>
+<a class="btn btn-sun" href="https://www.youtube.com/watch?v=VaK7KSj5YcY&amp;t=5s" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+</article>
+</section>
 <div class="bedtime-actions">
 <a class="btn btn-sun" href="https://www.youtube.com/@MomoNova-Studio/playlists" target="_blank" rel="noopener noreferrer">Explore our stories on YouTube</a>
 <a class="btn btn-cloud" href="/">Back to home</a>
 </div>
 </main>
 <footer class="bedtime-footer"><a href="/privacy-policy.html">Privacy Policy</a><p>© 2026 Momo Kids Lab. All rights reserved.</p></footer>
-<script src="/assets/languages.js?v=20261213-bedtime-story" defer></script>
+<script src="/assets/languages.js?v=20261213-bedtime-episodes" defer></script>
 <script src="/assets/site-music.js?v=20261202-volume-resume" defer></script>
 </body>
 </html>

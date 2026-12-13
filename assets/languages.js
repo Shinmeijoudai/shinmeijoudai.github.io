@@ -1,5 +1,11 @@
 /* Local translations for all Momo Kids Lab website pages. */
 const translations = {
+"Bedtime stories":{"es":"Cuentos para dormir","th":"นิทานก่อนนอน","zh-CN":"睡前故事","ja":"おやすみのお話"},
+"Episode 01":{"es":"Episodio 01","th":"ตอนที่ 01","zh-CN":"第01集","ja":"第1話"},
+"Episode 02":{"es":"Episodio 02","th":"ตอนที่ 02","zh-CN":"第02集","ja":"第2話"},
+"The Little Star Who Couldn’t Sleep":{"es":"La estrellita que no podía dormir","th":"ดาวดวงน้อยที่นอนไม่หลับ","zh-CN":"睡不着的小星星","ja":"眠れない小さなお星さま"},
+"The Little Cloud Who Was Afraid to Rain":{"es":"La nubecita que tenía miedo de llover","th":"เมฆน้อยที่กลัวการโปรยฝน","zh-CN":"害怕下雨的小云朵","ja":"雨を降らせるのがこわい小さな雲"},
+"Watch on YouTube":{"es":"Ver en YouTube","th":"ดูบน YouTube","zh-CN":"在 YouTube 上观看","ja":"YouTubeで見る"},
 "Bedtime Story":{"es":"Cuentos para dormir","th":"นิทานก่อนนอน","zh-CN":"睡前故事","ja":"おやすみのお話"},
 "A little story before sweet dreams.":{"es":"Un pequeño cuento antes de soñar.","th":"นิทานเรื่องเล็ก ๆ ก่อนนอนหลับฝันดี","zh-CN":"听一个小故事，进入甜甜的梦乡。","ja":"すてきな夢の前に、小さなお話を。"},
 "Settle in with Momo and Bibi for a gentle story together.":{"es":"Ponte cómodo con Momo y Bibi para disfrutar juntos de un cuento tranquilo.","th":"มาพักผ่อนกับโมโม่และบีบี้ แล้วฟังนิทานแสนอบอุ่นไปด้วยกัน","zh-CN":"和 Momo、Bibi 一起，安静地享受温柔的故事时光。","ja":"モモとビビと一緒に、ゆったりとやさしいお話を楽しもう。"},
