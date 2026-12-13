@@ -347,14 +347,16 @@ body.beta-open{overflow:hidden}
 /* Momo TV: the supplied artwork, with click-to-start YouTube playback. */
 .momo-tv-section{padding:56px 0 18px;background:linear-gradient(180deg,#eaf6ff,#f3fbff)}
 /* Nine-slice the artwork so the bezel wraps a true 16:9 screen. */
-.momo-tv{position:relative;width:min(100%,1120px);margin-inline:auto;isolation:isolate;box-sizing:border-box;border-style:solid;border-color:transparent;border-width:clamp(68px,13.5vw,148px) clamp(18px,10.8vw,120px) clamp(48px,9.2vw,104px);border-image-source:url('/assets/img/momo-tv-frame-v2.webp');border-image-slice:260 220 170 220 fill;border-image-repeat:stretch}
+.momo-tv{--tv-top:clamp(68px,13.5vw,148px);--tv-side:clamp(18px,10.8vw,120px);--tv-bottom:clamp(48px,9.2vw,104px);position:relative;width:min(100%,1120px);margin-inline:auto;isolation:isolate;box-sizing:border-box;border-style:solid;border-color:transparent;border-width:var(--tv-top) var(--tv-side) var(--tv-bottom)}
+/* The bezel is a foreground layer; the player is physically beneath it. */
+.momo-tv::after{content:"";position:absolute;inset:calc(-1 * var(--tv-top)) calc(-1 * var(--tv-side)) calc(-1 * var(--tv-bottom));z-index:2;pointer-events:none;box-sizing:border-box;border-style:solid;border-color:transparent;border-width:var(--tv-top) var(--tv-side) var(--tv-bottom);border-image-source:url('/assets/img/momo-tv-frame-v2.webp');border-image-slice:260 220 170 220 fill;border-image-repeat:stretch}
 .momo-tv-frame{display:none}
-.momo-tv-screen{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1932}
+.momo-tv-screen{position:relative;z-index:0;width:calc(100% + 8px);margin:-2.25px -4px;aspect-ratio:16/9;overflow:hidden;border-radius:0;background:#0b1932}
 .momo-tv-screen iframe{position:absolute;inset:0;display:block;border:0;width:100%;height:100%;background:#000}
 .momo-tv-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;height:100%;padding:8px;border:0;background:radial-gradient(ellipse at center,#294c7c,#0b1932 80%);color:#fff;font:700 clamp(12px,1.5vw,18px)/1.4 system-ui,sans-serif;cursor:pointer}
 .momo-tv-play img{width:clamp(32px,6vw,80px);height:auto;transition:transform .18s ease}
 .momo-tv-play:hover img{transform:scale(1.08)}
 .momo-tv-play:focus-visible{outline:4px solid #ffcd45;outline-offset:-5px}
 .momo-tv-note{text-align:center;color:#476681;font-size:14px;margin:16px 0 0;line-height:1.6}
-@media(max-width:640px){.momo-tv-section{padding:30px 0 12px}.momo-tv-section .wrap{padding-inline:12px}.momo-tv{border-width:clamp(54px,16vw,85px) clamp(8px,4vw,22px) clamp(38px,10vw,60px)}.momo-tv-screen{border-radius:9px}.momo-tv-play{gap:4px}.momo-tv-note{font-size:13px;margin-top:12px}}
+@media(max-width:640px){.momo-tv-section{padding:30px 0 12px}.momo-tv-section .wrap{padding-inline:12px}.momo-tv{--tv-top:clamp(54px,16vw,85px);--tv-side:clamp(8px,4vw,22px);--tv-bottom:clamp(38px,10vw,60px)}.momo-tv-play{gap:4px}.momo-tv-note{font-size:13px;margin-top:12px}}
 @media(prefers-reduced-motion:reduce){.momo-tv-play img{transition:none}.momo-tv-play:hover img{transform:none}}
