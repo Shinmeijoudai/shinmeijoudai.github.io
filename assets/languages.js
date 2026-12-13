@@ -1,5 +1,10 @@
 /* Local translations for all Momo Kids Lab website pages. */
 const translations = {
+"Bedtime Story":{"es":"Cuentos para dormir","th":"นิทานก่อนนอน","zh-CN":"睡前故事","ja":"おやすみのお話"},
+"A little story before sweet dreams.":{"es":"Un pequeño cuento antes de soñar.","th":"นิทานเรื่องเล็ก ๆ ก่อนนอนหลับฝันดี","zh-CN":"听一个小故事，进入甜甜的梦乡。","ja":"すてきな夢の前に、小さなお話を。"},
+"Settle in with Momo and Bibi for a gentle story together.":{"es":"Ponte cómodo con Momo y Bibi para disfrutar juntos de un cuento tranquilo.","th":"มาพักผ่อนกับโมโม่และบีบี้ แล้วฟังนิทานแสนอบอุ่นไปด้วยกัน","zh-CN":"和 Momo、Bibi 一起，安静地享受温柔的故事时光。","ja":"モモとビビと一緒に、ゆったりとやさしいお話を楽しもう。"},
+"Explore our stories on YouTube":{"es":"Descubre nuestros cuentos en YouTube","th":"ดูนิทานของเราบน YouTube","zh-CN":"在 YouTube 上探索我们的故事","ja":"YouTubeでお話を探す"},
+"Back to home":{"es":"Volver al inicio","th":"กลับหน้าหลัก","zh-CN":"返回首页","ja":"ホームに戻る"},
 "Register for updates":{"es":"Regístrate para novedades","th":"ลงทะเบียนรับข่าวอัปเดต","zh-CN":"报名接收更新","ja":"更新情報に登録"},
 "Ages 3–7":{"es":"De 3 a 7 años","th":"วัย 3–7 ปี","zh-CN":"3–7岁","ja":"3〜7歳"},
 "Register":{"es":"Regístrate","th":"ลงทะเบียน","zh-CN":"报名","ja":"登録する"},
@@ -1590,7 +1595,7 @@ const translations = {
       'zh-CN':originalTitle.includes('Privacy')?'Momo Kids Lab — 隐私政策':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — 为好奇的孩子设计的学习游戏',
       ja:originalTitle.includes('Privacy')?'Momo Kids Lab — プライバシーポリシー':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — 子どもの好奇心を育む知育ゲーム'
     };
-    document.title=titles[language];
+    document.title=originalTitle.includes('Bedtime Story') ? (language==='en' ? originalTitle : ({es:'Momo Kids Lab — Cuentos para dormir',th:'Momo Kids Lab — นิทานก่อนนอน','zh-CN':'Momo Kids Lab — 睡前故事',ja:'Momo Kids Lab — おやすみのお話'}[language] || originalTitle)) : titles[language];
     try{localStorage.setItem('momo-site-language',language)}catch(_){}
     document.dispatchEvent(new CustomEvent('momo-language-change',{detail:{language}}));
   }
