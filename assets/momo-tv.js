@@ -15,7 +15,7 @@ button.addEventListener('click',event=>{
   iframe=document.createElement('iframe');
   iframe.title=(copy[document.documentElement.lang]||copy.en).label;
   const url=new URL('https://www.youtube-nocookie.com/embed/2603TiR8VqM');
-  const params={autoplay:'1',mute:'0',loop:'1',playlist:'8XTjZ3HhFVI,hiKnaeC-LvI,mo5wdbwEUOU',playsinline:'1',controls:'1',rel:'0',enablejsapi:'1',origin:location.origin};
+  const params={autoplay:'1',mute:'0',loop:'1',playlist:'2603TiR8VqM,8XTjZ3HhFVI,hiKnaeC-LvI,mo5wdbwEUOU',playsinline:'1',controls:'1',rel:'0',enablejsapi:'1',origin:location.origin};
   Object.entries(params).forEach(([key,value])=>url.searchParams.set(key,value));
   iframe.src=url.href;iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';iframe.allowFullscreen=true;
   iframe.referrerPolicy='strict-origin-when-cross-origin';
