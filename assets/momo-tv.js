@@ -1,0 +1,34 @@
+/* No YouTube player or media playback is loaded before a visitor presses Play. */
+(function(){
+'use strict';
+const shell=document.querySelector('.momo-tv'),screen=shell?.querySelector('.momo-tv-screen'),button=shell?.querySelector('.momo-tv-play');
+if(!button)return;
+const copy={en:{play:'Click to play',label:'Play Momo Kids Lab video',note:'Starts when you press Play · Loops after playback begins'},th:{play:'กดเพื่อเล่น',label:'เล่นวิดีโอ Momo Kids Lab',note:'กด Play เพื่อเริ่มชม · วิดีโอเล่นวนหลังเริ่มเล่น'},es:{play:'Pulsa para reproducir',label:'Reproducir vídeo de Momo Kids Lab',note:'Pulsa reproducir para empezar · El vídeo se repite después'},'zh-CN':{play:'点击播放',label:'播放 Momo Kids Lab 视频',note:'按播放后才会开始 · 开始后循环播放'},ja:{play:'押して再生',label:'Momo Kids Labの動画を再生',note:'再生ボタンを押すと開始・再生後はループします'}};
+let iframe=null,videoHasSoundFocus=false;
+const background=()=>document.getElementById('momo-background-music');
+function pauseBackground(){const audio=background();if(audio){audio.muted=true;audio.pause();}}
+function translate(){const text=copy[document.documentElement.lang]||copy.en;document.querySelectorAll('[data-tv]').forEach(el=>el.textContent=text[el.dataset.tv]);button.setAttribute('aria-label',text.label);if(iframe)iframe.title=text.label;}
+button.addEventListener('click',event=>{
+  event.stopPropagation();
+  if(iframe)return;
+  videoHasSoundFocus=true;pauseBackground();
+  iframe=document.createElement('iframe');
+  iframe.title=(copy[document.documentElement.lang]||copy.en).label;
+  const url=new URL('https://www.youtube-nocookie.com/embed/2603TiR8VqM');
+  const params={autoplay:'1',mute:'0',loop:'1',playlist:'2603TiR8VqM',playsinline:'1',controls:'1',rel:'0',enablejsapi:'1',origin:location.origin};
+  Object.entries(params).forEach(([key,value])=>url.searchParams.set(key,value));
+  iframe.src=url.href;iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';iframe.allowFullscreen=true;
+  iframe.referrerPolicy='strict-origin-when-cross-origin';
+  shell.classList.add('is-loaded');screen.replaceChildren(iframe);iframe.focus();
+});
+background()?.addEventListener('play',()=>{if(videoHasSoundFocus)pauseBackground();});
+document.addEventListener('click',event=>{
+  if(iframe&&event.target.closest('#momo-music-toggle')){
+    videoHasSoundFocus=false;
+    iframe.contentWindow?.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}), 'https://www.youtube-nocookie.com');
+  }
+},true);
+document.addEventListener('momo-language-change',translate);
+new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+translate();
+})();

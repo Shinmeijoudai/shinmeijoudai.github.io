@@ -14,7 +14,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" as="image" href="assets/img/hero.webp">
-<link rel="stylesheet" href="assets/site.css?v=20261211-click-motion">
+<link rel="stylesheet" href="assets/site.css?v=20261213-tv">
 <link rel="stylesheet" href="assets/immersive.css?v=20261126-immersive">
 <link rel="stylesheet" href="/assets/dreamy-beta.css?v=20261211-beta">
 </head>
@@ -89,6 +89,23 @@
 </header>
 
 <main id="main">
+
+<section class="momo-tv-section" id="momo-tv" aria-label="Momo Kids Lab TV">
+  <div class="wrap">
+    <div class="momo-tv">
+      <img class="momo-tv-frame" src="/assets/img/momo-tv-frame.webp" width="1672" height="941" alt="Momo Kids Lab TV frame with colorful stars and a rainbow" loading="lazy">
+      <div class="momo-tv-screen">
+        <button class="momo-tv-play" type="button" aria-label="Play Momo Kids Lab video">
+          <img src="/assets/img/youtube-play-red.webp" width="72" height="72" alt="" loading="lazy">
+          <span data-tv="play">Click to play</span>
+        </button>
+      </div>
+    </div>
+    <p class="momo-tv-note" data-tv="note">Starts when you press Play · Loops after playback begins</p>
+    <noscript><p class="momo-tv-note"><a href="https://www.youtube.com/watch?v=2603TiR8VqM" target="_blank" rel="noopener noreferrer">Watch Momo Kids Lab on YouTube</a></p></noscript>
+  </div>
+</section>
+
 
 <section id="games" class="sec games">
   <div class="wrap games-inner">
@@ -336,6 +353,7 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
 <script src="assets/news-popup.js?v=20261202-platform-testing" defer></script>
 <script src="/assets/dreamy-beta.js?v=20261211-limited-tester" defer></script>
 <script src="/assets/trailer-motion.js?v=20261211-click-motion" defer></script>
+<script src="/assets/momo-tv.js?v=20261213-click-play" defer></script>
 </body>
 </html>
 
