@@ -391,3 +391,17 @@ body.beta-open{overflow:hidden}
  .nav-links a:hover,.nav-links a:focus-visible{background:#eaf6ff}
  .nav .nav-mobile-register{display:block}
 }
+
+
+/* Desktop header alignment: keep every control in a compact centered group.
+   Avoid space-between distributing large empty gaps on wide screens. */
+@media (min-width:1331px){
+ .nav{max-width:1500px;justify-content:center;gap:clamp(10px,1vw,18px)}
+ .nav-links{flex:0 0 auto;gap:4px}
+ .nav .brand{margin-right:clamp(6px,1.2vw,20px)}
+ .nav .language-picker{margin-left:0}
+}
+@media (min-width:821px) and (max-width:1330px){
+ .nav{justify-content:center;column-gap:12px;row-gap:10px}
+ .nav .language-picker{margin-left:0}
+}
