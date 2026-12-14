@@ -8,11 +8,11 @@
 <link rel="canonical" href="https://momokidslab.com/bedtime-story/">
 <meta name="theme-color" content="#eee8ff">
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="stylesheet" href="/assets/site.css?v=20261213-tv-original-ratio">
+<link rel="stylesheet" href="/assets/site.css?v=20261214-nav-responsive">
 <style>
 .bedtime-page{background:linear-gradient(180deg,#eaf6ff 0%,#f1eaff 62%,#fff6e9 100%);min-height:100vh}
 .bedtime-page .nav{flex-wrap:wrap}
-.bedtime-page .nav-links{flex-wrap:wrap;justify-content:center}
+.bedtime-page .nav-links{justify-content:center}
 .bedtime-page .nav-links [aria-current="page"]{background:#eee4ff;color:#65349b}
 .bedtime-main{max-width:1040px;margin:auto;padding:24px 24px 72px;text-align:center}
 .bedtime-art{width:min(100%,860px);height:auto;margin:0 auto 26px}
@@ -65,7 +65,7 @@
       <img src="/assets/img/momo-face.webp" alt="" width="52" height="52">
       <span><span class="brand-name">Momo <span>Kids</span> Lab</span><span class="brand-tag">PLAY · LEARN · GROW</span></span>
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="main-nav-links">
       <a href="/#games">Games</a>
       <a href="/#meet-momo">Meet Momo</a>
       <a href="/bedtime-story/" aria-current="page">Bedtime Story</a>
@@ -80,6 +80,7 @@
       <option value="zh-CN" lang="zh-CN">简体中文</option>
       <option value="ja" lang="ja">日本語</option>
     </select></label>
+    <button class="nav-menu-toggle" type="button" aria-controls="main-nav-links" aria-expanded="false" aria-label="Open menu"><span class="menu-icon" aria-hidden="true"></span></button>
   </nav></header>
 <main class="bedtime-main" id="main">
 <img class="bedtime-art" src="/assets/img/bedtime-story-logo.webp" width="1536" height="1024" alt="Momo and Bibi reading a storybook beneath a sleepy moon and stars, with the Momo Kids Lab Bedtime Story logo" fetchpriority="high">
@@ -121,5 +122,6 @@
 <script src="/assets/languages.js?v=20261213-six-stories" defer></script>
 <script src="/assets/site-music.js?v=20261213-story-silence" defer></script>
 <script src="/assets/bedtime-stories.js?v=20261213-ep04" defer></script>
+<script src="/assets/mobile-nav.js?v=20261214-mobile-menu" defer></script>
 </body>
 </html>
