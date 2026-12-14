@@ -358,3 +358,19 @@ body.beta-open{overflow:hidden}
 .momo-tv-note{text-align:center;color:#476681;font-size:14px;margin:16px 0 0;line-height:1.6}
 @media(max-width:640px){.momo-tv-section{padding:30px 0 12px}.momo-tv-section .wrap{padding-inline:12px}.momo-tv-play{gap:4px}.momo-tv-note{font-size:13px;margin-top:12px}}
 @media(prefers-reduced-motion:reduce){.momo-tv-play img{transition:none}.momo-tv-play:hover img{transform:none}}
+
+
+/* Keep translated navigation labels on one line, including Japanese.
+   Give desktop menus enough width and allow a second *row* on narrower laptops. */
+@media (min-width:821px){
+  .nav{width:100%;max-width:1720px;box-sizing:border-box}
+  .nav-links{flex:0 0 auto;flex-wrap:nowrap}
+  .nav-links a{white-space:nowrap;word-break:keep-all;overflow-wrap:normal}
+  .nav .brand,.nav .language-picker,.nav > [data-open-news]{flex-shrink:0}
+  .nav > [data-open-news]{white-space:nowrap}
+}
+@media (min-width:821px) and (max-width:1450px){
+  .nav{flex-wrap:wrap;justify-content:center}
+  .nav-links{order:10;width:100%;justify-content:center}
+  .nav .brand{margin-right:auto}
+}
