@@ -38,7 +38,7 @@
 
 .story-player{position:relative;aspect-ratio:1672/941;background:#101b36;overflow:hidden}
 .story-thumbnail{display:block;width:100%;height:100%;object-fit:contain}
-.story-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.story-player iframe,.story-player video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .story-episode-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px}
 .story-start{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:58px;height:58px;border:0;border-radius:50%;padding:0;background:transparent;cursor:pointer}
 .story-play-icon{display:block;width:58px;height:58px;border-radius:50%;filter:drop-shadow(0 3px 8px #24104c80);transition:transform .15s}
@@ -100,9 +100,9 @@
 <div class="story-body"><div class="story-episode-row"><span class="story-episode">EP.03</span><button class="story-start" type="button" aria-label="Play episode 03" aria-describedby="ep03-title"><span class="story-play-icon" aria-hidden="true"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></span></button></div><h2 id="ep03-title">The Little Dragon with a Big Feeling</h2>
 <p class="story-description">Join Ember, a little dragon who learns how to understand his anger, take calming breaths, and make kind choices when big feelings arise. A gentle story that teaches children healthy ways to express their emotions and practice patience.</p><div class="story-lesson"><strong>Learning theme</strong><p>Managing anger &amp; big emotions.</p></div></div></article>
 <article class="story-card">
-<div class="story-cover story-upcoming-cover"><img src="/assets/img/stories/ep04-cover.webp" width="1672" height="941" alt="" loading="lazy" decoding="async"><span class="story-soon-label">Coming soon</span></div>
-<div class="story-body"><span class="story-episode">EP.04</span><h2 id="ep04-title">The Bunny Who Was Afraid of the Dark</h2>
-<p class="story-description">Follow Luna on a magical nighttime adventure as she discovers that darkness can be beautiful and that courage begins with small steps. A comforting story that helps children understand their fears, build confidence, and feel safe at bedtime.</p><div class="story-lesson"><strong>Learning theme</strong><p>Overcoming fear &amp; finding courage.</p></div><span class="story-soon-badge">Coming soon</span></div></article>
+<div class="story-player" data-source="/assets/ep04-luna.mp4" data-story-title="The Bunny Who Was Afraid of the Dark"><img class="story-thumbnail" src="/assets/img/stories/ep04-cover.webp" width="1672" height="941" alt="" loading="lazy" decoding="async"></div>
+<div class="story-body"><div class="story-episode-row"><span class="story-episode">EP.04</span><button class="story-start" type="button" aria-label="Play episode 04" aria-describedby="ep04-title"><span class="story-play-icon" aria-hidden="true"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></span></button></div><h2 id="ep04-title">The Bunny Who Was Afraid of the Dark</h2>
+<p class="story-description">Follow Luna on a magical nighttime adventure as she discovers that darkness can be beautiful and that courage begins with small steps. A comforting story that helps children understand their fears, build confidence, and feel safe at bedtime.</p><div class="story-lesson"><strong>Learning theme</strong><p>Overcoming fear &amp; finding courage.</p></div></div></article>
 <article class="story-card">
 <div class="story-cover story-upcoming-cover"><img src="/assets/img/stories/ep05-cover.webp" width="1672" height="941" alt="" loading="lazy" decoding="async"><span class="story-soon-label">Coming soon</span></div>
 <div class="story-body"><span class="story-episode">EP.05</span><h2 id="ep05-title">The Hedgehog Who Needed a Hug</h2>
@@ -120,6 +120,6 @@
 <footer class="bedtime-footer"><a href="/privacy-policy.html">Privacy Policy</a><p>© 2026 Momo Kids Lab. All rights reserved.</p></footer>
 <script src="/assets/languages.js?v=20261213-six-stories" defer></script>
 <script src="/assets/site-music.js?v=20261213-story-silence" defer></script>
-<script src="/assets/bedtime-stories.js?v=20261213-static-row-play" defer></script>
+<script src="/assets/bedtime-stories.js?v=20261213-ep04" defer></script>
 </body>
 </html>
