@@ -1,0 +1,1641 @@
+/* Local translations for all Momo Kids Lab website pages. */
+const translations = {
+  ...(window.momoAdditionalTranslations || {}),
+"Play story":{"es":"Reproducir cuento","th":"เล่นนิทาน","zh-CN":"播放故事","ja":"お話を再生"},
+"Learning theme":{"es":"Lo que aprenderán","th":"สิ่งที่จะได้เรียนรู้","zh-CN":"学习主题","ja":"学びのテーマ"},
+"The Little Dragon with a Big Feeling":{"es":"El dragoncito con una gran emoción","th":"มังกรน้อยกับอารมณ์ที่ยิ่งใหญ่","zh-CN":"情绪强烈的小龙","ja":"大きな気持ちを抱えた小さなドラゴン"},
+"The Bunny Who Was Afraid of the Dark":{"es":"La conejita que temía a la oscuridad","th":"กระต่ายน้อยที่กลัวความมืด","zh-CN":"害怕黑暗的小兔子","ja":"暗闇がこわい小さなうさぎ"},
+"The Hedgehog Who Needed a Hug":{"es":"El erizo que necesitaba un abrazo","th":"เม่นน้อยที่อยากได้อ้อมกอด","zh-CN":"需要拥抱的小刺猬","ja":"ぎゅっとしてほしいハリネズミ"},
+"The Frog Who Wanted Butterfly Wings":{"es":"La ranita que quería alas de mariposa","th":"กบน้อยที่อยากมีปีกผีเสื้อ","zh-CN":"想要蝴蝶翅膀的小青蛙","ja":"蝶の羽がほしかったカエル"},
+"Relaxation, bedtime routines & emotional comfort.":{"es":"Relajación, rutinas para dormir y bienestar emocional.","th":"การผ่อนคลาย กิจวัตรก่อนนอน และความอบอุ่นใจ","zh-CN":"放松、睡前习惯与情感安慰。","ja":"リラックス、就寝前の習慣、心の安心。"},
+"Understanding feelings & emotional expression.":{"es":"Comprender y expresar los sentimientos.","th":"การเข้าใจและแสดงออกทางอารมณ์","zh-CN":"理解与表达情绪。","ja":"気持ちの理解と感情表現。"},
+"Managing anger & big emotions.":{"es":"Manejar la ira y las emociones intensas.","th":"การรับมือกับความโกรธและอารมณ์รุนแรง","zh-CN":"管理愤怒与强烈情绪。","ja":"怒りや大きな感情との付き合い方。"},
+"Overcoming fear & finding courage.":{"es":"Superar el miedo y encontrar valor.","th":"การก้าวข้ามความกลัวและค้นพบความกล้าหาญ","zh-CN":"克服恐惧、寻找勇气。","ja":"怖さを乗り越え、勇気を見つけること。"},
+"Accepting sadness, empathy & emotional comfort.":{"es":"Aceptar la tristeza, la empatía y el consuelo.","th":"การยอมรับความเศร้า ความเห็นอกเห็นใจ และการปลอบโยน","zh-CN":"接纳悲伤、同理心与情感安慰。","ja":"悲しみを受け止め、共感し、心をいたわること。"},
+"Self-acceptance, self-worth & self-love.":{"es":"Aceptarse, valorarse y quererse.","th":"การยอมรับ เห็นคุณค่า และรักตัวเอง","zh-CN":"自我接纳、自我价值与自爱。","ja":"自分を受け入れ、大切にし、好きになること。"},
+"A magical bedtime story about a little star who struggles to fall asleep and discovers the peaceful magic of slowing down, relaxing, and finding comfort in the night.":{"es":"Un cuento mágico para dormir sobre una estrellita a la que le cuesta conciliar el sueño y que descubre la calma de ir más despacio, relajarse y sentirse a gusto en la noche.","th":"นิทานก่อนนอนแสนมหัศจรรย์ของดาวดวงน้อยที่นอนไม่หลับ และค้นพบความสงบจากการค่อย ๆ ชะลอจังหวะ ผ่อนคลาย และรู้สึกอบอุ่นปลอดภัยในยามค่ำคืน","zh-CN":"一个神奇的睡前故事：睡不着的小星星发现，慢下来、放松身心，就能在夜晚找到平静与安心。","ja":"眠れない小さなお星さまが、ゆっくり過ごし、体と心をゆるめ、夜に安心を見つける魔法に気づくお話です。"},
+"A heartwarming story about a little cloud who learns that it's okay to express feelings, let go of worries, and embrace every emotion.":{"es":"Un cuento entrañable sobre una nubecita que aprende que está bien expresar lo que siente, dejar ir las preocupaciones y aceptar todas sus emociones.","th":"เรื่องราวอบอุ่นหัวใจของเมฆน้อยที่เรียนรู้ว่า การแสดงความรู้สึก ปล่อยวางความกังวล และยอมรับทุกอารมณ์เป็นเรื่องที่ทำได้","zh-CN":"一个温暖的故事：小云朵学会表达感受、放下担忧，并接纳每一种情绪。","ja":"小さな雲が、気持ちを表し、心配を手放し、どんな感情も受け止めてよいと学ぶ心温まるお話です。"},
+"Join Ember, a little dragon who learns how to understand his anger, take calming breaths, and make kind choices when big feelings arise. A gentle story that teaches children healthy ways to express their emotions and practice patience.":{"es":"Acompaña a Ember, un dragoncito que aprende a comprender su enfado, respirar con calma y elegir la amabilidad cuando surgen emociones intensas. Un cuento que enseña a expresar las emociones de forma saludable y practicar la paciencia.","th":"ร่วมเดินทางกับเอ็มเบอร์ มังกรน้อยที่เรียนรู้การเข้าใจความโกรธ หายใจอย่างสงบ และเลือกทำสิ่งที่อ่อนโยนเมื่อมีอารมณ์รุนแรง นิทานอบอุ่นที่ชวนเด็ก ๆ ฝึกแสดงความรู้สึกอย่างเหมาะสมและมีความอดทน","zh-CN":"和小龙 Ember 一起，学习理解愤怒、深呼吸，并在情绪强烈时做出友善的选择。这个温柔的故事鼓励孩子健康地表达情绪、练习耐心。","ja":"小さなドラゴンのエンバーと一緒に、怒りを理解し、ゆっくり呼吸し、大きな感情が湧いたときもやさしい行動を選ぶことを学びます。気持ちの健やかな表し方と思いやり、忍耐を育むお話です。"},
+"Follow Luna on a magical nighttime adventure as she discovers that darkness can be beautiful and that courage begins with small steps. A comforting story that helps children understand their fears, build confidence, and feel safe at bedtime.":{"es":"Sigue a Luna en una aventura nocturna mágica: descubrirá que la oscuridad puede ser hermosa y que el valor empieza con pequeños pasos. Un cuento reconfortante para comprender los miedos, ganar confianza y sentirse a salvo al acostarse.","th":"ตามลูน่าไปผจญภัยในคืนมหัศจรรย์ แล้วค้นพบว่าความมืดก็สวยงามได้ และความกล้าเริ่มจากก้าวเล็ก ๆ นิทานปลอบโยนใจที่ช่วยให้เด็ก ๆ เข้าใจความกลัว สร้างความมั่นใจ และรู้สึกปลอดภัยก่อนนอน","zh-CN":"跟随 Luna 开启神奇的夜间冒险，发现黑暗也可以很美，而勇气始于小小的一步。这个温暖的故事帮助孩子理解恐惧、建立信心，在睡前感到安心。","ja":"ルナと魔法の夜の冒険へ。暗闇にも美しさがあり、勇気は小さな一歩から始まると気づきます。怖い気持ちを理解し、自信を育み、安心して眠るためのお話です。"},
+"Meet Henry, a little hedgehog who learns that it's okay to feel sad, ask for comfort, and share his feelings with those who care about him. A heartwarming story that encourages kindness, emotional expression, and compassion for others.":{"es":"Conoce a Henry, un pequeño erizo que aprende que está bien estar triste, pedir consuelo y compartir sus sentimientos con quienes lo quieren. Un cuento que fomenta la amabilidad, la expresión emocional y la compasión.","th":"มารู้จักเฮนรี่ เม่นน้อยที่เรียนรู้ว่าไม่เป็นไรที่จะเศร้า ขอการปลอบโยน และแบ่งปันความรู้สึกกับคนที่ห่วงใย นิทานอบอุ่นที่ส่งเสริมความเมตตา การแสดงอารมณ์ และความเห็นอกเห็นใจผู้อื่น","zh-CN":"认识小刺猬 Henry：他学会了可以难过、可以寻求安慰，也可以向关心自己的人分享感受。这个温暖的故事鼓励善良、情绪表达与同理心。","ja":"ハリネズミのヘンリーは、悲しくなってもよいこと、慰めを求めてよいこと、大切な人に気持ちを話してよいことを学びます。やさしさと感情表現、相手を思う心を育むお話です。"},
+"Join Freddie on a heartwarming adventure as he discovers his own special talents and learns that being himself is a wonderful thing. An inspiring story that encourages children to appreciate their unique abilities, celebrate differences, and love themselves just the way they are.":{"es":"Acompaña a Freddie en una aventura entrañable: descubrirá sus talentos y que ser él mismo es maravilloso. Un cuento que anima a apreciar las propias capacidades, celebrar las diferencias y quererse tal como uno es.","th":"ร่วมผจญภัยไปกับเฟรดดี้ เมื่อเขาค้นพบพรสวรรค์ของตัวเองและเรียนรู้ว่าการเป็นตัวเองนั้นวิเศษเพียงใด เรื่องราวที่ชวนเด็ก ๆ เห็นคุณค่าในความสามารถ ยอมรับความแตกต่าง และรักตัวเองอย่างที่เป็น","zh-CN":"和 Freddie 一起踏上温暖的冒险，发现自己的独特才能，也发现做自己就是一件美好的事。这个故事鼓励孩子欣赏自己的能力、珍惜差异，爱真实的自己。","ja":"フレディは心温まる冒険を通じ、自分だけの得意なことを見つけ、ありのままの自分がすばらしいと学びます。自分の力を認め、違いを喜び、そのままの自分を大切にするお話です。"},
+"Bedtime stories":{"es":"Cuentos para dormir","th":"นิทานก่อนนอน","zh-CN":"睡前故事","ja":"おやすみのお話"},
+"Episode 01":{"es":"Episodio 01","th":"ตอนที่ 01","zh-CN":"第01集","ja":"第1話"},
+"Episode 02":{"es":"Episodio 02","th":"ตอนที่ 02","zh-CN":"第02集","ja":"第2話"},
+"The Little Star Who Couldn’t Sleep":{"es":"La estrellita que no podía dormir","th":"ดาวดวงน้อยที่นอนไม่หลับ","zh-CN":"睡不着的小星星","ja":"眠れない小さなお星さま"},
+"The Little Cloud Who Was Afraid to Rain":{"es":"La nubecita que tenía miedo de llover","th":"เมฆน้อยที่กลัวการโปรยฝน","zh-CN":"害怕下雨的小云朵","ja":"雨を降らせるのがこわい小さな雲"},
+"Watch on YouTube":{"es":"Ver en YouTube","th":"ดูบน YouTube","zh-CN":"在 YouTube 上观看","ja":"YouTubeで見る"},
+"Bedtime Story":{"es":"Cuentos para dormir","th":"นิทานก่อนนอน","zh-CN":"睡前故事","ja":"おやすみのお話"},
+"A little story before sweet dreams.":{"es":"Un pequeño cuento antes de soñar.","th":"นิทานเรื่องเล็ก ๆ ก่อนนอนหลับฝันดี","zh-CN":"听一个小故事，进入甜甜的梦乡。","ja":"すてきな夢の前に、小さなお話を。"},
+"Settle in with Momo and Bibi for a gentle story together.":{"es":"Ponte cómodo con Momo y Bibi para disfrutar juntos de un cuento tranquilo.","th":"มาพักผ่อนกับโมโม่และบีบี้ แล้วฟังนิทานแสนอบอุ่นไปด้วยกัน","zh-CN":"和 Momo、Bibi 一起，安静地享受温柔的故事时光。","ja":"モモとビビと一緒に、ゆったりとやさしいお話を楽しもう。"},
+"Explore our stories on YouTube":{"es":"Descubre nuestros cuentos en YouTube","th":"ดูนิทานของเราบน YouTube","zh-CN":"在 YouTube 上探索我们的故事","ja":"YouTubeでお話を探す"},
+"Back to home":{"es":"Volver al inicio","th":"กลับหน้าหลัก","zh-CN":"返回首页","ja":"ホームに戻る"},
+"Register for updates":{"es":"Regístrate para novedades","th":"ลงทะเบียนรับข่าวอัปเดต","zh-CN":"报名接收更新","ja":"更新情報に登録"},
+"Ages 3–7":{"es":"De 3 a 7 años","th":"วัย 3–7 ปี","zh-CN":"3–7岁","ja":"3〜7歳"},
+"Register":{"es":"Regístrate","th":"ลงทะเบียน","zh-CN":"报名","ja":"登録する"},
+  "Little adventures.": {
+    "es": "Pequeñas aventuras.",
+    "th": "ผจญภัยเล็ก ๆ",
+    "zh-CN": "小小冒险。",
+    "ja": "小さな冒険。"
+  },
+  "Big discoveries.": {
+    "es": "Grandes descubrimientos.",
+    "th": "ค้นพบสิ่งยิ่งใหญ่",
+    "zh-CN": "大大发现。",
+    "ja": "大きな発見。"
+  },
+  "Hi, we’re Momo & Bibi!": {
+    "es": "¡Hola, somos Momo y Bibi!",
+    "th": "สวัสดี เราคือโมโม่และบีบี้!",
+    "zh-CN": "你好，我们是 Momo 和 Bibi！",
+    "ja": "こんにちは、モモとビビです！"
+  },
+  "Little adventures. Big discoveries.": {
+    "es": "Pequeñas aventuras. Grandes descubrimientos.",
+    "th": "ผจญภัยเล็ก ๆ ค้นพบสิ่งยิ่งใหญ่",
+    "zh-CN": "小小冒险，大大发现。",
+    "ja": "小さな冒険。大きな発見。"
+  },
+  "Join curious Momo and her playful friend Bibi as they explore colorful worlds filled with numbers, puzzles, and little challenges. Each adventure encourages your child to think, solve problems, and build confidence at their own pace.": {
+    "es": "Acompaña a la curiosa Momo y a su juguetón amigo Bibi mientras exploran mundos llenos de color, números, puzles y pequeños retos. Cada aventura anima a tu peque a pensar, resolver problemas y ganar confianza a su propio ritmo.",
+    "th": "ร่วมสำรวจโลกสีสันสดใสที่เต็มไปด้วยตัวเลข ปริศนา และความท้าทายเล็ก ๆ กับโมโม่ผู้ช่างสงสัยและบีบี้เพื่อนจอมซน ทุกการผจญภัยชวนให้ลูกฝึกคิด แก้ปัญหา และสร้างความมั่นใจตามจังหวะของตัวเอง",
+    "zh-CN": "和充满好奇心的 Momo 及她活泼的朋友 Bibi 一起，探索充满数字、拼图和小挑战的缤纷世界。每次冒险都鼓励孩子思考、解决问题，并按自己的节奏建立自信。",
+    "ja": "好奇心いっぱいのモモと、遊ぶことが大好きなビビと一緒に、数字やパズル、小さなチャレンジが待つカラフルな世界へ。お子さまが自分のペースで考え、問題を解き、自信を育む冒険です。"
+  },
+  "Made for little learners and peace of mind for parents:": {
+    "es": "Pensado para que los peques aprendan y las familias estén tranquilas:",
+    "th": "สร้างมาเพื่อการเรียนรู้ของเด็ก ๆ และความสบายใจของผู้ปกครอง:",
+    "zh-CN": "为小小学习者而设计，让家长更安心：",
+    "ja": "お子さまの学びと、保護者の安心のために："
+  },
+  "offline play, no ads, no subscriptions, and no pressure.": {
+    "es": "juego sin conexión, sin anuncios, sin suscripciones y sin presión.",
+    "th": "เล่นออฟไลน์ ไม่มีโฆษณา ไม่มีค่าสมาชิกรายเดือน และไม่มีความกดดัน",
+    "zh-CN": "离线游玩，无广告，无订阅，无压力。",
+    "ja": "オフラインで遊べて、広告も定額課金も、プレッシャーもありません。"
+  },
+  "Just playful moments to explore, learn, and grow.": {
+    "es": "Solo momentos divertidos para explorar, aprender y crecer.",
+    "th": "มีเพียงช่วงเวลาสนุก ๆ ให้สำรวจ เรียนรู้ และเติบโต",
+    "zh-CN": "在快乐时光中探索、学习、成长。",
+    "ja": "楽しく遊びながら、探究し、学び、成長するひとときを。"
+  },
+  "Skip to content": {
+    "es": "Saltar al contenido",
+    "th": "ข้ามไปยังเนื้อหา",
+    "zh-CN": "跳转到内容",
+    "ja": "本文へスキップ"
+  },
+  "PLAY · LEARN · GROW": {
+    "es": "JUGAR · APRENDER · CRECER",
+    "th": "เล่น · เรียนรู้ · เติบโต",
+    "zh-CN": "玩耍 · 学习 · 成长",
+    "ja": "遊ぶ・学ぶ・育つ"
+  },
+  "Games": {
+    "es": "Juegos",
+    "th": "เกม",
+    "zh-CN": "游戏",
+    "ja": "ゲーム"
+  },
+  "Meet Momo": {
+    "es": "Conoce a Momo",
+    "th": "รู้จักโมโม่",
+    "zh-CN": "认识 Momo",
+    "ja": "モモについて"
+  },
+  "For Parents": {
+    "es": "Para familias",
+    "th": "สำหรับผู้ปกครอง",
+    "zh-CN": "家长专区",
+    "ja": "保護者の方へ"
+  },
+  "Contact": {
+    "es": "Contacto",
+    "th": "ติดต่อ",
+    "zh-CN": "联系我们",
+    "ja": "お問い合わせ"
+  },
+  "Play with Momo": {
+    "es": "Juega con Momo",
+    "th": "เล่นกับโมโม่",
+    "zh-CN": "和 Momo 一起玩",
+    "ja": "モモと遊ぼう"
+  },
+  "Learning games for ages 3–7": {
+    "es": "Juegos educativos de 3 a 7 años",
+    "th": "เกมเรียนรู้สำหรับวัย 3–7 ปี",
+    "zh-CN": "适合 3–7 岁的学习游戏",
+    "ja": "3〜7歳向けの知育ゲーム"
+  },
+  "Hi, I'm Momo!": {
+    "es": "¡Hola, soy Momo!",
+    "th": "สวัสดี ฉันชื่อโมโม่!",
+    "zh-CN": "你好，我是 Momo！",
+    "ja": "こんにちは、モモです！"
+  },
+  "Let's learn": {
+    "es": "Aprendamos",
+    "th": "มาเรียนรู้",
+    "zh-CN": "一起学习",
+    "ja": "一緒に学んで"
+  },
+  "and play together.": {
+    "es": "y juguemos juntos.",
+    "th": "และเล่นด้วยกันนะ",
+    "zh-CN": "一起玩吧。",
+    "ja": "一緒に遊ぼう。"
+  },
+  "Join Momo and her blue buddy on gentle adventures that build math and thinking skills. No ads, no accounts, no pressure — just curious kids having fun.": {
+    "es": "Acompaña a Momo y a su amigo azul en aventuras tranquilas para desarrollar habilidades matemáticas y de pensamiento. Sin anuncios, cuentas ni presión: solo diversión y curiosidad.",
+    "th": "ผจญภัยอย่างสนุกกับโมโม่และเพื่อนสีฟ้า ฝึกคณิตศาสตร์และทักษะการคิด ไม่มีโฆษณา ไม่ต้องสมัครบัญชี ไม่มีความกดดัน มีแต่ความสนุกสำหรับเด็กช่างสงสัย",
+    "zh-CN": "和 Momo 及她的蓝色伙伴一起温柔冒险，培养数学与思考能力。没有广告，无需账号，没有压力，让好奇的孩子尽情玩耍。",
+    "ja": "モモと青いお友だちと一緒に、算数や考える力を育むやさしい冒険へ。広告もアカウントも、プレッシャーもなく、好奇心のままに楽しめます。"
+  },
+  "Explore our games": {
+    "es": "Explora nuestros juegos",
+    "th": "สำรวจเกมของเรา",
+    "zh-CN": "探索我们的游戏",
+    "ja": "ゲームを見る"
+  },
+  "For parents": {
+    "es": "Para familias",
+    "th": "สำหรับผู้ปกครอง",
+    "zh-CN": "家长专区",
+    "ja": "保護者の方へ"
+  },
+  "Ready for an adventure?": {
+    "es": "¿Listos para una aventura?",
+    "th": "พร้อมผจญภัยหรือยัง?",
+    "zh-CN": "准备好冒险了吗？",
+    "ja": "冒険の準備はできた？"
+  },
+  "No ads, ever": {
+    "es": "Sin anuncios, nunca",
+    "th": "ไม่มีโฆษณาเลย",
+    "zh-CN": "始终无广告",
+    "ja": "広告は一切なし"
+  },
+  "Nothing to tap by accident": {
+    "es": "Sin anuncios que tocar por error",
+    "th": "ไม่มีโฆษณาให้เผลอกด",
+    "zh-CN": "不用担心误点广告",
+    "ja": "うっかり広告をタップする心配なし"
+  },
+  "No accounts or data": {
+    "es": "Sin cuentas ni datos",
+    "th": "ไม่ต้องมีบัญชี ไม่เก็บข้อมูล",
+    "zh-CN": "无需账号，不收集数据",
+    "ja": "アカウント不要・データ収集なし"
+  },
+  "Kids just open and play": {
+    "es": "Solo abrir y jugar",
+    "th": "เปิดแล้วเล่นได้เลย",
+    "zh-CN": "打开就能玩",
+    "ja": "開くだけですぐ遊べます"
+  },
+  "Plays offline": {
+    "es": "Funciona sin conexión",
+    "th": "เล่นออฟไลน์ได้",
+    "zh-CN": "支持离线游玩",
+    "ja": "オフラインで遊べる"
+  },
+  "Great for trips and quiet time": {
+    "es": "Ideal para viajes y ratos tranquilos",
+    "th": "เหมาะกับการเดินทางและเวลาพักผ่อน",
+    "zh-CN": "适合旅途与安静时光",
+    "ja": "旅行中や静かに過ごす時間にも"
+  },
+  "One-time purchase": {
+    "es": "Compra única",
+    "th": "ซื้อครั้งเดียว",
+    "zh-CN": "一次购买",
+    "ja": "買い切り"
+  },
+  "No in-app shop, no surprises": {
+    "es": "Sin tienda dentro de la app ni sorpresas",
+    "th": "ไม่มีร้านค้าในแอป ไม่มีค่าใช้จ่ายแอบแฝง",
+    "zh-CN": "无应用内商店，无意外费用",
+    "ja": "アプリ内ショップも追加購入もなし"
+  },
+  "Our games": {
+    "es": "Nuestros juegos",
+    "th": "เกมของเรา",
+    "zh-CN": "我们的游戏",
+    "ja": "ゲーム紹介"
+  },
+  "Every game is a new adventure": {
+    "es": "Cada juego es una nueva aventura",
+    "th": "ทุกเกมคือการผจญภัยครั้งใหม่",
+    "zh-CN": "每个游戏都是新的冒险",
+    "ja": "どのゲームも、新しい冒険"
+  },
+  "Each Momo game focuses on one kind of learning, so kids can grow one skill at a time.": {
+    "es": "Cada juego de Momo se centra en un área de aprendizaje para desarrollar habilidades paso a paso.",
+    "th": "แต่ละเกมของโมโม่เน้นการเรียนรู้หนึ่งด้าน ให้เด็ก ๆ ค่อย ๆ พัฒนาทีละทักษะ",
+    "zh-CN": "每款 Momo 游戏专注一个学习领域，让孩子逐步培养技能。",
+    "ja": "それぞれのモモのゲームで、ひとつずつ学びの力を育めます。"
+  },
+  "Coming soon to Google Play": {
+    "es": "Próximamente en Google Play",
+    "th": "เร็ว ๆ นี้บน Google Play",
+    "zh-CN": "即将登陆 Google Play",
+    "ja": "Google Playで近日公開"
+  },
+  "Count, compare, add and subtract on a sunny island full of friends. Momo cheers every answer and gently helps when kids try again.": {
+    "es": "Cuenta, compara, suma y resta en una isla soleada llena de amigos. Momo celebra cada respuesta y ayuda con cariño al volver a intentarlo.",
+    "th": "นับ เปรียบเทียบ บวก และลบบนเกาะสดใสที่เต็มไปด้วยเพื่อน โมโม่คอยให้กำลังใจทุกคำตอบและช่วยอย่างอ่อนโยนเมื่อลองใหม่",
+    "zh-CN": "在充满朋友的阳光小岛上学习数数、比较、加法和减法。Momo 为每次回答加油，并在孩子再次尝试时温柔帮助。",
+    "ja": "お友だちいっぱいの明るい島で、数えたり、比べたり、足したり、引いたり。モモが答えを応援し、もう一度挑戦するときもやさしくサポートします。"
+  },
+  "Counting": {
+    "es": "Contar",
+    "th": "การนับ",
+    "zh-CN": "数数",
+    "ja": "数える"
+  },
+  "Comparing": {
+    "es": "Comparar",
+    "th": "การเปรียบเทียบ",
+    "zh-CN": "比较",
+    "ja": "比べる"
+  },
+  "Adding": {
+    "es": "Sumar",
+    "th": "การบวก",
+    "zh-CN": "加法",
+    "ja": "足し算"
+  },
+  "Subtracting": {
+    "es": "Restar",
+    "th": "การลบ",
+    "zh-CN": "减法",
+    "ja": "引き算"
+  },
+  "See the game": {
+    "es": "Ver el juego",
+    "th": "ดูเกม",
+    "zh-CN": "查看游戏",
+    "ja": "ゲームを見る"
+  },
+  "Ages 3–7 · Android": {
+    "es": "De 3 a 7 años · Android",
+    "th": "วัย 3–7 ปี · Android",
+    "zh-CN": "3–7 岁 · Android",
+    "ja": "3〜7歳・Android"
+  },
+  "In development": {
+    "es": "En desarrollo",
+    "th": "อยู่ระหว่างพัฒนา",
+    "zh-CN": "开发中",
+    "ja": "開発中"
+  },
+  "Solve gentle puzzles with Momo and Bibi across five magical worlds — Forest, Ocean, Candy, Dinosaur and Space — and unlock hats for Momo's closet and furniture for her room.": {
+    "es": "Resuelve puzles con Momo y Bibi en cinco mundos mágicos: bosque, océano, dulces, dinosaurios y espacio. Desbloquea sombreros y muebles para Momo.",
+    "th": "ไขปริศนากับโมโม่และบีบี้ในห้าโลกมหัศจรรย์ ได้แก่ ป่า มหาสมุทร ขนม ไดโนเสาร์ และอวกาศ พร้อมปลดล็อกหมวกและเฟอร์นิเจอร์ให้โมโม่",
+    "zh-CN": "与 Momo 和 Bibi 在森林、海洋、糖果、恐龙和太空五个奇妙世界中解谜，解锁 Momo 的帽子和房间家具。",
+    "ja": "モモとビビと一緒に、森・海・お菓子・恐竜・宇宙の5つの世界でパズルに挑戦。モモの帽子やお部屋の家具も集められます。"
+  },
+  "Logic": {
+    "es": "Lógica",
+    "th": "ตรรกะ",
+    "zh-CN": "逻辑",
+    "ja": "論理的思考"
+  },
+  "Patterns": {
+    "es": "Patrones",
+    "th": "รูปแบบ",
+    "zh-CN": "规律",
+    "ja": "規則性"
+  },
+  "Memory": {
+    "es": "Memoria",
+    "th": "ความจำ",
+    "zh-CN": "记忆",
+    "ja": "記憶力"
+  },
+  "Spatial sense": {
+    "es": "Orientación espacial",
+    "th": "มิติสัมพันธ์",
+    "zh-CN": "空间感",
+    "ja": "空間認識"
+  },
+  "+4 more skills": {
+    "es": "+4 habilidades más",
+    "th": "อีก 4 ทักษะ",
+    "zh-CN": "另有 4 项技能",
+    "ja": "ほか4つのスキル"
+  },
+  "Get launch news": {
+    "es": "Recibir novedades",
+    "th": "รับข่าวเปิดตัว",
+    "zh-CN": "获取上线消息",
+    "ja": "公開のお知らせを受け取る"
+  },
+  "Cook with Momo and Bibi across six tasty worlds, from Sunny Snacktown to Sugarcloud Kingdom. Pick the right ingredients, tap COOK! at just the right moment and fill Momo's cookbook with 60 recipes.": {
+    "es": "Cocina con Momo y Bibi en seis mundos deliciosos, desde Sunny Snacktown hasta Sugarcloud Kingdom. Elige ingredientes, toca ¡COCINAR! en el momento justo y completa el recetario con 60 recetas.",
+    "th": "ทำอาหารกับโมโม่และบีบี้ในหกโลกแสนอร่อย ตั้งแต่ Sunny Snacktown ถึง Sugarcloud Kingdom เลือกวัตถุดิบให้ถูก กดทำอาหารให้ตรงจังหวะ และสะสมให้ครบ 60 สูตร",
+    "zh-CN": "与 Momo 和 Bibi 探索六个美食世界，从 Sunny Snacktown 到 Sugarcloud Kingdom。选对食材，在恰当时机点击烹饪，收集 60 道食谱。",
+    "ja": "Sunny SnacktownからSugarcloud Kingdomまで、6つのおいしい世界でモモとビビと料理しよう。材料を選び、ぴったりのタイミングで「COOK!」をタップ。60のレシピを集めましょう。"
+  },
+  "Following steps": {
+    "es": "Seguir pasos",
+    "th": "ทำตามขั้นตอน",
+    "zh-CN": "遵循步骤",
+    "ja": "手順を守る"
+  },
+  "Timing": {
+    "es": "Coordinación",
+    "th": "จับจังหวะ",
+    "zh-CN": "把握时机",
+    "ja": "タイミング"
+  },
+  "Matching": {
+    "es": "Asociación",
+    "th": "จับคู่",
+    "zh-CN": "配对",
+    "ja": "組み合わせ"
+  },
+  "Foods of the world": {
+    "es": "Comidas del mundo",
+    "th": "อาหารนานาชาติ",
+    "zh-CN": "世界美食",
+    "ja": "世界の食べ物"
+  },
+  "Put together cheerful picture jigsaws with Momo and Bibi in 10 dreamy worlds, from Animal Garden and ABC World to Ocean and Puzzle Master. Hints and peeks are always there, with no timers.": {
+    "es": "Completa alegres rompecabezas con Momo y Bibi en 10 mundos de ensueño, desde Animal Garden y ABC World hasta Ocean y Puzzle Master. Siempre hay pistas y vistas previas, sin cronómetros.",
+    "th": "ต่อจิ๊กซอว์ภาพสดใสกับโมโม่และบีบี้ใน 10 โลกแห่งความฝัน ตั้งแต่สวนสัตว์และโลก ABC ไปจนถึงมหาสมุทรและเซียนจิ๊กซอว์ มีคำใบ้และภาพตัวอย่างให้ดูเสมอ โดยไม่จับเวลา",
+    "zh-CN": "与 Momo 和 Bibi 在 10 个梦幻世界里拼出欢乐图画，从动物花园和 ABC 世界，到海洋与拼图大师。随时可用提示和预览，没有计时器。",
+    "ja": "Animal GardenやABC WorldからOcean、Puzzle Masterまで、10の夢いっぱいの世界でモモとビビとジグソーパズル。時間制限はなく、ヒントや完成図をいつでも見られます。"
+  },
+  "Jigsaw puzzles": {
+    "es": "Rompecabezas",
+    "th": "จิ๊กซอว์",
+    "zh-CN": "拼图",
+    "ja": "ジグソーパズル"
+  },
+  "Numbers 1–20": {
+    "es": "Números del 1 al 20",
+    "th": "ตัวเลข 1–20",
+    "zh-CN": "数字 1–20",
+    "ja": "1〜20の数字"
+  },
+  "Shapes & colors": {
+    "es": "Formas y colores",
+    "th": "รูปทรงและสี",
+    "zh-CN": "形状与颜色",
+    "ja": "形と色"
+  },
+  "More adventures are on the way": {
+    "es": "Más aventuras están en camino",
+    "th": "การผจญภัยครั้งใหม่กำลังมา",
+    "zh-CN": "更多冒险即将到来",
+    "ja": "新しい冒険も準備中"
+  },
+  "Momo is packing her bag for new learning worlds. Every game shares the same safe, kind rules.": {
+    "es": "Momo prepara su mochila para nuevos mundos de aprendizaje. Todos los juegos comparten las mismas reglas seguras y amables.",
+    "th": "โมโม่กำลังจัดกระเป๋าไปสำรวจโลกการเรียนรู้ใหม่ ๆ ทุกเกมยึดหลักความปลอดภัยและความอ่อนโยนเหมือนกัน",
+    "zh-CN": "Momo 正在整理背包，准备探索新的学习世界。每款游戏都遵循同样安全、友善的原则。",
+    "ja": "モモは新しい学びの世界へ出かける準備中。どのゲームも、安全とやさしさを大切にしています。"
+  },
+  "How kids learn": {
+    "es": "Cómo aprenden los niños",
+    "th": "เด็ก ๆ เรียนรู้อย่างไร",
+    "zh-CN": "孩子如何学习",
+    "ja": "遊びから学ぶ"
+  },
+  "Play first. Learning follows.": {
+    "es": "Primero jugar. Después aprender.",
+    "th": "เล่นก่อน แล้วเรียนรู้ไปด้วย",
+    "zh-CN": "先玩起来，学习自然发生。",
+    "ja": "まずは遊ぼう。学びはその先に。"
+  },
+  "Short, happy rounds": {
+    "es": "Partidas cortas y felices",
+    "th": "รอบสั้น ๆ แสนสนุก",
+    "zh-CN": "短暂而快乐的每一轮",
+    "ja": "短い時間で、楽しく"
+  },
+  "Bite-sized activities fit little attention spans and end on a win.": {
+    "es": "Actividades breves para los más pequeños, que terminan con un logro.",
+    "th": "กิจกรรมสั้น ๆ เหมาะกับช่วงความสนใจของเด็ก และจบด้วยความสำเร็จ",
+    "zh-CN": "简短活动适合孩子的专注时长，并以小小的成功结束。",
+    "ja": "小さなお子さまの集中力に合わせた短い遊びで、達成感を味わえます。"
+  },
+  "Mistakes are welcome": {
+    "es": "Equivocarse está bien",
+    "th": "ผิดได้ ไม่เป็นไร",
+    "zh-CN": "犯错也没关系",
+    "ja": "間違えても大丈夫"
+  },
+  "Wrong taps cost nothing. Momo encourages another try and offers a hint.": {
+    "es": "Los toques incorrectos no penalizan. Momo anima a intentarlo de nuevo y ofrece una pista.",
+    "th": "กดผิดไม่เสียอะไร โมโม่คอยให้กำลังใจให้ลองอีกครั้ง พร้อมคำใบ้",
+    "zh-CN": "点错不会受罚。Momo 鼓励再次尝试，并提供提示。",
+    "ja": "押し間違えてもペナルティはありません。モモがヒントを出して、もう一度の挑戦を応援します。"
+  },
+  "Rewards that feel earned": {
+    "es": "Premios por el esfuerzo",
+    "th": "รางวัลจากความพยายาม",
+    "zh-CN": "努力换来的奖励",
+    "ja": "がんばりがごほうびに"
+  },
+  "Stars, outfits and room decorations — never coins to buy.": {
+    "es": "Estrellas, atuendos y decoraciones: nunca monedas que comprar.",
+    "th": "ดาว ชุด และของแต่งห้อง โดยไม่ต้องซื้อเหรียญ",
+    "zh-CN": "星星、服装和房间装饰，无需购买金币。",
+    "ja": "星や衣装、お部屋の飾りは遊んで獲得。コインを購入する必要はありません。"
+  },
+  "Calm by design": {
+    "es": "Tranquilidad por diseño",
+    "th": "ออกแบบมาให้ผ่อนคลาย",
+    "zh-CN": "用心营造的宁静",
+    "ja": "落ち着いて遊べる工夫"
+  },
+  "Soft music, gentle colors and no timers racing the clock.": {
+    "es": "Música suave, colores delicados y ningún cronómetro que apure.",
+    "th": "ดนตรีนุ่มนวล สีสบายตา และไม่ต้องแข่งกับเวลา",
+    "zh-CN": "轻柔音乐、柔和色彩，没有催促的计时器。",
+    "ja": "やさしい音楽と色合いで、時間に追われず楽しめます。"
+  },
+  "Explorer": {
+    "es": "Exploradora",
+    "th": "นักสำรวจ",
+    "zh-CN": "探险家",
+    "ja": "探検家"
+  },
+  "Star crown": {
+    "es": "Corona de estrellas",
+    "th": "มงกุฎดาว",
+    "zh-CN": "星星王冠",
+    "ja": "星のかんむり"
+  },
+  "Ribbon bow": {
+    "es": "Lazo",
+    "th": "โบว์ริบบิ้น",
+    "zh-CN": "蝴蝶结",
+    "ja": "リボン"
+  },
+  "Buddy star": {
+    "es": "Estrella de Bibi",
+    "th": "ดาวของบีบี้",
+    "zh-CN": "伙伴星星",
+    "ja": "ビビの星"
+  },
+  "Headphones": {
+    "es": "Auriculares",
+    "th": "หูฟัง",
+    "zh-CN": "耳机",
+    "ja": "ヘッドホン"
+  },
+  "A brave little explorer who never gives up": {
+    "es": "Una pequeña exploradora que nunca se rinde",
+    "th": "นักสำรวจตัวน้อยผู้ไม่ยอมแพ้",
+    "zh-CN": "永不放弃的小小探险家",
+    "ja": "あきらめない、小さな冒険家"
+  },
+  "Momo wears her favorite fox-ear hat on every adventure. She cheers when kids get it right, offers a hint when they're stuck, and always says \"Let's try again!\"": {
+    "es": "Momo lleva su sombrero de zorro en cada aventura. Celebra los aciertos, ofrece pistas y siempre dice: «¡Intentémoslo otra vez!»",
+    "th": "โมโม่สวมหมวกหูจิ้งจอกใบโปรดทุกครั้งที่ผจญภัย เธอดีใจเมื่อเด็กตอบถูก ให้คำใบ้เมื่อติดขัด และพูดเสมอว่า “ลองอีกครั้งนะ!”",
+    "zh-CN": "Momo 每次冒险都戴着心爱的狐狸帽。答对时她会欢呼，遇到困难时她会提示，还总说：“再试一次吧！”",
+    "ja": "モモはお気に入りのキツネ耳の帽子で冒険へ。正解したら一緒に喜び、困ったらヒントを出して、「もう一度やってみよう！」と励まします。"
+  },
+  "Her blue buddy is always by her side — and both of them love new outfits. Kids earn crowns, bows, stars and headphones as they play.": {
+    "es": "Su amigo azul siempre está a su lado y a ambos les encantan los atuendos. Al jugar, los niños ganan coronas, lazos, estrellas y auriculares.",
+    "th": "เพื่อนสีฟ้าอยู่ข้างเธอเสมอ และทั้งคู่ชอบชุดใหม่ ๆ เด็ก ๆ จะได้รับมงกุฎ โบว์ ดาว และหูฟังระหว่างเล่น",
+    "zh-CN": "蓝色伙伴总陪伴左右，他们都喜欢新装扮。孩子在玩耍中获得王冠、蝴蝶结、星星和耳机。",
+    "ja": "青いお友だちはいつもそばに。ふたりともおしゃれが大好き！遊びながら、かんむりやリボン、星、ヘッドホンを集められます。"
+  },
+  "Try it: tap an outfit to dress them up.": {
+    "es": "Pruébalo: toca un atuendo para vestirlos.",
+    "th": "ลองแตะชุดเพื่อเปลี่ยนให้ทั้งคู่ดูสิ",
+    "zh-CN": "试试看：点击装扮，为他们换装。",
+    "ja": "衣装をタップして、着せ替えてみよう。"
+  },
+  "For parents & teachers": {
+    "es": "Para familias y docentes",
+    "th": "สำหรับผู้ปกครองและครู",
+    "zh-CN": "家长与教师专区",
+    "ja": "保護者・教育関係者の方へ"
+  },
+  "Our promise to your family": {
+    "es": "Nuestra promesa a tu familia",
+    "th": "คำมั่นสัญญาต่อครอบครัวของคุณ",
+    "zh-CN": "我们对家庭的承诺",
+    "ja": "ご家族へのお約束"
+  },
+  "We build the games we'd want our own kids to play. One simple privacy policy covers every Momo Kids Lab game, now and in the future.": {
+    "es": "Creamos juegos que querríamos para nuestros hijos. Una política de privacidad sencilla cubre todos los juegos de Momo Kids Lab, ahora y en el futuro.",
+    "th": "เราสร้างเกมที่อยากให้ลูกของเราเองได้เล่น นโยบายความเป็นส่วนตัวที่เข้าใจง่ายครอบคลุมทุกเกมของ Momo Kids Lab ทั้งวันนี้และในอนาคต",
+    "zh-CN": "我们制作自己也希望孩子玩的游戏。一份简单的隐私政策涵盖 Momo Kids Lab 现在与未来的所有游戏。",
+    "ja": "自分の子どもにも遊んでほしいゲームを作っています。現在と今後のすべてのMomo Kids Labのゲームに、わかりやすい共通のプライバシーポリシーを適用します。"
+  },
+  "Read our privacy policy": {
+    "es": "Leer la política de privacidad",
+    "th": "อ่านนโยบายความเป็นส่วนตัว",
+    "zh-CN": "阅读隐私政策",
+    "ja": "プライバシーポリシーを読む"
+  },
+  "No ads or trackers": {
+    "es": "Sin anuncios ni rastreadores",
+    "th": "ไม่มีโฆษณาหรือตัวติดตาม",
+    "zh-CN": "无广告或追踪器",
+    "ja": "広告・トラッキングなし"
+  },
+  "No third-party advertising, no analytics following your child around.": {
+    "es": "Sin publicidad de terceros ni análisis que sigan a tus hijos.",
+    "th": "ไม่มีโฆษณาจากบุคคลที่สาม ไม่มีระบบวิเคราะห์ติดตามลูกของคุณ",
+    "zh-CN": "没有第三方广告，也没有追踪孩子行为的分析工具。",
+    "ja": "第三者広告や、お子さまの行動を追跡する分析ツールはありません。"
+  },
+  "Nothing collected": {
+    "es": "No recopilamos datos",
+    "th": "ไม่เก็บข้อมูล",
+    "zh-CN": "不收集数据",
+    "ja": "データ収集なし"
+  },
+  "No sign-up, no personal data. Progress stays on your device.": {
+    "es": "Sin registro ni datos personales. El progreso queda en tu dispositivo.",
+    "th": "ไม่ต้องสมัคร ไม่เก็บข้อมูลส่วนตัว ความคืบหน้าอยู่บนอุปกรณ์ของคุณ",
+    "zh-CN": "无需注册，不收集个人数据。进度保存在设备上。",
+    "ja": "登録や個人情報の入力は不要。進み具合は端末内に保存されます。"
+  },
+  "Pay once, play forever": {
+    "es": "Paga una vez, juega siempre",
+    "th": "จ่ายครั้งเดียว เล่นได้ตลอด",
+    "zh-CN": "一次付费，尽情畅玩",
+    "ja": "一度の購入でずっと遊べる"
+  },
+  "A single purchase unlocks the whole game. No in-app shop.": {
+    "es": "Una compra desbloquea todo el juego. Sin tienda interna.",
+    "th": "ซื้อครั้งเดียวปลดล็อกทั้งเกม ไม่มีร้านค้าในแอป",
+    "zh-CN": "一次购买解锁完整游戏，无应用内商店。",
+    "ja": "一度の購入でゲーム全体を楽しめます。アプリ内ショップはありません。"
+  },
+  "Fully offline": {
+    "es": "Totalmente sin conexión",
+    "th": "ออฟไลน์เต็มรูปแบบ",
+    "zh-CN": "完全离线",
+    "ja": "完全オフライン"
+  },
+  "No internet needed to play — perfect for cars, planes and bedtime.": {
+    "es": "No hace falta internet: ideal para el coche, el avión y antes de dormir.",
+    "th": "เล่นได้โดยไม่ใช้อินเทอร์เน็ต เหมาะกับบนรถ บนเครื่องบิน และก่อนนอน",
+    "zh-CN": "无需网络即可游玩，适合乘车、乘机和睡前时光。",
+    "ja": "インターネット接続なしで遊べるので、車や飛行機での移動中、寝る前にも。"
+  },
+  "Kind feedback only": {
+    "es": "Solo respuestas amables",
+    "th": "ให้คำแนะนำอย่างอ่อนโยน",
+    "zh-CN": "只有温柔的反馈",
+    "ja": "やさしく応援"
+  },
+  "No failure screens or lost lives. Stars reflect effort, not speed.": {
+    "es": "Sin pantallas de fracaso ni vidas perdidas. Las estrellas premian el esfuerzo, no la velocidad.",
+    "th": "ไม่มีหน้าจอล้มเหลวหรือเสียชีวิต ดาวสะท้อนความพยายาม ไม่ใช่ความเร็ว",
+    "zh-CN": "没有失败画面或生命损失。星星代表努力，而非速度。",
+    "ja": "失敗画面やライフの減少はありません。星は速さではなく、がんばりのしるしです。"
+  },
+  "Made for many homes": {
+    "es": "Para muchos hogares",
+    "th": "เพื่อหลากหลายครอบครัว",
+    "zh-CN": "为不同家庭而设计",
+    "ja": "さまざまなご家庭へ"
+  },
+  "Play in English, Spanish or Thai, with big buttons for small hands.": {
+    "es": "Juega en inglés, español o tailandés, con botones grandes para manos pequeñas.",
+    "th": "เล่นได้ในภาษาอังกฤษ สเปน หรือไทย พร้อมปุ่มใหญ่สำหรับมือน้อย ๆ",
+    "zh-CN": "支持英语、西班牙语或泰语，配有适合小手的大按钮。",
+    "ja": "英語・スペイン語・タイ語で遊べて、小さな手でも押しやすい大きなボタンを用意しています。"
+  },
+  "Say hello": {
+    "es": "Salúdanos",
+    "th": "ทักทายเรา",
+    "zh-CN": "打个招呼",
+    "ja": "お気軽にご連絡ください"
+  },
+  "Questions, ideas or launch news?": {
+    "es": "¿Preguntas, ideas o novedades?",
+    "th": "มีคำถาม ไอเดีย หรืออยากรับข่าวเปิดตัว?",
+    "zh-CN": "有问题、建议，或想了解上线消息？",
+    "ja": "ご質問・アイデア・公開情報について"
+  },
+  "Parents, teachers and little fans are always welcome to write to Momo. We read every message.": {
+    "es": "Familias, docentes y pequeños fans pueden escribir a Momo. Leemos todos los mensajes.",
+    "th": "ผู้ปกครอง คุณครู และแฟนตัวน้อยเขียนหาโมโม่ได้เสมอ เราอ่านทุกข้อความ",
+    "zh-CN": "欢迎家长、教师和小粉丝写信给 Momo。我们阅读每一条消息。",
+    "ja": "保護者の方、先生、小さなファンの皆さまからのお便りをお待ちしています。すべてのメッセージに目を通します。"
+  },
+  "Privacy Policy": {
+    "es": "Política de privacidad",
+    "th": "นโยบายความเป็นส่วนตัว",
+    "zh-CN": "隐私政策",
+    "ja": "プライバシーポリシー"
+  },
+  "Created by Pika Gallagher · Developed by Nontawat Kaewjeen": {
+    "es": "Creado por Pika Gallagher · Desarrollado por Nontawat Kaewjeen",
+    "th": "สร้างสรรค์โดย Pika Gallagher · พัฒนาโดย Nontawat Kaewjeen",
+    "zh-CN": "创作：Pika Gallagher · 开发：Nontawat Kaewjeen",
+    "ja": "制作：Pika Gallagher・開発：Nontawat Kaewjeen"
+  },
+  "© 2026 Momo Kids Lab. All rights reserved.": {
+    "es": "© 2026 Momo Kids Lab. Todos los derechos reservados.",
+    "th": "© 2026 Momo Kids Lab สงวนลิขสิทธิ์",
+    "zh-CN": "© 2026 Momo Kids Lab。保留所有权利。",
+    "ja": "© 2026 Momo Kids Lab. 無断転載を禁じます。"
+  },
+  "Get the game": {
+    "es": "Ver el juego",
+    "th": "ดูเกม",
+    "zh-CN": "查看游戏",
+    "ja": "ゲームを入手"
+  },
+  "TestFlight": {
+    "es": "TestFlight",
+    "th": "TestFlight",
+    "zh-CN": "TestFlight",
+    "ja": "TestFlight"
+  },
+  "Ages 3–7 · Android & iOS": {
+    "es": "3–7 años · Android e iOS",
+    "th": "วัย 3–7 ปี · Android และ iOS",
+    "zh-CN": "3–7岁 · Android 与 iOS",
+    "ja": "3〜7歳・Android・iOS"
+  },
+  "Coming soon on the": {
+    "es": "Próximamente en",
+    "th": "เร็ว ๆ นี้บน",
+    "zh-CN": "即将登陆",
+    "ja": "近日公開："
+  },
+  "Coming soon": {
+    "es": "Próximamente",
+    "th": "เร็ว ๆ นี้",
+    "zh-CN": "敬请期待",
+    "ja": "近日公開"
+  },
+  "ABC": {
+    "es": "ABC",
+    "th": "ABC",
+    "zh-CN": "ABC",
+    "ja": "ABC"
+  },
+  "Home": {
+    "es": "Inicio",
+    "th": "หน้าแรก",
+    "zh-CN": "首页",
+    "ja": "ホーム"
+  },
+  "How to play": {
+    "es": "Cómo jugar",
+    "th": "วิธีเล่น",
+    "zh-CN": "玩法介绍",
+    "ja": "遊び方"
+  },
+  "Parent FAQ": {
+    "es": "Preguntas de las familias",
+    "th": "คำถามสำหรับผู้ปกครอง",
+    "zh-CN": "家长常见问题",
+    "ja": "保護者向けFAQ"
+  },
+  "All games": {
+    "es": "Todos los juegos",
+    "th": "เกมทั้งหมด",
+    "zh-CN": "所有游戏",
+    "ja": "すべてのゲーム"
+  },
+  "An offline, ad-free early-math adventure. Kids join Momo and Beep the robot to count, compare, add and subtract — collecting stars and outfits along the way.": {
+    "es": "Una aventura de matemáticas sin conexión ni anuncios. Los niños acompañan a Momo y al robot Beep para contar, comparar, sumar y restar, y ganar estrellas y atuendos.",
+    "th": "ผจญภัยคณิตศาสตร์เบื้องต้นแบบออฟไลน์ ไม่มีโฆษณา เด็ก ๆ ร่วมกับโมโม่และหุ่นยนต์บี๊บฝึกนับ เปรียบเทียบ บวก ลบ พร้อมสะสมดาวและชุดแต่งตัว",
+    "zh-CN": "无需联网、没有广告的数学启蒙冒险。孩子和 Momo 及机器人 Beep 一起学习数数、比较、加减法，同时收集星星和服装。",
+    "ja": "オフラインで遊べる、広告なしの算数入門アドベンチャー。モモとロボットのBeepと一緒に、数える・比べる・足す・引くを楽しみながら星や衣装を集めます。"
+  },
+  "Notify me at launch": {
+    "es": "Avísame del lanzamiento",
+    "th": "แจ้งเมื่อเปิดตัว",
+    "zh-CN": "接收上线通知",
+    "ja": "公開通知を受け取る"
+  },
+  "AGES": {
+    "es": "EDADES",
+    "th": "ช่วงอายุ",
+    "zh-CN": "年龄",
+    "ja": "対象年齢"
+  },
+  "PLATFORM": {
+    "es": "PLATAFORMA",
+    "th": "แพลตฟอร์ม",
+    "zh-CN": "平台",
+    "ja": "対応機種"
+  },
+  "INTERNET": {
+    "es": "INTERNET",
+    "th": "อินเทอร์เน็ต",
+    "zh-CN": "网络",
+    "ja": "インターネット"
+  },
+  "Not needed": {
+    "es": "No hace falta",
+    "th": "ไม่จำเป็น",
+    "zh-CN": "不需要",
+    "ja": "不要"
+  },
+  "ADS": {
+    "es": "ANUNCIOS",
+    "th": "โฆษณา",
+    "zh-CN": "广告",
+    "ja": "広告"
+  },
+  "None": {
+    "es": "Ninguno",
+    "th": "ไม่มี",
+    "zh-CN": "无",
+    "ja": "なし"
+  },
+  "LANGUAGES": {
+    "es": "IDIOMAS",
+    "th": "ภาษา",
+    "zh-CN": "语言",
+    "ja": "言語"
+  },
+  "Four adventures": {
+    "es": "Cuatro aventuras",
+    "th": "สี่การผจญภัย",
+    "zh-CN": "四种冒险",
+    "ja": "4つの冒険"
+  },
+  "One island, four ways to play with numbers": {
+    "es": "Una isla, cuatro formas de jugar con los números",
+    "th": "หนึ่งเกาะ สี่วิธีสนุกกับตัวเลข",
+    "zh-CN": "一座小岛，四种数字玩法",
+    "ja": "ひとつの島で、4つの数字遊び"
+  },
+  "Count": {
+    "es": "Contar",
+    "th": "นับ",
+    "zh-CN": "数数",
+    "ja": "数える"
+  },
+  "Tap and count friendly objects, one by one.": {
+    "es": "Toca y cuenta objetos, uno por uno.",
+    "th": "แตะและนับสิ่งของทีละชิ้น",
+    "zh-CN": "逐个点击并数一数可爱的物品。",
+    "ja": "かわいい物をひとつずつタップして数えよう。"
+  },
+  "Compare": {
+    "es": "Comparar",
+    "th": "เปรียบเทียบ",
+    "zh-CN": "比较",
+    "ja": "比べる"
+  },
+  "Which group has more? Which has less?": {
+    "es": "¿Qué grupo tiene más? ¿Cuál tiene menos?",
+    "th": "กลุ่มไหนมากกว่า กลุ่มไหนน้อยกว่า?",
+    "zh-CN": "哪组更多？哪组更少？",
+    "ja": "どちらが多いかな？少ないのはどちら？"
+  },
+  "Add": {
+    "es": "Sumar",
+    "th": "บวก",
+    "zh-CN": "加法",
+    "ja": "足す"
+  },
+  "Put groups together to find how many in all.": {
+    "es": "Junta los grupos para saber cuántos hay en total.",
+    "th": "รวมกลุ่มเพื่อหาจำนวนทั้งหมด",
+    "zh-CN": "把各组合在一起，看看一共有多少。",
+    "ja": "グループを合わせて、全部でいくつか考えよう。"
+  },
+  "Subtract": {
+    "es": "Restar",
+    "th": "ลบ",
+    "zh-CN": "减法",
+    "ja": "引く"
+  },
+  "Take some away and see how many are left.": {
+    "es": "Quita algunos y descubre cuántos quedan.",
+    "th": "นำบางส่วนออก แล้วดูว่าเหลือเท่าไร",
+    "zh-CN": "拿走一部分，看看还剩多少。",
+    "ja": "いくつか取り除いて、残りを数えよう。"
+  },
+  "Rewards": {
+    "es": "Recompensas",
+    "th": "รางวัล",
+    "zh-CN": "奖励",
+    "ja": "ごほうび"
+  },
+  "Stars, outfits and island decorations": {
+    "es": "Estrellas, atuendos y decoraciones para la isla",
+    "th": "ดาว ชุดแต่งตัว และของตกแต่งเกาะ",
+    "zh-CN": "星星、服装与小岛装饰",
+    "ja": "星や衣装、島の飾り"
+  },
+  "Every finished round earns stars. Stars unlock outfits for Momo and Beep, plus rainbows and flower gardens to decorate the island. Everything is earned by playing — nothing is ever sold.": {
+    "es": "Cada ronda terminada da estrellas que desbloquean atuendos para Momo y Beep, arcoíris y jardines para decorar la isla. Todo se consigue jugando; nada se vende.",
+    "th": "เล่นจบแต่ละรอบเพื่อรับดาว ปลดล็อกชุดให้โมโม่และบี๊บ รวมถึงสายรุ้งและสวนดอกไม้ตกแต่งเกาะ ทุกอย่างได้จากการเล่น ไม่มีของขาย",
+    "zh-CN": "完成每轮即可获得星星，解锁 Momo 和 Beep 的服装，以及装饰小岛的彩虹和花园。所有奖励都靠游玩获得，不出售任何物品。",
+    "ja": "ラウンドを終えると星を獲得。モモとBeepの衣装や、島を飾る虹と花畑を集められます。すべて遊んで獲得でき、販売はありません。"
+  },
+  "Does the game collect any data?": {
+    "es": "¿El juego recopila datos?",
+    "th": "เกมเก็บข้อมูลหรือไม่?",
+    "zh-CN": "游戏会收集数据吗？",
+    "ja": "ゲームはデータを収集しますか？"
+  },
+  "No. There are no accounts and no tracking. Progress is saved only on your device.": {
+    "es": "No. No hay cuentas ni seguimiento. El progreso solo se guarda en tu dispositivo.",
+    "th": "ไม่เก็บ ไม่มีบัญชีหรือตัวติดตาม ความคืบหน้าบันทึกบนอุปกรณ์ของคุณเท่านั้น",
+    "zh-CN": "不会。无需账号，没有追踪。进度仅保存在您的设备上。",
+    "ja": "いいえ。アカウントやトラッキングはなく、進み具合は端末内にのみ保存されます。"
+  },
+  "Are there in-app purchases?": {
+    "es": "¿Hay compras dentro de la aplicación?",
+    "th": "มีการซื้อภายในแอปหรือไม่?",
+    "zh-CN": "有应用内购买吗？",
+    "ja": "アプリ内課金はありますか？"
+  },
+  "No. One purchase gets the full game, with every reward earned through play.": {
+    "es": "No. Una sola compra incluye el juego completo; todas las recompensas se ganan jugando.",
+    "th": "ไม่มี ซื้อครั้งเดียวได้ทั้งเกม และรับรางวัลทั้งหมดจากการเล่น",
+    "zh-CN": "没有。一次购买包含完整游戏，所有奖励均通过游玩获得。",
+    "ja": "ありません。一度の購入でゲーム全体を遊べ、ごほうびはすべて遊んで獲得できます。"
+  },
+  "What happens when my child gets an answer wrong?": {
+    "es": "¿Qué pasa si mi hijo se equivoca?",
+    "th": "เมื่อลูกตอบผิดจะเกิดอะไรขึ้น?",
+    "zh-CN": "孩子答错了会怎样？",
+    "ja": "子どもが答えを間違えたら？"
+  },
+  "Nothing is lost. Momo encourages them to try again and can offer a gentle hint.": {
+    "es": "No pierde nada. Momo anima a intentarlo otra vez y puede dar una pista.",
+    "th": "ไม่เสียอะไร โมโม่ให้กำลังใจให้ลองใหม่และอาจให้คำใบ้อย่างอ่อนโยน",
+    "zh-CN": "不会失去任何东西。Momo 会鼓励再次尝试，并可提供温柔的提示。",
+    "ja": "何も失いません。モモが再挑戦を応援し、やさしいヒントを出してくれます。"
+  },
+  "Which devices does it run on?": {
+    "es": "¿En qué dispositivos funciona?",
+    "th": "รองรับอุปกรณ์ใดบ้าง?",
+    "zh-CN": "支持哪些设备？",
+    "ja": "どの端末で遊べますか？"
+  },
+  "Android phones and tablets running Android 8.0 or newer.": {
+    "es": "Teléfonos y tabletas con Android 8.0 o posterior.",
+    "th": "โทรศัพท์และแท็บเล็ต Android 8.0 ขึ้นไป",
+    "zh-CN": "运行 Android 8.0 或更新版本的手机和平板电脑。",
+    "ja": "Android 8.0以降のスマートフォンとタブレットに対応しています。"
+  },
+  "More questions? Write to": {
+    "es": "¿Más preguntas? Escribe a",
+    "th": "มีคำถามเพิ่มเติม? เขียนถึง",
+    "zh-CN": "还有问题？请联系",
+    "ja": "ほかのご質問は、こちらへ："
+  },
+  "or read our": {
+    "es": "o consulta nuestra",
+    "th": "หรืออ่าน",
+    "zh-CN": "或阅读我们的",
+    "ja": "または、こちらをご覧ください："
+  },
+  "privacy policy": {
+    "es": "política de privacidad",
+    "th": "นโยบายความเป็นส่วนตัว",
+    "zh-CN": "隐私政策",
+    "ja": "プライバシーポリシー"
+  },
+  "← Momo Kids Lab": {
+    "es": "← Momo Kids Lab",
+    "th": "← Momo Kids Lab",
+    "zh-CN": "← Momo Kids Lab",
+    "ja": "← Momo Kids Lab"
+  },
+  "Effective Date: October 27, 2026": {
+    "es": "Fecha de entrada en vigor: 27 de octubre de 2026",
+    "th": "มีผลบังคับใช้: 27 ตุลาคม 2026",
+    "zh-CN": "生效日期：2026年10月27日",
+    "ja": "施行日：2026年10月27日"
+  },
+  "Last Updated: December 2, 2026": {
+    "es": "Última actualización: 2 de diciembre de 2026",
+    "th": "ปรับปรุงล่าสุด: 2 ธันวาคม 2026",
+    "zh-CN": "最后更新：2026年12月2日",
+    "ja": "最終更新日：2026年12月2日"
+  },
+  "About Momo Kids Lab": {
+    "es": "Acerca de Momo Kids Lab",
+    "th": "เกี่ยวกับ Momo Kids Lab",
+    "zh-CN": "关于 Momo Kids Lab",
+    "ja": "Momo Kids Labについて"
+  },
+  "creates educational games for children and families, where kids play and learn basic skills at the same time. Each game is an adventure with Momo, our friendly main character, and focuses on a different kind of learning, such as numbers and math, puzzles and problem-solving, and more.": {
+    "es": "crea juegos educativos para niños y familias que permiten jugar y aprender habilidades básicas a la vez. Cada juego es una aventura con Momo, nuestro simpático personaje principal, y se centra en distintos aprendizajes, como números, matemáticas, puzles y resolución de problemas.",
+    "th": "สร้างเกมการศึกษาสำหรับเด็กและครอบครัว ให้เด็กเล่นและเรียนรู้ทักษะพื้นฐานไปพร้อมกัน แต่ละเกมคือการผจญภัยกับโมโม่ ตัวละครหลักที่เป็นมิตร โดยเน้นการเรียนรู้ต่างกัน เช่น ตัวเลข คณิตศาสตร์ ปริศนา และการแก้ปัญหา",
+    "zh-CN": "为儿童和家庭制作寓教于乐的游戏，让孩子边玩边学基础技能。每款游戏都是与友善的主角 Momo 一起冒险，专注于数字、数学、拼图、解决问题等不同学习领域。",
+    "ja": "は、子どもとご家族のために、遊びながら基礎的な力を学べる知育ゲームを制作しています。各ゲームは親しみやすい主人公モモとの冒険で、数字や算数、パズル、問題解決など、さまざまな学びを扱います。"
+  },
+  "To learn about each of our games, visit our website at": {
+    "es": "Para conocer nuestros juegos, visita nuestro sitio web:",
+    "th": "ดูข้อมูลเกมแต่ละเกมได้ที่เว็บไซต์",
+    "zh-CN": "了解各款游戏，请访问我们的网站：",
+    "ja": "各ゲームの詳細は、こちらのウェブサイト"
+  },
+  "or see the About page inside each Game.": {
+    "es": "o consulta la página Acerca de dentro de cada juego.",
+    "th": "หรือหน้าเกี่ยวกับภายในเกมแต่ละเกม",
+    "zh-CN": "或查看各游戏内的“关于”页面。",
+    "ja": "またはゲーム内の「このゲームについて」をご覧ください。"
+  },
+  "Our goal is to give children a fun way to learn, build confidence, improve basic skills, and enjoy learning through play. Momo Kids Lab games are designed primarily as": {
+    "es": "Queremos ofrecer a los niños una forma divertida de aprender, ganar confianza y practicar habilidades básicas mediante el juego. Los juegos de Momo Kids Lab están diseñados principalmente como",
+    "th": "เราต้องการให้เด็กเรียนรู้อย่างสนุก สร้างความมั่นใจ พัฒนาทักษะพื้นฐาน และสนุกกับการเรียนผ่านการเล่น เกม Momo Kids Lab ออกแบบมาเป็นหลักให้เป็น",
+    "zh-CN": "我们希望让孩子快乐学习、建立自信、提升基础技能，享受游戏中的学习。Momo Kids Lab 的游戏主要设计为",
+    "ja": "子どもたちが楽しく学び、自信と基礎的な力を育み、遊びを通じた学びを楽しめることを目指しています。Momo Kids Labのゲームは主に"
+  },
+  "offline games": {
+    "es": "juegos sin conexión",
+    "th": "เกมออฟไลน์",
+    "zh-CN": "离线游戏",
+    "ja": "オフラインゲーム"
+  },
+  "and are offered as": {
+    "es": "y se ofrecen mediante",
+    "th": "และจำหน่ายในรูปแบบ",
+    "zh-CN": "并以",
+    "ja": "として設計され、"
+  },
+  "one-time purchases": {
+    "es": "compras únicas",
+    "th": "ซื้อครั้งเดียว",
+    "zh-CN": "一次性购买方式提供",
+    "ja": "買い切り方式で提供されます"
+  },
+  "Our Games are designed for children ages 3–7 and their families.": {
+    "es": "Nuestros juegos están diseñados para niños de 3 a 7 años y sus familias.",
+    "th": "เกมออกแบบสำหรับเด็กอายุ 3–7 ปีและครอบครัว",
+    "zh-CN": "游戏面向3至7岁儿童及其家庭。",
+    "ja": "ゲームは3〜7歳のお子さまとご家族を対象としています。"
+  },
+  "This Privacy Policy applies to all games published by Momo Kids Lab (each a \"Game\" and together the \"Games\"), now and in the future. If a future Game works differently from what is described here, we will update this Privacy Policy before that Game is released.": {
+    "es": "Esta política se aplica a todos los juegos publicados por Momo Kids Lab, presentes y futuros (cada uno, un «Juego»; en conjunto, los «Juegos»). Si un juego futuro funciona de forma diferente, actualizaremos esta política antes de publicarlo.",
+    "th": "นโยบายนี้ครอบคลุมทุกเกมที่เผยแพร่โดย Momo Kids Lab ทั้งปัจจุบันและอนาคต เรียกแต่ละเกมว่า “เกม” และเรียกรวมว่า “เกมของเรา” หากเกมในอนาคตทำงานต่างจากที่อธิบาย เราจะปรับปรุงนโยบายก่อนเผยแพร่เกมนั้น",
+    "zh-CN": "本政策适用于 Momo Kids Lab 现在及未来发布的所有游戏，单称“游戏”、合称“我们的游戏”。如果未来游戏的运作方式与此不同，我们将在发布前更新本政策。",
+    "ja": "本ポリシーは、現在および将来Momo Kids Labが公開するすべてのゲーム（個別に「ゲーム」、総称して「当社ゲーム」）に適用されます。将来のゲームがここに記載した内容と異なる場合、その公開前に本ポリシーを更新します。"
+  },
+  "It currently covers these Games: Momo Math Island, Momo Puzzle World, Momo's Yummy World and Momo Dreamy Puzzleland.": {
+    "es": "Actualmente abarca Momo Math Island, Momo Puzzle World, Momo's Yummy World y Momo Dreamy Puzzleland.",
+    "th": "ปัจจุบันครอบคลุม Momo Math Island, Momo Puzzle World, Momo's Yummy World และ Momo Dreamy Puzzleland",
+    "zh-CN": "目前涵盖 Momo Math Island、Momo Puzzle World、Momo's Yummy World 和 Momo Dreamy Puzzleland。",
+    "ja": "現在はMomo Math Island、Momo Puzzle World、Momo's Yummy World、Momo Dreamy Puzzlelandが対象です。"
+  },
+  "Privacy": {
+    "es": "Privacidad",
+    "th": "ความเป็นส่วนตัว",
+    "zh-CN": "隐私",
+    "ja": "プライバシー"
+  },
+  "Our Games are designed to operate without requiring players to provide personal information. We do not intentionally collect personal information from children through normal gameplay.": {
+    "es": "Nuestros juegos no exigen proporcionar información personal para jugar. No recopilamos intencionadamente información personal de niños durante el juego normal.",
+    "th": "เกมไม่กำหนดให้ผู้เล่นให้ข้อมูลส่วนบุคคล เราไม่จงใจเก็บข้อมูลส่วนบุคคลของเด็กผ่านการเล่นตามปกติ",
+    "zh-CN": "游戏无需玩家提供个人信息即可运行。我们不会在正常游玩过程中有意收集儿童个人信息。",
+    "ja": "当社ゲームは、個人情報を提供せずに遊べるよう設計しています。通常のプレイを通じて、お子さまの個人情報を意図的に収集することはありません。"
+  },
+  "Our Games do not require players to provide their full name, email address, telephone number, home address, precise location, photographs, videos, voice recordings, contacts, messages, passwords, social media information, or personal profiles in order to play.": {
+    "es": "Para jugar no solicitamos nombre completo, correo electrónico, teléfono, domicilio, ubicación precisa, fotografías, vídeos, grabaciones de voz, contactos, mensajes, contraseñas, información de redes sociales ni perfiles personales.",
+    "th": "เกมไม่กำหนดให้ระบุชื่อจริงเต็ม อีเมล โทรศัพท์ ที่อยู่ ตำแหน่งที่แม่นยำ รูปภาพ วิดีโอ เสียงบันทึก รายชื่อผู้ติดต่อ ข้อความ รหัสผ่าน ข้อมูลโซเชียลมีเดีย หรือโปรไฟล์ส่วนบุคคลเพื่อเล่น",
+    "zh-CN": "游玩无需提供全名、邮箱、电话号码、家庭住址、精确位置、照片、视频、录音、联系人、消息、密码、社交媒体信息或个人资料。",
+    "ja": "プレイに本名、メールアドレス、電話番号、住所、正確な位置、写真、動画、録音、連絡先、メッセージ、パスワード、SNS情報、個人プロフィールは必要ありません。"
+  },
+  "Some Games let a child choose an optional nickname or avatar that is shown only inside the Game. A nickname is never required, is saved only on the player's device, and is not sent to Momo Kids Lab. Please don't use a child's full real name.": {
+    "es": "Algunos juegos permiten elegir un apodo o avatar opcional que solo se muestra dentro del juego. El apodo nunca es obligatorio, se guarda únicamente en el dispositivo y no se envía a Momo Kids Lab. No uses el nombre completo real del niño.",
+    "th": "บางเกมให้เลือกชื่อเล่นหรืออวตารได้ตามสมัครใจและแสดงเฉพาะภายในเกม ไม่จำเป็นต้องตั้งชื่อเล่น ข้อมูลบันทึกบนอุปกรณ์เท่านั้นและไม่ส่งให้ Momo Kids Lab กรุณาอย่าใช้ชื่อจริงเต็มของเด็ก",
+    "zh-CN": "部分游戏可自愿选择仅在游戏内显示的昵称或头像。昵称并非必需，仅保存在玩家设备上，不发送给 Momo Kids Lab。请勿使用儿童的真实全名。",
+    "ja": "一部のゲームでは、ゲーム内だけで表示される任意のニックネームやアバターを選べます。ニックネームは必須ではなく、端末内にのみ保存され、Momo Kids Labへ送信されません。お子さまの本名は使用しないでください。"
+  },
+  "We do not sell or rent players' personal information to third parties.": {
+    "es": "No vendemos ni alquilamos información personal de los jugadores a terceros.",
+    "th": "เราไม่ขายหรือให้บุคคลที่สามเช่าข้อมูลส่วนบุคคลของผู้เล่น",
+    "zh-CN": "我们不会向第三方出售或出租玩家个人信息。",
+    "ja": "プレイヤーの個人情報を第三者に販売・貸与しません。"
+  },
+  "Offline Gameplay": {
+    "es": "Juego sin conexión",
+    "th": "การเล่นออฟไลน์",
+    "zh-CN": "离线游玩",
+    "ja": "オフラインでのプレイ"
+  },
+  "Our Games are designed to be played offline, and an internet connection is not required for normal gameplay. Our Games do not request the network (internet) permission or other device permissions. Where a Game offers a link to a web page, such as this Privacy Policy, the link opens in the device's own web browser, outside the Game.": {
+    "es": "Los juegos están diseñados para funcionar sin conexión y no requieren internet para el uso normal. No solicitan permiso de red ni otros permisos del dispositivo. Los enlaces a páginas web, como esta política, se abren fuera del juego, en el navegador del dispositivo.",
+    "th": "เกมออกแบบให้เล่นออฟไลน์ ไม่ต้องใช้อินเทอร์เน็ตสำหรับการเล่นตามปกติ ไม่ขอสิทธิ์เครือข่ายหรือสิทธิ์อื่นบนอุปกรณ์ ลิงก์เว็บ เช่น นโยบายนี้ จะเปิดในเบราว์เซอร์ของอุปกรณ์นอกตัวเกม",
+    "zh-CN": "游戏设计为离线运行，正常游玩无需联网。游戏不申请网络或其他设备权限。若提供网页链接（如本政策），链接会在游戏外通过设备浏览器打开。",
+    "ja": "通常のプレイにインターネットは不要です。ネットワーク権限やその他の端末権限を求めません。本ポリシーなどのウェブリンクは、ゲームの外で端末のブラウザにより開かれます。"
+  },
+  "Game progress, scores, stars, collected rewards, settings, and other game-related information may be stored locally on the player's device so that the Game can save and remember gameplay progress.": {
+    "es": "El progreso, las puntuaciones, las estrellas, las recompensas, los ajustes y otros datos del juego pueden guardarse localmente en el dispositivo para recordar el progreso.",
+    "th": "ความคืบหน้า คะแนน ดาว รางวัล การตั้งค่า และข้อมูลเกมอื่นอาจบันทึกในอุปกรณ์เพื่อจดจำความคืบหน้า",
+    "zh-CN": "进度、分数、星星、奖励、设置及其他游戏信息可能存储在玩家设备本地，以保存和记住游戏进度。",
+    "ja": "進行状況、スコア、星、獲得したごほうび、設定などのゲーム情報は、進み具合を記録するため端末内に保存される場合があります。"
+  },
+  "Some Games have an optional screen time limit for parents. The limit and its timer are stored only on the player's device, and nothing is sent anywhere.": {
+    "es": "Algunos juegos tienen un límite opcional de tiempo de pantalla para padres. El límite y su temporizador se guardan solo en el dispositivo y no se envía nada a ningún lugar.",
+    "th": "บางเกมมีตัวเลือกจำกัดเวลาเล่นสำหรับผู้ปกครอง การจำกัดเวลาและตัวจับเวลาเก็บไว้ในอุปกรณ์ของผู้เล่นเท่านั้น และไม่มีการส่งข้อมูลออกไปที่ใด",
+    "zh-CN": "部分游戏提供可选的家长游戏时间限制。该限制和计时器只保存在玩家的设备上，不会发送到任何地方。",
+    "ja": "一部のゲームには、保護者の方が設定できる、あそぶ時間の制限があります。制限とタイマーはプレイヤーの端末だけに保存され、どこにも送信されません。"
+  },
+  "Game progress is saved only on the player's device. Locally stored gameplay information is not intentionally transmitted to Momo Kids Lab.": {
+    "es": "El progreso solo se guarda en el dispositivo. No transmitimos intencionadamente esa información local a Momo Kids Lab.",
+    "th": "ความคืบหน้าบันทึกเฉพาะในอุปกรณ์ ข้อมูลเกมที่เก็บในเครื่องจะไม่ถูกส่งไปยัง Momo Kids Lab โดยเจตนา",
+    "zh-CN": "进度仅保存在玩家设备上。本地游戏数据不会被有意传输给 Momo Kids Lab。",
+    "ja": "進行状況はプレイヤーの端末内にのみ保存されます。端末内のゲーム情報を意図的にMomo Kids Labへ送信することはありません。"
+  },
+  "A parent or guardian can delete all locally stored game information at any time by resetting it in the Game's grown-up settings (where a Game has this option), by clearing the app's data in the device settings, or by uninstalling the Game.": {
+    "es": "El padre, madre o tutor puede borrar los datos locales restableciéndolos en los ajustes para adultos, si el juego ofrece esa opción, borrando los datos de la aplicación en el dispositivo o desinstalándola.",
+    "th": "ผู้ปกครองลบข้อมูลเกมในเครื่องได้ทุกเวลา โดยรีเซ็ตในหน้าตั้งค่าสำหรับผู้ใหญ่หากเกมมีตัวเลือกนี้ ล้างข้อมูลแอปในการตั้งค่าอุปกรณ์ หรือถอนการติดตั้งเกม",
+    "zh-CN": "家长或监护人随时可通过游戏的成人设置重置数据（若提供此功能）、在设备设置中清除应用数据或卸载游戏，删除全部本地信息。",
+    "ja": "保護者は、対応ゲームの保護者向け設定からのリセット、端末設定でのアプリデータ削除、またはアンインストールにより、保存情報をいつでも削除できます。"
+  },
+  "Deleting a Game, clearing application data, changing devices, resetting a device, or experiencing a device failure may result in the loss of locally stored game progress. Momo Kids Lab is not responsible for the loss of locally stored game data caused by deletion, device failure, operating-system changes, device replacement, or circumstances outside our reasonable control.": {
+    "es": "Borrar el juego o sus datos, cambiar o restablecer el dispositivo o un fallo del dispositivo puede provocar la pérdida del progreso local. Momo Kids Lab no responde de pérdidas causadas por eliminación, fallos, cambios del sistema operativo, sustitución del dispositivo o circunstancias fuera de nuestro control razonable.",
+    "th": "การลบเกม ล้างข้อมูล เปลี่ยนหรือรีเซ็ตอุปกรณ์ หรืออุปกรณ์ขัดข้อง อาจทำให้ความคืบหน้าในเครื่องสูญหาย Momo Kids Lab ไม่รับผิดชอบการสูญหายจากการลบ อุปกรณ์ขัดข้อง การเปลี่ยนระบบปฏิบัติการ การเปลี่ยนอุปกรณ์ หรือเหตุที่อยู่นอกเหนือการควบคุมอย่างสมเหตุสมผล",
+    "zh-CN": "删除游戏、清除数据、更换或重置设备、设备故障均可能导致本地进度丢失。对于删除、设备故障、系统变更、设备更换或我们合理控制范围以外的情况造成的数据丢失，Momo Kids Lab 不承担责任。",
+    "ja": "ゲームやデータの削除、端末の変更・初期化・故障で進行状況を失う場合があります。削除、端末故障、OS変更、端末交換、その他合理的に管理できない事情によるローカルデータの消失について、Momo Kids Labは責任を負いません。"
+  },
+  "One-Time Purchase": {
+    "es": "Compra única",
+    "th": "ซื้อครั้งเดียว",
+    "zh-CN": "一次性购买",
+    "ja": "買い切り"
+  },
+  "Our Games are intended to be": {
+    "es": "Nuestros juegos están pensados como",
+    "th": "เกมของเรามุ่งให้เป็น",
+    "zh-CN": "我们的游戏旨在成为",
+    "ja": "当社ゲームは、"
+  },
+  "one-time purchase games": {
+    "es": "juegos de compra única",
+    "th": "เกมแบบซื้อครั้งเดียว",
+    "zh-CN": "买断制游戏",
+    "ja": "買い切り型ゲーム"
+  },
+  "Our Games do not require subscriptions, recurring payments, gacha purchases, loot boxes, real-money virtual currency, pay-to-win purchases, or third-party advertising.": {
+    "es": "Nuestros juegos no requieren suscripciones, pagos periódicos, compras gacha, cajas de botín, moneda virtual con dinero real, compras para ganar ni publicidad de terceros.",
+    "th": "เกมไม่กำหนดให้สมัครสมาชิก จ่ายประจำ ซื้อกาชา กล่องสุ่ม เงินเสมือนด้วยเงินจริง ซื้อเพื่อได้เปรียบ หรือมีโฆษณาจากบุคคลที่สาม",
+    "zh-CN": "游戏不要求订阅、定期付款、抽卡购买、战利品箱、用真钱购买虚拟货币、付费获胜或第三方广告。",
+    "ja": "として提供し、サブスクリプション、定期支払い、ガチャ、ルートボックス、実際のお金で買う仮想通貨、有利になるための課金、第三者広告を必要としません。"
+  },
+  "Any purchase required to obtain a Game is processed through the applicable official app store, such as Google Play.": {
+    "es": "La compra necesaria para obtener un juego se procesa mediante la tienda oficial correspondiente, como Google Play.",
+    "th": "การซื้อเพื่อรับเกมดำเนินการผ่านร้านแอปอย่างเป็นทางการที่เกี่ยวข้อง เช่น Google Play",
+    "zh-CN": "获取游戏所需的购买由 Google Play 等相应官方应用商店处理。",
+    "ja": "ゲームの購入はGoogle Playなどの該当する公式アプリストアで処理されます。"
+  },
+  "Advertising, Analytics, and Tracking": {
+    "es": "Publicidad, análisis y seguimiento",
+    "th": "โฆษณา การวิเคราะห์ และการติดตาม",
+    "zh-CN": "广告、分析与追踪",
+    "ja": "広告・分析・トラッキング"
+  },
+  "Our Games do not display third-party advertisements.": {
+    "es": "Nuestros juegos no muestran publicidad de terceros.",
+    "th": "เกมไม่แสดงโฆษณาจากบุคคลที่สาม",
+    "zh-CN": "游戏不展示第三方广告。",
+    "ja": "第三者広告は表示しません。"
+  },
+  "Our Games do not have player accounts and do not include analytics, tracking, or measurement tools, and they do not track players across other apps or websites.": {
+    "es": "No hay cuentas de jugadores ni herramientas de análisis, seguimiento o medición. No seguimos a los jugadores en otras aplicaciones o sitios web.",
+    "th": "เกมไม่มีบัญชีผู้เล่น ไม่มีเครื่องมือวิเคราะห์ ติดตาม หรือวัดผล และไม่ติดตามผู้เล่นข้ามแอปหรือเว็บไซต์",
+    "zh-CN": "游戏没有玩家账号，不包含分析、追踪或测量工具，也不会跨应用或网站追踪玩家。",
+    "ja": "プレイヤーアカウントや分析・追跡・測定ツールはなく、他のアプリやウェブサイトを横断して追跡しません。"
+  },
+  "We do not use our Games to create advertising profiles for children, and we do not sell or rent children's personal information to advertisers.": {
+    "es": "No creamos perfiles publicitarios de niños ni vendemos o alquilamos sus datos personales a anunciantes.",
+    "th": "เราไม่ใช้เกมสร้างโปรไฟล์โฆษณาของเด็ก และไม่ขายหรือให้ผู้โฆษณาเช่าข้อมูลส่วนบุคคลของเด็ก",
+    "zh-CN": "我们不会利用游戏为儿童建立广告档案，也不会向广告商出售或出租儿童个人信息。",
+    "ja": "子どもの広告プロフィールを作成せず、個人情報を広告主に販売・貸与しません。"
+  },
+  "Children's Privacy": {
+    "es": "Privacidad infantil",
+    "th": "ความเป็นส่วนตัวของเด็ก",
+    "zh-CN": "儿童隐私",
+    "ja": "子どものプライバシー"
+  },
+  "Our Games are educational games designed for children and families. We take children's privacy seriously.": {
+    "es": "Creamos juegos educativos para niños y familias y nos tomamos muy en serio la privacidad infantil.",
+    "th": "เกมเป็นเกมการศึกษาสำหรับเด็กและครอบครัว เราให้ความสำคัญกับความเป็นส่วนตัวของเด็กอย่างจริงจัง",
+    "zh-CN": "我们的游戏为儿童和家庭提供教育娱乐，我们认真对待儿童隐私。",
+    "ja": "当社ゲームは子どもとご家族のための知育ゲームです。子どものプライバシーを大切にしています。"
+  },
+  "Our Games are designed so that children can play without providing personal information. We do not intentionally collect personal information from children through normal offline gameplay.": {
+    "es": "Los niños pueden jugar sin facilitar información personal. No recopilamos intencionadamente datos personales de niños durante el juego normal sin conexión.",
+    "th": "เด็กเล่นได้โดยไม่ให้ข้อมูลส่วนบุคคล เราไม่จงใจเก็บข้อมูลส่วนบุคคลของเด็กผ่านการเล่นออฟไลน์ตามปกติ",
+    "zh-CN": "儿童无需提供个人信息即可游玩。我们不会在正常离线游玩时有意收集儿童个人信息。",
+    "ja": "個人情報なしで遊べるよう設計しています。通常のオフラインプレイで子どもの個人情報を意図的に収集しません。"
+  },
+  "Parts of our Games that are meant for grown-ups sit behind a simple grown-up check. Depending on the Game, these can include gameplay and sound settings, the option to reset progress, and links to web pages.": {
+    "es": "Las secciones para adultos están protegidas por una comprobación sencilla. Según el juego, incluyen ajustes de juego y sonido, restablecimiento del progreso y enlaces web.",
+    "th": "ส่วนสำหรับผู้ใหญ่มีการตรวจสอบอย่างง่ายก่อนเข้าใช้งาน อาจรวมการตั้งค่าเกมและเสียง การรีเซ็ตความคืบหน้า และลิงก์เว็บ ทั้งนี้ขึ้นอยู่กับแต่ละเกม",
+    "zh-CN": "面向成人的部分设有简单的成人验证。依游戏而定，可能包括游戏和声音设置、重置进度及网页链接。",
+    "ja": "保護者向けの部分には簡単な大人の確認があります。ゲームによって、プレイ・音声設定、進行状況のリセット、ウェブリンクなどが含まれます。"
+  },
+  "Parents and guardians are encouraged to supervise their children's use of mobile devices and app-store accounts.": {
+    "es": "Recomendamos que padres y tutores supervisen el uso infantil de dispositivos móviles y cuentas de tiendas de aplicaciones.",
+    "th": "แนะนำให้ผู้ปกครองดูแลการใช้อุปกรณ์มือถือและบัญชีร้านแอปของเด็ก",
+    "zh-CN": "建议家长和监护人监督儿童使用移动设备和应用商店账号。",
+    "ja": "保護者による、お子さまの端末やアプリストアアカウントの利用の見守りをおすすめします。"
+  },
+  "Character Voices, Music, and Sounds": {
+    "es": "Voces, música y sonidos",
+    "th": "เสียงตัวละคร ดนตรี และเสียงประกอบ",
+    "zh-CN": "角色语音、音乐与音效",
+    "ja": "キャラクターの声・音楽・効果音"
+  },
+  "Our Games may include prerecorded character voices, such as Momo's voice, as well as background music and sound effects. These come inside the Game. Character voices are prerecorded audio made with AI voice tools. Nothing is recorded from your child — the games never use the microphone or collect anyone's voice. Our Games do not record, collect, or store players' voices, and they do not use the microphone.": {
+    "es": "Los juegos pueden incluir voces de personajes pregrabadas, como la de Momo, música y efectos de sonido incluidos en el propio juego. Las voces de los personajes son audio pregrabado creado con herramientas de voz con IA. No grabamos a tu hijo: los juegos nunca usan el micrófono ni recopilan voces. No grabamos, recopilamos ni almacenamos voces de jugadores.",
+    "th": "เกมอาจมีเสียงตัวละครที่บันทึกไว้ เช่น เสียงโมโม่ ดนตรีและเอฟเฟกต์ที่มาพร้อมเกม เสียงของตัวละครเป็นเสียงที่บันทึกไว้ล่วงหน้า สร้างด้วยเครื่องมือเสียง AI ไม่มีการบันทึกเสียงจากเด็ก เกมไม่ใช้ไมโครโฟนหรือเก็บเสียงของใคร และไม่บันทึก เก็บรวบรวม หรือจัดเก็บเสียงผู้เล่น",
+    "zh-CN": "游戏可能内置 Momo 等角色的预录语音、背景音乐和音效。角色语音是用 AI 语音工具制作的预录音频。不会录制儿童声音：游戏从不使用麦克风或收集任何人的声音。我们不录制、收集或存储玩家声音。",
+    "ja": "モモなどのキャラクターの録音済み音声、BGM、効果音をゲーム内に含む場合があります。キャラクターの声は、AI音声ツールで制作した録音済みの音声です。お子さまの声を録音することはなく、ゲームはマイクを使用せず、誰の声も収集しません。プレイヤーの音声を録音・収集・保存しません。"
+  },
+  "Third-Party Platforms": {
+    "es": "Plataformas de terceros",
+    "th": "แพลตฟอร์มบุคคลที่สาม",
+    "zh-CN": "第三方平台",
+    "ja": "第三者のプラットフォーム"
+  },
+  "Although our Games are designed to be played offline, the platform used to download or purchase a Game may independently collect or process information.": {
+    "es": "Aunque el juego funciona sin conexión, la plataforma utilizada para descargarlo o comprarlo puede recopilar o procesar información de forma independiente.",
+    "th": "แม้เกมออกแบบให้เล่นออฟไลน์ แพลตฟอร์มที่ใช้ดาวน์โหลดหรือซื้อเกมอาจเก็บหรือประมวลผลข้อมูลโดยอิสระ",
+    "zh-CN": "虽然游戏设计为离线游玩，但下载或购买游戏的平台可能独立收集或处理信息。",
+    "ja": "ゲームはオフライン向けですが、ダウンロードや購入に使うプラットフォームが独自に情報を収集・処理する場合があります。"
+  },
+  "For example, Google Play or the player's device manufacturer may process information relating to app purchases, downloads, devices, accounts, operating systems, updates, or platform services.": {
+    "es": "Por ejemplo, Google Play o el fabricante del dispositivo puede procesar información sobre compras, descargas, dispositivos, cuentas, sistemas operativos, actualizaciones o servicios de plataforma.",
+    "th": "เช่น Google Play หรือผู้ผลิตอุปกรณ์อาจประมวลผลข้อมูลการซื้อ ดาวน์โหลด อุปกรณ์ บัญชี ระบบปฏิบัติการ การอัปเดต หรือบริการแพลตฟอร์ม",
+    "zh-CN": "例如，Google Play 或设备制造商可能处理应用购买、下载、设备、账号、操作系统、更新或平台服务信息。",
+    "ja": "例えばGoogle Playや端末メーカーは、購入、ダウンロード、端末、アカウント、OS、更新、プラットフォームサービスに関する情報を処理する場合があります。"
+  },
+  "Such information is handled by the applicable third party and is subject to that third party's privacy policy and terms.": {
+    "es": "Dichos datos los gestiona el tercero correspondiente conforme a su propia política de privacidad y condiciones.",
+    "th": "ข้อมูลดังกล่าวจัดการโดยบุคคลที่สามที่เกี่ยวข้อง ภายใต้นโยบายความเป็นส่วนตัวและเงื่อนไขของตน",
+    "zh-CN": "这些信息由相应第三方处理，并受其隐私政策和条款约束。",
+    "ja": "これらの情報は該当する第三者が管理し、そのプライバシーポリシーと規約に従います。"
+  },
+  "Device and Technical Issues": {
+    "es": "Problemas técnicos y del dispositivo",
+    "th": "ปัญหาอุปกรณ์และเทคนิค",
+    "zh-CN": "设备与技术问题",
+    "ja": "端末・技術的な問題"
+  },
+  "Our Games are provided for use on supported devices and operating systems.": {
+    "es": "Los juegos se ofrecen para dispositivos y sistemas operativos compatibles.",
+    "th": "เกมให้ใช้งานบนอุปกรณ์และระบบปฏิบัติการที่รองรับ",
+    "zh-CN": "游戏供受支持的设备和操作系统使用。",
+    "ja": "対応する端末とOSでご利用いただけます。"
+  },
+  "Players are responsible for maintaining their own devices and ensuring that their devices meet the applicable platform requirements.": {
+    "es": "Los jugadores son responsables del mantenimiento de sus dispositivos y de comprobar que cumplen los requisitos de la plataforma.",
+    "th": "ผู้เล่นรับผิดชอบดูแลอุปกรณ์ของตน และตรวจสอบให้ตรงตามข้อกำหนดของแพลตฟอร์ม",
+    "zh-CN": "玩家负责维护自己的设备，并确保符合相应平台要求。",
+    "ja": "端末の維持管理と、プラットフォーム要件を満たすことの確認はプレイヤーの責任です。"
+  },
+  "Updates and Changes to Our Games": {
+    "es": "Actualizaciones y cambios en los juegos",
+    "th": "การอัปเดตและการเปลี่ยนแปลงเกม",
+    "zh-CN": "游戏更新与变更",
+    "ja": "ゲームの更新と変更"
+  },
+  "Updates may be required to maintain compatibility with newer operating systems, devices, security requirements, or app-store requirements.": {
+    "es": "Puede ser necesario actualizar para mantener la compatibilidad con nuevos sistemas operativos, dispositivos, requisitos de seguridad o de las tiendas.",
+    "th": "อาจต้องอัปเดตเพื่อให้รองรับระบบปฏิบัติการ อุปกรณ์ ข้อกำหนดความปลอดภัย หรือข้อกำหนดร้านแอปที่ใหม่ขึ้น",
+    "zh-CN": "为兼容新的操作系统、设备、安全要求或应用商店要求，可能需要更新。",
+    "ja": "新しいOS、端末、セキュリティ要件、ストア要件との互換性のため、更新が必要になる場合があります。"
+  },
+  "Features, content, gameplay systems, compatibility, or availability may change over time.": {
+    "es": "Las funciones, el contenido, los sistemas de juego, la compatibilidad y la disponibilidad pueden cambiar con el tiempo.",
+    "th": "คุณสมบัติ เนื้อหา ระบบเกม ความเข้ากันได้ หรือความพร้อมให้บริการอาจเปลี่ยนไปตามเวลา",
+    "zh-CN": "功能、内容、玩法系统、兼容性及可用性可能随时间改变。",
+    "ja": "機能、内容、ゲームシステム、互換性、提供状況は時間とともに変わる場合があります。"
+  },
+  "Educational Disclaimer": {
+    "es": "Aviso educativo",
+    "th": "ข้อชี้แจงด้านการศึกษา",
+    "zh-CN": "教育免责声明",
+    "ja": "教育に関する免責事項"
+  },
+  "Our Games are designed as educational entertainment intended to help children practice basic skills through play.": {
+    "es": "Nuestros juegos son entretenimiento educativo para practicar habilidades básicas mediante el juego.",
+    "th": "เกมเป็นความบันเทิงเชิงการศึกษาที่ช่วยเด็กฝึกทักษะพื้นฐานผ่านการเล่น",
+    "zh-CN": "游戏旨在通过教育娱乐帮助儿童在游玩中练习基础技能。",
+    "ja": "当社ゲームは、遊びを通じて基礎的な力を練習するための教育娯楽です。"
+  },
+  "Our Games are intended to supplement learning through play and are": {
+    "es": "Complementan el aprendizaje mediante el juego y",
+    "th": "เกมมุ่งเสริมการเรียนรู้ผ่านการเล่นและ",
+    "zh-CN": "游戏用于辅助游戏式学习，",
+    "ja": "遊びを通じた学びを補助するものであり、"
+  },
+  "not a replacement for formal education, classroom instruction, tutoring, or professional educational services": {
+    "es": "no sustituyen a la educación formal, las clases, la tutoría ni los servicios educativos profesionales",
+    "th": "ไม่ใช่สิ่งทดแทนการศึกษาในระบบ การเรียนในชั้นเรียน การสอนเสริม หรือบริการการศึกษาวิชาชีพ",
+    "zh-CN": "不能替代正规教育、课堂教学、辅导或专业教育服务",
+    "ja": "正規教育、授業、個別指導、専門的な教育サービスの代わりにはなりません"
+  },
+  "Children learn at different rates and may respond differently to educational games.": {
+    "es": "Cada niño aprende a un ritmo distinto y puede responder de forma diferente a los juegos educativos.",
+    "th": "เด็กแต่ละคนเรียนรู้ด้วยความเร็วและตอบสนองต่อเกมการศึกษาต่างกัน",
+    "zh-CN": "儿童学习速度不同，对教育游戏的反应也可能不同。",
+    "ja": "学習の速さや知育ゲームへの反応は、お子さまによって異なります。"
+  },
+  "Limitation of Responsibility": {
+    "es": "Limitación de responsabilidad",
+    "th": "ขอบเขตความรับผิดชอบ",
+    "zh-CN": "责任限制",
+    "ja": "責任の範囲"
+  },
+  "However, to the extent permitted by applicable law, Momo Kids Lab is not responsible for circumstances outside our reasonable control, including problems caused by third-party platforms, devices, operating systems, networks, app stores, unauthorized modifications, loss of locally stored data, or other external circumstances.": {
+    "es": "En la medida permitida por la ley, Momo Kids Lab no responde de circunstancias fuera de nuestro control razonable, incluidos problemas de plataformas, dispositivos, sistemas operativos, redes, tiendas, modificaciones no autorizadas, pérdida de datos locales u otras circunstancias externas.",
+    "th": "เท่าที่กฎหมายอนุญาต Momo Kids Lab ไม่รับผิดชอบเหตุที่อยู่นอกเหนือการควบคุมอย่างสมเหตุสมผล รวมถึงปัญหาจากแพลตฟอร์ม อุปกรณ์ ระบบปฏิบัติการ เครือข่าย ร้านแอป การดัดแปลงโดยไม่ได้รับอนุญาต การสูญหายของข้อมูลในเครื่อง หรือเหตุภายนอกอื่น",
+    "zh-CN": "在法律允许范围内，Momo Kids Lab 不对超出合理控制范围的情况负责，包括第三方平台、设备、操作系统、网络、应用商店、未经授权的修改、本地数据丢失或其他外部因素造成的问题。",
+    "ja": "適用法で認められる範囲で、第三者のプラットフォーム、端末、OS、ネットワーク、ストア、不正な改変、ローカルデータの消失など、合理的に管理できない外部事情についてMomo Kids Labは責任を負いません。"
+  },
+  "Use of our Games is at the user's discretion and is subject to the applicable laws and terms governing the user's device and app-store platform.": {
+    "es": "El uso de los juegos queda a discreción del usuario y está sujeto a las leyes y condiciones aplicables al dispositivo y a la tienda de aplicaciones.",
+    "th": "การใช้เกมเป็นดุลยพินิจของผู้ใช้ และอยู่ภายใต้กฎหมายและเงื่อนไขที่เกี่ยวข้องกับอุปกรณ์และร้านแอป",
+    "zh-CN": "用户自行决定是否使用游戏，并受设备及应用商店平台相关法律和条款约束。",
+    "ja": "利用はユーザーの判断によるもので、端末やアプリストアに適用される法律および規約に従います。"
+  },
+  "Nothing in this Privacy Policy is intended to exclude or limit any rights or protections that cannot legally be excluded or limited under applicable law.": {
+    "es": "Nada de esta política pretende excluir o limitar derechos o protecciones que la ley no permita excluir o limitar.",
+    "th": "นโยบายนี้ไม่มุ่งยกเว้นหรือจำกัดสิทธิหรือการคุ้มครองที่กฎหมายไม่อนุญาตให้ยกเว้นหรือจำกัด",
+    "zh-CN": "本政策不旨在排除或限制任何依法不得排除或限制的权利或保护。",
+    "ja": "本ポリシーは、法律上排除・制限できない権利や保護を排除・制限するものではありません。"
+  },
+  "Customer Support": {
+    "es": "Atención al cliente",
+    "th": "การสนับสนุนลูกค้า",
+    "zh-CN": "客户支持",
+    "ja": "カスタマーサポート"
+  },
+  "If a parent, guardian, or player voluntarily contacts Momo Kids Lab for customer support, we may receive information included in that communication, such as an email address and the contents of the support request.": {
+    "es": "Si un padre, tutor o jugador nos contacta voluntariamente para solicitar ayuda, podemos recibir la información incluida en su mensaje, como correo electrónico y contenido de la solicitud.",
+    "th": "หากผู้ปกครองหรือผู้เล่นติดต่อ Momo Kids Lab โดยสมัครใจเพื่อขอความช่วยเหลือ เราอาจได้รับข้อมูลในข้อความนั้น เช่น อีเมลและเนื้อหาคำขอ",
+    "zh-CN": "家长、监护人或玩家自愿联系 Momo Kids Lab 寻求支持时，我们可能收到通信中包含的信息，例如邮箱和请求内容。",
+    "ja": "保護者やプレイヤーが任意でサポートに連絡した場合、メールアドレスや相談内容など、その連絡に含まれる情報を受け取る場合があります。"
+  },
+  "We use this information only as reasonably necessary to respond to support requests, troubleshoot technical issues, answer questions about our Games, address privacy concerns, and protect our services and legal rights.": {
+    "es": "Usamos esa información solo cuando es razonablemente necesario para responder, resolver problemas técnicos, contestar preguntas sobre los juegos, atender cuestiones de privacidad y proteger nuestros servicios y derechos legales.",
+    "th": "เราใช้ข้อมูลนี้เท่าที่จำเป็นอย่างสมเหตุสมผลเพื่อตอบคำขอ แก้ปัญหาเทคนิค ตอบคำถามเกม จัดการข้อกังวลเรื่องความเป็นส่วนตัว และปกป้องบริการกับสิทธิตามกฎหมาย",
+    "zh-CN": "我们仅在合理必要范围内使用这些信息，以回复请求、排查技术问题、回答游戏问题、处理隐私疑虑及保护服务和合法权利。",
+    "ja": "これらは、問い合わせへの対応、技術的な問題の調査、ゲームの質問やプライバシーの懸念への回答、サービスおよび法的権利の保護に合理的に必要な範囲でのみ使用します。"
+  },
+  "Intellectual Property": {
+    "es": "Propiedad intelectual",
+    "th": "ทรัพย์สินทางปัญญา",
+    "zh-CN": "知识产权",
+    "ja": "知的財産"
+  },
+  "Our Games and their original content are owned by or licensed to": {
+    "es": "Nuestros juegos y su contenido original pertenecen a, o se utilizan bajo licencia de,",
+    "th": "เกมและเนื้อหาต้นฉบับของเราเป็นกรรมสิทธิ์ของหรือได้รับอนุญาตให้ใช้โดย",
+    "zh-CN": "我们的游戏及原创内容归以下主体所有或由其获得使用许可：",
+    "ja": "ゲームとそのオリジナルコンテンツは、以下の主体が所有し、または使用許諾を受けています："
+  },
+  ", except for third-party materials, which remain subject to their respective rights and licenses. Some artwork was created with the help of AI tools.": {
+    "es": ", excepto los materiales de terceros, sujetos a sus respectivos derechos y licencias. Algunas ilustraciones se crearon con ayuda de herramientas de IA.",
+    "th": "ยกเว้นสื่อของบุคคลที่สามซึ่งอยู่ภายใต้สิทธิและใบอนุญาตของเจ้าของ งานศิลป์บางส่วนสร้างด้วยเครื่องมือ AI",
+    "zh-CN": "，但第三方材料仍受各自权利和许可约束。部分美术作品使用 AI 工具辅助制作。",
+    "ja": "。ただし第三者の素材にはそれぞれの権利とライセンスが適用されます。一部のアートはAIツールの補助で制作しました。"
+  },
+  "This includes, but is not limited to, the names of our Games, Momo Kids Lab branding, the Momo character, other original characters, character designs, artwork, illustrations, visual effects, logos, icons, user-interface designs, original educational content, learning materials, game content, character dialogue and in-game text, original music, sounds, and character voice recordings, original game design, and other original creative materials.": {
+    "es": "Esto incluye, sin limitarse a ello, nombres de juegos, marca Momo Kids Lab, Momo y otros personajes originales, diseños de personajes, arte, ilustraciones, efectos, logotipos, iconos, interfaces, contenido educativo original, materiales de aprendizaje, contenido de juego, diálogos y textos, música, sonidos, grabaciones de voz, diseño de juego y otros materiales creativos originales.",
+    "th": "รวมถึงแต่ไม่จำกัดเพียงชื่อเกม แบรนด์ Momo Kids Lab ตัวโมโม่ ตัวละครต้นฉบับอื่น การออกแบบตัวละคร งานศิลป์ ภาพประกอบ เอฟเฟกต์ โลโก้ ไอคอน ส่วนติดต่อผู้ใช้ เนื้อหาการศึกษาต้นฉบับ สื่อการเรียนรู้ เนื้อหาเกม บทสนทนา ข้อความ ดนตรี เสียง เสียงบันทึกตัวละคร การออกแบบเกม และผลงานสร้างสรรค์ต้นฉบับอื่น",
+    "zh-CN": "包括但不限于游戏名称、Momo Kids Lab 品牌、Momo 及其他原创角色、角色设计、美术、插画、视觉特效、标志、图标、界面设计、原创教育内容、学习材料、游戏内容、角色对白与文字、原创音乐、声音、角色录音、原创游戏设计及其他原创创作材料。",
+    "ja": "ゲーム名、Momo Kids Labのブランド、モモや他のオリジナルキャラクター、キャラクターデザイン、アート、イラスト、視覚効果、ロゴ、アイコン、UI、独自の教育内容、学習教材、ゲーム内容、台詞や文章、独自の音楽・音・キャラクター録音、ゲームデザイン、その他独自の創作物を含みますが、これらに限りません。"
+  },
+  "All applicable rights are reserved. Our Games are licensed to players for personal, non-commercial use.": {
+    "es": "Nos reservamos todos los derechos aplicables. Los juegos se licencian para uso personal y no comercial.",
+    "th": "สงวนสิทธิที่เกี่ยวข้องทั้งหมด เกมอนุญาตให้ผู้เล่นใช้ส่วนบุคคลโดยไม่แสวงหากำไร",
+    "zh-CN": "保留所有适用权利。游戏仅授权玩家用于个人、非商业用途。",
+    "ja": "適用されるすべての権利を留保します。ゲームは個人的かつ非商用の利用のために許諾されます。"
+  },
+  "No part of our Games may be copied, reproduced, redistributed, republished, sold, or used to create a substantially similar commercial product without appropriate authorization from Momo Kids Lab, except where permitted by applicable law.": {
+    "es": "Ninguna parte puede copiarse, reproducirse, redistribuirse, republicarse, venderse ni utilizarse para crear un producto comercial sustancialmente similar sin autorización adecuada de Momo Kids Lab, salvo lo permitido por la ley.",
+    "th": "ห้ามคัดลอก ทำซ้ำ แจกจ่าย เผยแพร่ใหม่ ขาย หรือนำส่วนใดของเกมไปสร้างผลิตภัณฑ์เชิงพาณิชย์ที่คล้ายกันอย่างมีสาระสำคัญโดยไม่มีการอนุญาตที่เหมาะสมจาก Momo Kids Lab เว้นแต่กฎหมายอนุญาต",
+    "zh-CN": "未经 Momo Kids Lab 适当授权，不得复制、重制、再分发、再发布、出售游戏任何部分，或用于制作实质相似的商业产品，法律允许的情况除外。",
+    "ja": "法律で認められる場合を除き、適切な許可なくゲームの一部を複製、再配布、再公開、販売し、または実質的に類似した商用製品の制作に利用することはできません。"
+  },
+  "Third-party materials remain subject to the rights and licenses of their respective owners.": {
+    "es": "Los materiales de terceros siguen sujetos a los derechos y licencias de sus propietarios.",
+    "th": "สื่อของบุคคลที่สามยังอยู่ภายใต้สิทธิและใบอนุญาตของเจ้าของ",
+    "zh-CN": "第三方材料仍受其所有者的权利和许可约束。",
+    "ja": "第三者の素材には、その所有者の権利とライセンスが引き続き適用されます。"
+  },
+  "Changes to This Privacy Policy": {
+    "es": "Cambios en esta política",
+    "th": "การเปลี่ยนแปลงนโยบายนี้",
+    "zh-CN": "本政策的变更",
+    "ja": "本ポリシーの変更"
+  },
+  "When changes are made, we will update the": {
+    "es": "Cuando haya cambios, actualizaremos la fecha de",
+    "th": "เมื่อมีการเปลี่ยนแปลง เราจะปรับวันที่",
+    "zh-CN": "如有变更，我们会更新本政策开头的",
+    "ja": "変更がある場合は、本ポリシー冒頭の"
+  },
+  "Last Updated": {
+    "es": "Última actualización",
+    "th": "ปรับปรุงล่าสุด",
+    "zh-CN": "最后更新",
+    "ja": "最終更新日"
+  },
+  "date at the beginning of this Privacy Policy.": {
+    "es": "al principio de esta política.",
+    "th": "ที่ต้นนโยบายนี้",
+    "zh-CN": "日期。",
+    "ja": "を更新します。"
+  },
+  "We encourage parents and users to review this Privacy Policy periodically.": {
+    "es": "Recomendamos revisar esta política periódicamente.",
+    "th": "แนะนำให้ผู้ปกครองและผู้ใช้ทบทวนนโยบายนี้เป็นระยะ",
+    "zh-CN": "建议家长和用户定期查阅本政策。",
+    "ja": "保護者やユーザーの皆さまには、定期的な確認をおすすめします。"
+  },
+  "Contact Us": {
+    "es": "Contacto",
+    "th": "ติดต่อเรา",
+    "zh-CN": "联系我们",
+    "ja": "お問い合わせ"
+  },
+  "If you have questions about this Privacy Policy, children's privacy, or any of our Games, please contact us:": {
+    "es": "Si tienes preguntas sobre esta política, la privacidad infantil o cualquiera de nuestros juegos, contáctanos:",
+    "th": "หากมีคำถามเกี่ยวกับนโยบายนี้ ความเป็นส่วนตัวของเด็ก หรือเกมใดของเรา กรุณาติดต่อ:",
+    "zh-CN": "如对本政策、儿童隐私或任何游戏有疑问，请联系：",
+    "ja": "本ポリシー、子どものプライバシー、当社ゲームに関するご質問はこちらへ："
+  },
+  "Email:": {
+    "es": "Correo electrónico:",
+    "th": "อีเมล:",
+    "zh-CN": "邮箱：",
+    "ja": "メール："
+  },
+  "Website:": {
+    "es": "Sitio web:",
+    "th": "เว็บไซต์:",
+    "zh-CN": "网站：",
+    "ja": "ウェブサイト："
+  },
+  "Copyright © 2026 Momo Kids Lab. All rights reserved.": {
+    "es": "Copyright © 2026 Momo Kids Lab. Todos los derechos reservados.",
+    "th": "ลิขสิทธิ์ © 2026 Momo Kids Lab สงวนลิขสิทธิ์",
+    "zh-CN": "版权所有 © 2026 Momo Kids Lab。保留所有权利。",
+    "ja": "Copyright © 2026 Momo Kids Lab. 無断転載を禁じます。"
+  },
+  "Momo Math Island · Created by Pika Gallagher · Developed by Nontawat Kaewjeen · Published by Momo Kids Lab": {
+    "es": "Momo Math Island · Creado por Pika Gallagher · Desarrollado por Nontawat Kaewjeen · Publicado por Momo Kids Lab",
+    "th": "Momo Math Island · สร้างสรรค์โดย Pika Gallagher · พัฒนาโดย Nontawat Kaewjeen · เผยแพร่โดย Momo Kids Lab",
+    "zh-CN": "Momo Math Island · 创作：Pika Gallagher · 开发：Nontawat Kaewjeen · 发行：Momo Kids Lab",
+    "ja": "Momo Math Island · 制作：Pika Gallagher · 開発：Nontawat Kaewjeen · 発行：Momo Kids Lab"
+  },
+  "Momo Kids Lab Privacy Policy": {
+    "es": "Política de privacidad de Momo Kids Lab",
+    "th": "นโยบายความเป็นส่วนตัวของ Momo Kids Lab",
+    "zh-CN": "Momo Kids Lab 隐私政策",
+    "ja": "Momo Kids Lab プライバシーポリシー"
+  },
+  "Momo Kids Lab respects the privacy of children, parents, guardians, and all players.": {
+    "es": "Momo Kids Lab respeta la privacidad de niños, padres, tutores y todos los jugadores.",
+    "th": "Momo Kids Lab เคารพความเป็นส่วนตัวของเด็ก ผู้ปกครอง และผู้เล่นทุกคน",
+    "zh-CN": "Momo Kids Lab 尊重儿童、家长、监护人及所有玩家的隐私。",
+    "ja": "Momo Kids Labは、子ども、保護者、すべてのプレイヤーのプライバシーを尊重します。"
+  },
+  ". Players are not required to pay recurring fees to continue playing.": {
+    "es": ". No se requieren pagos periódicos para seguir jugando.",
+    "th": " ผู้เล่นไม่ต้องชำระค่าบริการประจำเพื่อเล่นต่อ",
+    "zh-CN": "。玩家无需支付定期费用即可继续游玩。",
+    "ja": "。プレイを続けるための定期料金は必要ありません。"
+  },
+  "Momo Kids Lab does not receive or store a player's credit-card or payment-card information through our Games. Payment processing is handled by the applicable platform according to its own privacy policy and terms.": {
+    "es": "Momo Kids Lab no recibe ni almacena datos de tarjetas de crédito o de pago mediante sus juegos. La plataforma correspondiente procesa los pagos según su propia política de privacidad y condiciones.",
+    "th": "Momo Kids Lab ไม่รับหรือจัดเก็บข้อมูลบัตรเครดิตหรือบัตรชำระเงินผ่านเกม การชำระเงินดำเนินการโดยแพลตฟอร์มที่เกี่ยวข้องภายใต้นโยบายและเงื่อนไขของตน",
+    "zh-CN": "Momo Kids Lab 不通过游戏接收或存储玩家信用卡或支付卡信息。付款由相应平台依其隐私政策和条款处理。",
+    "ja": "Momo Kids Labはゲームを通じてクレジットカードや決済カード情報を受け取らず、保存しません。支払いは該当プラットフォームが自らのプライバシーポリシーと規約に従って処理します。"
+  },
+  "Momo Kids Lab does not control the privacy practices, security, policies, services, or data collection practices of third-party platforms.": {
+    "es": "Momo Kids Lab no controla las prácticas de privacidad, seguridad, políticas, servicios ni recopilación de datos de plataformas externas.",
+    "th": "Momo Kids Lab ไม่ควบคุมแนวปฏิบัติด้านความเป็นส่วนตัว ความปลอดภัย นโยบาย บริการ หรือการเก็บข้อมูลของแพลตฟอร์มบุคคลที่สาม",
+    "zh-CN": "Momo Kids Lab 无法控制第三方平台的隐私惯例、安全、政策、服务或数据收集方式。",
+    "ja": "第三者プラットフォームのプライバシー慣行、セキュリティ、方針、サービス、データ収集方法はMomo Kids Labの管理下にありません。"
+  },
+  "Momo Kids Lab is not responsible for problems caused by factors outside our reasonable control, including device failure, device damage, operating-system updates or changes, hardware limitations, storage limitations, compatibility issues caused by third-party updates, loss of locally stored game data, device replacement, unauthorized modifications to a device, problems with app-store platforms, internet or network problems, or third-party services and software.": {
+    "es": "Momo Kids Lab no responde de problemas fuera de su control razonable, incluidos fallos o daños del dispositivo, actualizaciones o cambios del sistema operativo, límites de hardware o almacenamiento, incompatibilidades por actualizaciones externas, pérdida de datos locales, sustitución o modificación no autorizada del dispositivo, problemas de tiendas, internet o redes, y servicios o software de terceros.",
+    "th": "Momo Kids Lab ไม่รับผิดชอบปัญหานอกเหนือการควบคุมอย่างสมเหตุสมผล รวมอุปกรณ์ขัดข้องหรือเสียหาย การอัปเดตหรือเปลี่ยนระบบปฏิบัติการ ข้อจำกัดฮาร์ดแวร์หรือพื้นที่จัดเก็บ ปัญหาความเข้ากันได้จากการอัปเดตบุคคลที่สาม ข้อมูลในเครื่องสูญหาย การเปลี่ยนหรือดัดแปลงอุปกรณ์โดยไม่ได้รับอนุญาต ปัญหาร้านแอป อินเทอร์เน็ต เครือข่าย บริการหรือซอฟต์แวร์บุคคลที่สาม",
+    "zh-CN": "Momo Kids Lab 不对超出合理控制范围的因素导致的问题负责，包括设备故障或损坏、系统更新或变更、硬件或存储限制、第三方更新导致的兼容性问题、本地数据丢失、设备更换或未经授权的修改、应用商店问题、互联网或网络问题、第三方服务和软件。",
+    "ja": "端末の故障・破損、OSの更新・変更、ハードウェア・容量制限、第三者の更新による互換性問題、ローカルデータ消失、端末交換、不正な改変、ストア・インターネット・ネットワークの問題、第三者サービスやソフトウェアなど、合理的に管理できない要因による問題について責任を負いません。"
+  },
+  "Momo Kids Lab may update, modify, improve, suspend, or discontinue portions of our Games when reasonably necessary.": {
+    "es": "Momo Kids Lab puede actualizar, modificar, mejorar, suspender o retirar partes de sus juegos cuando sea razonablemente necesario.",
+    "th": "Momo Kids Lab อาจอัปเดต ปรับเปลี่ยน ปรับปรุง ระงับ หรือยกเลิกบางส่วนของเกมเมื่อจำเป็นอย่างสมเหตุสมผล",
+    "zh-CN": "在合理必要时，Momo Kids Lab 可更新、修改、改进、暂停或停止部分游戏内容。",
+    "ja": "合理的に必要な場合、Momo Kids Labはゲームの一部を更新、変更、改善、中断、終了することがあります。"
+  },
+  "Momo Kids Lab is not responsible for changes made by third-party platforms, operating systems, device manufacturers, or app stores that may affect our Games.": {
+    "es": "Momo Kids Lab no responde de cambios en plataformas, sistemas operativos, fabricantes o tiendas que puedan afectar a los juegos.",
+    "th": "Momo Kids Lab ไม่รับผิดชอบการเปลี่ยนแปลงจากแพลตฟอร์ม ระบบปฏิบัติการ ผู้ผลิตอุปกรณ์ หรือร้านแอปที่อาจกระทบเกม",
+    "zh-CN": "对于第三方平台、操作系统、设备制造商或应用商店的变更可能影响游戏的情况，Momo Kids Lab 不承担责任。",
+    "ja": "ゲームに影響する第三者プラットフォーム、OS、端末メーカー、ストアの変更について責任を負いません。"
+  },
+  "Momo Kids Lab does not guarantee any particular educational result, academic grade, test score, learning outcome, or improvement in any skill.": {
+    "es": "Momo Kids Lab no garantiza resultados educativos, calificaciones, notas de exámenes, resultados de aprendizaje ni mejoras en habilidades concretas.",
+    "th": "Momo Kids Lab ไม่รับประกันผลการศึกษา เกรด คะแนนสอบ ผลการเรียนรู้ หรือการพัฒนาทักษะใดเป็นการเฉพาะ",
+    "zh-CN": "Momo Kids Lab 不保证任何特定教育效果、成绩、考试分数、学习成果或技能提升。",
+    "ja": "特定の教育的成果、成績、試験得点、学習成果、技能向上を保証しません。"
+  },
+  "Momo Kids Lab makes reasonable efforts to provide a fun, functional, and educational gaming experience.": {
+    "es": "Momo Kids Lab hace esfuerzos razonables para ofrecer una experiencia divertida, funcional y educativa.",
+    "th": "Momo Kids Lab พยายามอย่างสมเหตุสมผลเพื่อให้เกมสนุก ใช้งานได้ และส่งเสริมการเรียนรู้",
+    "zh-CN": "Momo Kids Lab 将尽合理努力提供有趣、可用且有教育意义的游戏体验。",
+    "ja": "楽しく、機能的で、学びのあるゲーム体験を提供するため合理的に努めます。"
+  },
+  "Momo Kids Lab does not guarantee that our Games will always be completely uninterrupted, error-free, or compatible with every device or future operating-system version.": {
+    "es": "Momo Kids Lab no garantiza funcionamiento siempre ininterrumpido, sin errores ni compatible con todos los dispositivos o versiones futuras de sistemas operativos.",
+    "th": "Momo Kids Lab ไม่รับประกันว่าเกมจะไม่หยุดชะงัก ปราศจากข้อผิดพลาด หรือรองรับทุกอุปกรณ์และระบบปฏิบัติการในอนาคตเสมอ",
+    "zh-CN": "Momo Kids Lab 不保证游戏始终不间断、无错误，或兼容每种设备及未来系统版本。",
+    "ja": "ゲームが常に中断なく、エラーなく動作し、すべての端末や将来のOSに対応することは保証しません。"
+  },
+  "Momo Kids Lab may update this Privacy Policy from time to time to reflect new Games, changes to our existing Games, our practices, applicable laws, or platform requirements.": {
+    "es": "Podemos actualizar esta política para reflejar nuevos juegos, cambios en juegos existentes, nuestras prácticas, leyes aplicables o requisitos de las plataformas.",
+    "th": "Momo Kids Lab อาจปรับปรุงนโยบายนี้เป็นครั้งคราวเพื่อสะท้อนเกมใหม่ การเปลี่ยนแปลงเกมเดิม แนวปฏิบัติ กฎหมาย หรือข้อกำหนดแพลตฟอร์ม",
+    "zh-CN": "Momo Kids Lab 可不时更新本政策，以反映新游戏、现有游戏变更、业务实践、适用法律或平台要求。",
+    "ja": "新しいゲーム、既存ゲームの変更、運用、適用法、プラットフォーム要件を反映するため、本ポリシーを随時更新する場合があります。"
+  },
+  "Momo Kids Lab games, including their original characters, artwork, branding, educational content, game design, and other original materials, are protected by applicable intellectual-property laws.": {
+    "es": "Los juegos de Momo Kids Lab, incluidos personajes, ilustraciones, marca, contenido educativo, diseño y demás materiales originales, están protegidos por las leyes de propiedad intelectual aplicables.",
+    "th": "เกม Momo Kids Lab รวมตัวละคร งานศิลป์ แบรนด์ เนื้อหาการศึกษา การออกแบบเกม และสื่อต้นฉบับอื่น ได้รับการคุ้มครองตามกฎหมายทรัพย์สินทางปัญญาที่เกี่ยวข้อง",
+    "zh-CN": "Momo Kids Lab 的游戏，包括原创角色、美术、品牌、教育内容、游戏设计及其他原创材料，受适用知识产权法律保护。",
+    "ja": "ゲームのオリジナルキャラクター、アート、ブランド、教育内容、ゲームデザイン、その他独自の素材は、適用される知的財産法により保護されています。"
+  },
+  "Choose an outfit": {
+    "es": "Elige un atuendo",
+    "th": "เลือกชุดแต่งตัว",
+    "zh-CN": "选择装扮",
+    "ja": "衣装を選択"
+  },
+  "Main": {
+    "es": "Principal",
+    "th": "เมนูหลัก",
+    "zh-CN": "主菜单",
+    "ja": "メイン"
+  },
+  "Footer": {
+    "es": "Pie de página",
+    "th": "ท้ายหน้า",
+    "zh-CN": "页脚",
+    "ja": "フッター"
+  },
+  "View game on Google Play": {
+    "es": "Ver el juego en Google Play",
+    "th": "ดูเกมบน Google Play",
+    "zh-CN": "在 Google Play 查看游戏",
+    "ja": "Google Playでゲームを見る"
+  },
+  "Explore Momo games on Google Play": {
+    "es": "Explora los juegos de Momo en Google Play",
+    "th": "สำรวจเกมโมโม่บน Google Play",
+    "zh-CN": "探索 Google Play 上的 Momo 游戏",
+    "ja": "Google Playのモモのゲームを見る"
+  },
+  "Explore iOS games on TestFlight": {
+    "es": "Explora los juegos iOS en TestFlight",
+    "th": "สำรวจเกม iOS บน TestFlight",
+    "zh-CN": "探索 TestFlight 上的 iOS 游戏",
+    "ja": "TestFlightのiOSゲームを見る"
+  },
+  "Try Momo Math Island on TestFlight": {
+    "es": "Prueba Momo Math Island en TestFlight",
+    "th": "ทดลอง Momo Math Island บน TestFlight",
+    "zh-CN": "在 TestFlight 体验 Momo Math Island",
+    "ja": "TestFlightでMomo Math Islandを試す"
+  },
+  "Try Momo Puzzle World on TestFlight": {
+    "es": "Prueba Momo Puzzle World en TestFlight",
+    "th": "ทดลอง Momo Puzzle World บน TestFlight",
+    "zh-CN": "在 TestFlight 体验 Momo Puzzle World",
+    "ja": "TestFlightでMomo Puzzle Worldを試す"
+  }
+};
+
+(function () {
+  'use strict';
+  const supported = ['en','es','th','zh-CN','ja'];
+  const labels = {en:'Choose language',es:'Elegir idioma',th:'เลือกภาษา','zh-CN':'选择语言',ja:'言語を選択'};
+  const normalize = value => value.replace(/\s+/g,' ').trim();
+  const dictionary = new Map(Object.entries(translations).map(([key,value])=>[normalize(key),value]));
+  const selectors = Array.from(document.querySelectorAll('[data-site-language],#site-language'));
+  if (!selectors.length) return;
+
+  const languageNames={en:'English',es:'Español',th:'ไทย','zh-CN':'简体中文',ja:'日本語'};
+  const menus=[];
+  const menuStyle=document.createElement('style');
+  menuStyle.textContent=`
+    .hero .nav,.nav-solid .nav{position:relative;z-index:100!important}
+    .language-picker{position:relative!important;overflow:visible!important;z-index:101}
+    .language-picker>select{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
+    .language-menu-trigger{display:flex;align-items:center;gap:9px;background:none;color:inherit;border:0;padding:0;font:inherit;font-weight:700;cursor:pointer;min-height:24px}
+    .language-menu{display:none;position:absolute;right:0;top:100%;padding:8px 0;min-width:180px;z-index:2000;background:#fff;border:1px solid #c7dce7;border-radius:18px;box-shadow:0 10px 28px #17496926;color:#174969;text-align:left}
+    .language-picker.is-open .language-menu{display:block}
+    .language-menu-option{display:block;width:100%;border:0;background:transparent;color:inherit;font:inherit;text-align:left;padding:10px 18px;cursor:pointer;white-space:nowrap}
+    .language-menu-option:hover,.language-menu-option:focus-visible,.language-menu-option[aria-selected="true"]{background:#eaf6ff}
+    .language-menu-trigger:focus-visible{outline:3px solid #164c80;outline-offset:5px;border-radius:8px}
+  `;
+  document.head.appendChild(menuStyle);
+  selectors.forEach(selector=>{
+    let picker=selector.closest('.language-picker');
+    if(!picker)return;
+    if(picker.tagName==='LABEL'){
+      const replacement=document.createElement('div');
+      for(const attribute of picker.attributes)replacement.setAttribute(attribute.name,attribute.value);
+      while(picker.firstChild)replacement.appendChild(picker.firstChild);
+      picker.replaceWith(replacement);picker=replacement;
+    }
+    selector.setAttribute('aria-hidden','true');selector.tabIndex=-1;
+    Array.from(picker.children).forEach(child=>{if(child!==selector)child.remove()});
+    const trigger=document.createElement('button');trigger.type='button';trigger.className='language-menu-trigger';
+    trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
+    const icon=document.createElement('span');icon.textContent='🌐';icon.setAttribute('aria-hidden','true');
+    const name=document.createElement('span');name.setAttribute('data-language-name','');
+    trigger.append(icon,name);picker.appendChild(trigger);
+    const list=document.createElement('div');list.className='language-menu';list.setAttribute('role','listbox');
+    const options=[];
+    supported.forEach(code=>{
+      const option=document.createElement('button');option.type='button';option.className='language-menu-option';
+      option.textContent=languageNames[code];option.lang=code;option.setAttribute('role','option');
+      option.addEventListener('click',()=>{selector.value=code;picker.classList.remove('is-open');selector.dispatchEvent(new Event('change',{bubbles:true}))});
+      list.appendChild(option);options.push({code,option});
+    });
+    picker.appendChild(list);
+    trigger.addEventListener('click',()=>{picker.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(picker.classList.contains('is-open')))});
+    picker.addEventListener('keydown',event=>{
+      if(event.key==='Escape'){picker.classList.remove('is-open');trigger.focus();trigger.setAttribute('aria-expanded','false')}
+      if(event.key==='ArrowDown'&&event.target===trigger){event.preventDefault();picker.classList.add('is-open');trigger.setAttribute('aria-expanded','true');options[0].option.focus()}
+    });
+    document.addEventListener('click',event=>{if(!picker.contains(event.target)){picker.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')}});
+    menus.push({name,trigger,list,options});
+  });
+
+  const nodes = [];
+  const walker = document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  while(walker.nextNode()){
+    const node=walker.currentNode;
+    if(!node.parentElement || node.parentElement.closest('script,style,select,.language-picker')) continue;
+    const original=node.nodeValue,key=normalize(original);
+    if(dictionary.has(key)) nodes.push({node,original,key});
+  }
+  const attributes=[];
+  document.querySelectorAll('[aria-label],img[alt]').forEach(element=>{
+    ['aria-label','alt'].forEach(name=>{
+      const original=element.getAttribute(name);
+      if(original && dictionary.has(normalize(original))) attributes.push({element,name,original,key:normalize(original)});
+    });
+  });
+  const originalTitle=document.title;
+  function translate(original,key,language){
+    if(language==='en') return original;
+    const value=dictionary.get(key)?.[language];
+    if(!value) return original;
+    return original.replace(/\S[\s\S]*\S|\S/,value);
+  }
+  function applyLanguage(language){
+    if(!supported.includes(language)) language='en';
+    nodes.forEach(item=>{item.node.nodeValue=translate(item.original,item.key,language)});
+    attributes.forEach(item=>item.element.setAttribute(item.name,translate(item.original,item.key,language)));
+    document.documentElement.lang=language;
+    selectors.forEach(selector=>{selector.value=language;selector.setAttribute('aria-label',labels[language])});
+    menus.forEach(menu=>{
+      menu.name.textContent=languageNames[language];menu.trigger.setAttribute('aria-label',labels[language]);menu.list.setAttribute('aria-label',labels[language]);
+      menu.options.forEach(item=>item.option.setAttribute('aria-selected',String(item.code===language)));
+    });
+    const titles={
+      en:originalTitle,
+      es:originalTitle.includes('Privacy')?'Momo Kids Lab — Política de privacidad':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — Juegos para niños curiosos',
+      th:originalTitle.includes('Privacy')?'Momo Kids Lab — นโยบายความเป็นส่วนตัว':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — เกมเรียนรู้สำหรับเด็กช่างสงสัย',
+      'zh-CN':originalTitle.includes('Privacy')?'Momo Kids Lab — 隐私政策':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — 为好奇的孩子设计的学习游戏',
+      ja:originalTitle.includes('Privacy')?'Momo Kids Lab — プライバシーポリシー':originalTitle.includes('Math Island')?'Momo Math Island — Momo Kids Lab':'Momo Kids Lab — 子どもの好奇心を育む知育ゲーム'
+    };
+    document.title=dictionary.has(normalize(originalTitle)) ? translate(originalTitle,normalize(originalTitle),language) : originalTitle.includes('Bedtime Story') ? (language==='en' ? originalTitle : ({es:'Momo Kids Lab — Cuentos para dormir',th:'Momo Kids Lab — นิทานก่อนนอน','zh-CN':'Momo Kids Lab — 睡前故事',ja:'Momo Kids Lab — おやすみのお話'}[language] || originalTitle)) : titles[language];
+    try{localStorage.setItem('momo-site-language',language)}catch(_){}
+    document.dispatchEvent(new CustomEvent('momo-language-change',{detail:{language}}));
+  }
+  let languageReloadPending = false;
+  selectors.forEach(selector=>{
+    selector.addEventListener('change',()=>{
+      if (languageReloadPending || selector.value === document.documentElement.lang) return;
+      applyLanguage(selector.value);
+      languageReloadPending = true;
+      window.location.reload();
+    });
+  });
+  let saved='en';try{saved=localStorage.getItem('momo-site-language')||'en'}catch(_){}
+  applyLanguage(saved);
+  window.addEventListener('pageshow',()=>{let language=document.documentElement.lang;try{language=localStorage.getItem('momo-site-language')||language}catch(_){}applyLanguage(language)});
+  window.addEventListener('storage',event=>{if(event.key==='momo-site-language')applyLanguage(event.newValue)});
+})();
+
