@@ -18,11 +18,11 @@ for(const[slug,g]of Object.entries(C.games)){
  w.close();
 }results.push('Four pages: concise main content under 150 words, six benefits, three highlights, five verified promises, existing art and complete five-language main content.');
 const home=read('index.html');const w=wdom(home,'https://momokidslab.com/'),d=w.document;let mobile=true,scroll=1842;
-w.matchMedia=()=>({matches:mobile});Object.defineProperty(w,'scrollY',{get:()=>scroll});w.scrollTo=(x,y)=>{scroll=y};w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};
+w.matchMedia=()=>({matches:mobile});Object.defineProperty(w,'scrollY',{get:()=>scroll});w.scrollTo=(x,y)=>{scroll=typeof x==='object'?x.top:y};w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};
 w.eval(read('assets/yummy-copy.js'));w.eval(read('assets/languages.js'));let registered=0;d.querySelector('[data-open-news][data-news-game]').addEventListener('click',()=>registered++);w.eval(read('assets/game-details.js'));
 const links=[...d.querySelectorAll('[data-game-details]')];assert.equal(links.length,4);assert.equal(d.querySelectorAll('.game-preview[data-preview-video]').length,3);
 for(const link of links){
- link.click();let modal=d.querySelector('.game-details-dialog');assert(modal.open);let frame=modal.querySelector('iframe');assert.equal(frame.getAttribute('src'),link.getAttribute('href')+'?dialog=1');assert.equal(d.body.style.position,'fixed');assert(w.history.state.momoGameDialog);
+ link.click();let modal=d.querySelector('.game-details-dialog');assert(modal.open);let frame=modal.querySelector('iframe');assert.equal(frame.getAttribute('src'),link.getAttribute('href')+'?dialog=1');assert.equal(d.body.style.position,'fixed');assert(w.history.state.momoGameDialog);assert.equal(w.history.scrollRestoration,'manual');
  modal.querySelector('.game-dialog-close').click();await tick();assert(!d.querySelector('.game-details-dialog'));assert.equal(d.body.style.position,'');assert.equal(scroll,1842);
 }
 let link=links.find(l=>l.dataset.gameDetails==='yummy-world');link.click();let frame=d.querySelector('.game-details-dialog iframe');w.dispatchEvent(new w.MessageEvent('message',{origin:'https://wrong.example',source:frame.contentWindow,data:{type:'momo:game-register',game:'yummy-world'}}));assert.equal(registered,0);

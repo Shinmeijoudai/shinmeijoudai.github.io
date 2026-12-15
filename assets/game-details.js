@@ -11,12 +11,12 @@ if(inDialog){
  return;
 }
 const links=[...document.querySelectorAll('[data-game-details]')];if(!links.length)return;
-let dialog=null,frame=null,trigger=null,savedBody='',savedScroll=0,pendingRegistration=null,closing=false;
+let dialog=null,frame=null,trigger=null,savedBody='',savedScroll=0,pendingRegistration=null,closing=false,savedRestoration='auto';
 function showRegistration(game){const target=game==='dreamy-puzzleland'?document.querySelector('[data-open-dreamy]'):game==='yummy-world'?document.querySelector('[data-open-news][data-news-game="Momo\'s Yummy World"]'):null;if(target){document.querySelector('dialog[open]')?.close();target.click();}}
-function restore(){if(!dialog)return;const d=dialog;dialog=null;frame=null;d.close();d.remove();document.body.style.cssText=savedBody;window.scrollTo(0,savedScroll);trigger?.focus({preventScroll:true});closing=false;if(pendingRegistration){const game=pendingRegistration;pendingRegistration=null;showRegistration(game);}}
+function restore(){if(!dialog)return;const d=dialog;dialog=null;frame=null;d.close();d.remove();document.body.style.cssText=savedBody;const restoreY=savedScroll,restoreMode=savedRestoration;window.scrollTo({left:0,top:restoreY,behavior:'instant'});trigger?.focus({preventScroll:true});requestAnimationFrame(()=>{if(!dialog){window.scrollTo({left:0,top:restoreY,behavior:'instant'});history.scrollRestoration=restoreMode;}});closing=false;if(pendingRegistration){const game=pendingRegistration;pendingRegistration=null;showRegistration(game);}}
 function close(){if(closing||!dialog)return;closing=true;if(history.state?.momoGameDialog)history.back();else restore();}
 function open(link,push){
- if(dialog)return;trigger=link;savedScroll=window.scrollY;savedBody=document.body.style.cssText;
+ if(dialog)return;trigger=link;savedScroll=window.scrollY;savedBody=document.body.style.cssText;savedRestoration=history.scrollRestoration||'auto';history.scrollRestoration='manual';
  dialog=document.createElement('dialog');dialog.className='game-details-dialog';dialog.setAttribute('aria-labelledby','game-dialog-title');
  const bar=document.createElement('div');bar.className='game-dialog-bar';const title=document.createElement('h2');title.id='game-dialog-title';title.textContent=text('Game details');const button=document.createElement('button');button.type='button';button.className='game-dialog-close';button.textContent='×';button.setAttribute('aria-label',text('Close game details'));button.onclick=close;bar.append(title,button);
  frame=document.createElement('iframe');frame.title=link.dataset.gameName+' — '+text('Game details');frame.src=link.getAttribute('href')+'?dialog=1';dialog.append(bar,frame);document.body.append(dialog);
