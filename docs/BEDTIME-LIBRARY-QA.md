@@ -27,3 +27,7 @@ Current checkpoint: chapter catalog and review pages prepared; production switch
 Image generation credits: 0. ElevenLabs credits: 0. New paid services: none.
 
 Existing repository main checkpoint before this stage: ca3f92a56a1f11e318fa5857314ea32d21c56187. Rollback uses a normal revert of the release changes, retaining unrelated newer commits.
+
+## Behavior checkpoint
+
+Five grouped checks passed: catalog integrity; all five locales and filter history; inline-player exclusivity/error/close; legacy anchors; seven JS syntax checks. The prior review HTML lacked a closing style tag; fixed before production. [Test results](../tests/library-results.json). Real browser layout and playback verification remains pending.
