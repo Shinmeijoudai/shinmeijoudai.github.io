@@ -2,7 +2,7 @@
   "engine": "JSDOM behavioral tests with mocked media and YouTube callbacks; separate live Chrome checks required for layout and actual embeds",
   "results": [
     {
-      "test": "Catalog: 22 unique records, five chapters, seven retained video IDs, fifteen non-playable Coming Soon entries; no invented duration",
+      "test": "Catalog: 22 unique records, five chapters, ten retained video IDs, twelve non-playable Coming Soon entries; no invented duration",
       "status": "passed"
     },
     {

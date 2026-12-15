@@ -1,24 +1,23 @@
-Episode,Official title,Chapter,Character,Cover path,YouTube ID,Status,Description,Learning themes,Translation status
-ep01,The Little Star Who Couldn’t Sleep,emotional-learning,The Little Star,/assets/img/stories/ep01-cover.webp,3wISfxsVHcs,published,"A magical bedtime story about a little star who struggles to fall asleep and discovers the peaceful magic of slowing down, relaxing, and finding comfort in the night.","Relaxation, bedtime routines & emotional comfort.",existing website dictionary
-ep02,The Little Cloud Who Was Afraid to Rain,emotional-learning,The Little Cloud,/assets/img/stories/ep02-cover.webp,8VL1JGGprlU,published,"A heartwarming story about a little cloud who learns that it's okay to express feelings, let go of worries, and embrace every emotion.",Understanding feelings & emotional expression.,existing website dictionary
-ep03,The Little Dragon with a Big Feeling,emotional-learning,Ember,/assets/img/stories/ep03-cover.webp,VDavsR5huZ0,published,"Join Ember, a little dragon who learns how to understand his anger, take calming breaths, and make kind choices when big feelings arise. A gentle story that teaches children healthy ways to express their emotions and practice patience.",Managing anger & big emotions.,existing website dictionary
-ep04,The Bunny Who Was Afraid of the Dark,emotional-learning,Luna,/assets/img/stories/ep04-cover.webp,xc6qjyKdIU4,published,"Follow Luna on a magical nighttime adventure as she discovers that darkness can be beautiful and that courage begins with small steps. A comforting story that helps children understand their fears, build confidence, and feel safe at bedtime.",Overcoming fear & finding courage.,existing website dictionary
-ep05,The Hedgehog Who Needed a Hug,emotional-learning,Henry,/assets/img/stories/ep05-cover.webp,8xwmWb58vwI,published,"Meet Henry, a little hedgehog who learns that it's okay to feel sad, ask for comfort, and share his feelings with those who care about him. A heartwarming story that encourages kindness, emotional expression, and compassion for others.","Accepting sadness, empathy & emotional comfort.",existing website dictionary
-ep06,The Frog Who Wanted Butterfly Wings,emotional-learning,Freddie,/assets/img/stories/ep06-cover.webp,wrSPtbHETv4,published,"Join Freddie on a heartwarming adventure as he discovers his own special talents and learns that being himself is a wonderful thing. An inspiring story that encourages children to appreciate their unique abilities, celebrate differences, and love themselves just the way they are.","Self-acceptance, self-worth & self-love.",existing website dictionary
-ep07,The Bear Who Always Wanted More,gratitude,Benny,/assets/img/stories/ep07-cover.webp,2WlC_7BdkIU,published,"Join Benny, a little bear who always wishes for more. With Momo and Bibi, he discovers the joy of friendship, sharing, and appreciating the little things he already has.","Gratitude, appreciation, sharing, and contentment.",five languages in catalog
-ep08,The Little Jar of Thank-Yous,gratitude,Poppy,/assets/img/stories/ep08-cover.webp,,coming_soon,"Poppy starts a thank-you jar and looks for little kindnesses worth remembering. Join her, Momo, and Bibi as everyday moments give her something new to put inside.",Notice everyday kindness; Say thank you,five languages in catalog
-ep09,The Acorn That Was Worth More Than Gold,gratitude,Hazel,/assets/img/stories/ep09-cover.webp,,coming_soon,Hazel finds a special acorn and wonders what makes a treasure truly precious. A woodland visit invites her to look more closely at the memories that ordinary things can hold.,Treasure memories; Appreciate meaningful gifts,five languages in catalog
-ep10,The Garden That Said Thank You,gratitude,Daisy,/assets/img/stories/ep10-cover.webp,,coming_soon,"Daisy plants a little seed and tends her garden through sunshine and rain. As it grows, she notices the many small helpers that make a garden feel alive.",Appreciate nature; Care for living things,five languages in catalog
-ep11,The Fox and the Three Magic Words,manners,Finn,/assets/img/stories/ep11-cover.webp,,coming_soon,A woodland picnic gives Finn the chance to try three little words that can make a big difference. Momo and Bibi help him see when each word is most helpful.,"Say please, thank you, and sorry; Respect others’ answers",five languages in catalog
-ep12,The Duckling Who Couldn't Wait,manners,Dottie,,,coming_soon,Dottie is eager for her turn. A playful day with friends gives the little duckling a chance to practice waiting and find fun in the moments in between.,Practice patience; Take turns,five languages in catalog
-ep13,The Elephant Who Forgot to Listen,manners,Ellie,,,coming_soon,Ellie has lots to say and sometimes misses what her friends are telling her. Join the little elephant as she discovers how much she can learn when she listens closely.,Listen closely; Make room for others to speak,five languages in catalog
-ep14,The Moonlight Tea Party,manners,Millie,,,coming_soon,"Millie is getting ready for a moonlit tea party. When her guests like different things, she has a chance to think about what makes each friend feel welcome.",Practice considerate manners; Respect differences,five languages in catalog
-ep15,The Penguin with the Warmest Heart,kindness,Pip,,,coming_soon,"Pip sees someone who could use a little help. In a chilly world, the young penguin discovers the warmth that a small, thoughtful act can bring to a friend.",Notice when someone needs help; Offer kindness,five languages in catalog
-ep16,The Dinosaur Who Learned to Say Sorry,kindness,Dino,,,coming_soon,"When a little mistake upsets a friend, Dino has to find the words to make things right. Follow the young dinosaur as he learns what a thoughtful apology can mean.",Apologize sincerely; Repair mistakes,five languages in catalog
-ep17,The Little Monster Who Didn't Fit In,kindness,Milo,,,coming_soon,Milo wonders where he belongs when he feels different from everyone else. A gentle woodland adventure gives him and his new friends a chance to see one another differently.,Welcome differences; Help others feel included,five languages in catalog
-ep18,The Bridge Built by Two Friends,kindness,Maple and Brook,,,coming_soon,Maple and Brook want to get across a little stream. The two friends bring different ideas to their bridge-building project and find out what they can do together.,Share ideas; Work as a team,five languages in catalog
-ep19,The Turtle Who Never Gave Up,growing-up,Toby,,,coming_soon,"Toby sets out to do something that takes practice. When the task feels tricky, the little turtle tries another way and learns when to ask a friend for help.",Keep trying; Ask for help,five languages in catalog
-ep20,The Raccoon and the Missing Blueberries,growing-up,Rory,,,coming_soon,"Some blueberries have gone missing, and Rory has something important to share. The little raccoon discovers what it feels like to tell the truth and take responsibility.",Tell the truth; Take responsibility,five languages in catalog
-ep21,The Kitten and the Sleepy Toys,growing-up,Cleo,,,coming_soon,"Cleo has had a wonderful day playing, but her toys are still scattered about. A cozy bedtime routine helps the kitten give each favorite toy a place to rest.",Care for belongings; Practice tidying up,five languages in catalog
-ep22,The Little Owl Who Learned to Say No,growing-up,Olive,,,coming_soon,"Olive wants to be kind, even when something doesn’t feel right to her. The little owl practices listening to her feelings and finding gentle, clear words for her own boundaries.",Notice personal boundaries; Say no kindly and clearly,five languages in catalog
-
+episode,title,status,youtube_id,start_seconds,cover
+ep01,The Little Star Who Couldn’t Sleep,published,3wISfxsVHcs,12,/assets/img/stories/ep01-cover.webp
+ep02,The Little Cloud Who Was Afraid to Rain,published,8VL1JGGprlU,0,/assets/img/stories/ep02-cover.webp
+ep03,The Little Dragon with a Big Feeling,published,VDavsR5huZ0,0,/assets/img/stories/ep03-cover.webp
+ep04,The Bunny Who Was Afraid of the Dark,published,xc6qjyKdIU4,0,/assets/img/stories/ep04-cover.webp
+ep05,The Hedgehog Who Needed a Hug,published,8xwmWb58vwI,7,/assets/img/stories/ep05-cover.webp
+ep06,The Frog Who Wanted Butterfly Wings,published,wrSPtbHETv4,0,/assets/img/stories/ep06-cover.webp
+ep07,The Bear Who Always Wanted More,published,2WlC_7BdkIU,0,/assets/img/stories/ep07-cover.webp
+ep08,The Little Jar of Thank-Yous,published,fonAkEbJr3Q,0,/assets/img/stories/ep08-cover.webp
+ep09,The Acorn That Was Worth More Than Gold,published,eeCXw5rxvTM,0,/assets/img/stories/ep09-cover.webp
+ep10,The Garden That Said Thank You,published,Tk-XUDa-L9U,0,/assets/img/stories/ep10-cover.webp
+ep11,The Fox and the Three Magic Words,coming_soon,,0,/assets/img/stories/ep11-cover.webp
+ep12,The Duckling Who Couldn't Wait,coming_soon,,0,
+ep13,The Elephant Who Forgot to Listen,coming_soon,,0,
+ep14,The Moonlight Tea Party,coming_soon,,0,
+ep15,The Penguin with the Warmest Heart,coming_soon,,0,
+ep16,The Dinosaur Who Learned to Say Sorry,coming_soon,,0,
+ep17,The Little Monster Who Didn't Fit In,coming_soon,,0,
+ep18,The Bridge Built by Two Friends,coming_soon,,0,
+ep19,The Turtle Who Never Gave Up,coming_soon,,0,
+ep20,The Raccoon and the Missing Blueberries,coming_soon,,0,
+ep21,The Kitten and the Sleepy Toys,coming_soon,,0,
+ep22,The Little Owl Who Learned to Say No,coming_soon,,0,

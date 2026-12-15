@@ -1,33 +1,35 @@
 # Bedtime library production dashboard
 
-Current checkpoint: chapter catalog and review pages prepared; production switch pending visual checks.
+Published December 14, 2026 (Los Angeles). [Live library](https://momokidslab.com/bedtime-story/) · [Yummy World report](WEBSITE-UPDATE-2026-12-14.md)
 
-| Section | Task | Status |
+| Section | Task | Result |
 |---|---|---|
-| A01 | Existing website audit | Complete: current main and existing chapter review branch inspected; seven published IDs retained. |
-| A02 | Page structure | Implemented in review. |
-| A03 | Chapter filters | Six controls, URL state and browser history implemented. |
-| A04 | Episode catalog | 22 entries across five chapters. |
-| A05 | Cards | Seven published, fifteen Coming Soon; existing covers reused. |
-| A06 | Embedded playback | User-started privacy-enhanced player; close/error handling added. |
-| A07 | Background music | Existing silent bedtime page guard retained. |
-| A08 | Coming Soon | No video IDs or playable iframe for unreleased entries. |
-| A09 | Artwork | Existing covers retained; EP08–11 approved derivatives reused from the existing review branch. |
-| A10 | Responsive layout | Three/two/one columns implemented; visual QA pending. |
-| A11 | Languages | Five-language chapter and episode copy reused; accessibility labels translated. |
-| A12 | Central data | bedtime-story/catalog.json and build-page.py. |
-| A13 | SEO | Canonical, Open Graph, semantic headings and ItemList. No invented VideoObject dates or duration. |
-| A14 | Accessibility/privacy | Keyboard buttons, focus styles, reduced motion, click-to-load embeds. |
-| A15 | Regression checks | JS syntax passed; visual and playback checks pending. |
-| A16 | Deployment | Review checkpoint saved; existing Pages hosting preserved. |
-| A17 | Delivery | This report will be updated after live verification. |
+| A01 | Existing website audit | Complete; latest concurrent episode publications and Music/Suno navigation retained. |
+| A02 | Page structure | Live at the existing /bedtime-story/ address; single Bedtime Stories navigation item. |
+| A03 | Chapter filters | Six controls; URL query state and browser back/forward verified. |
+| A04 | Episode catalog | 22 unique episodes across five chapters. |
+| A05 | Cards | Ten published stories; twelve Coming Soon, at this verification checkpoint. |
+| A06 | Embedded playback | Click-to-load, exclusive player, fullscreen, close, cover restoration and error fallback. |
+| A07 | Background music | Bedtime page remains silent; prior preference retained for other pages. |
+| A08 | Coming Soon | No playable control or invented video ID on unreleased cards. |
+| A09 | Artwork | Existing official covers and approved EP08–11 derivatives reused. Later covers use CSS placeholders. |
+| A10 | Responsive layout | Three/two/one columns; Chrome viewport checks 320,375,390,430,768,1024,1440 and desktop. |
+| A11 | Languages | English, Spanish, Thai, Japanese and Simplified Chinese; filters retained across language reload. |
+| A12 | Central data | catalog.json with build-page.py; static crawlable HTML. |
+| A13 | SEO | Canonical, Open Graph, one H1 and ItemList. Unknown durations/dates omitted. |
+| A14 | Accessibility/privacy | Keyboard controls, focus styles, reduced motion, lazy embeds, parent YouTube disclosure. |
+| A15 | Regression checks | Five grouped automated behavioral checks passed; separate live Chrome interactions completed. |
+| A16 | Deployment | Existing GitHub Pages; combined publication and cover fix deployed. Cache version refreshed. |
+| A17 | Delivery | Catalog, reproducible tests, inventory and this dashboard committed alongside the site. |
 
-[Review page](https://momokidslab.com/preview/bedtime-review/) · [Current production page](https://momokidslab.com/bedtime-story/) · [Catalog](../bedtime-story/catalog.json)
+## Evidence and limits
 
-Image generation credits: 0. ElevenLabs credits: 0. New paid services: none.
+[Behavioral results](../tests/library-results.json) · [Test instructions](../tests/README.md) · [Publication inventory](BEDTIME-PUBLICATION-INVENTORY.csv)
 
-Existing repository main checkpoint before this stage: ca3f92a56a1f11e318fa5857314ea32d21c56187. Rollback uses a normal revert of the release changes, retaining unrelated newer commits.
+Automated checks use JSDOM and mocked media callbacks. Live Chrome checks covered layout, all five languages, filter history, embedded YouTube creation, exclusive playback, close and cover restoration. The browser reported extension metadata errors, not an application exception in these checks. Full videos were not watched end-to-end. Safari and physical Android/iPhone devices were unavailable; no native-device pass is claimed.
 
-## Behavior checkpoint
+Screenshots: [Desktop library](screenshots/bedtime-desktop.jpg) · [Phone layout](screenshots/bedtime-mobile.jpg).
 
-Five grouped checks passed: catalog integrity; all five locales and filter history; inline-player exclusivity/error/close; legacy anchors; seven JS syntax checks. The prior review HTML lacked a closing style tag; fixed before production. [Test results](../tests/library-results.json). Real browser layout and playback verification remains pending.
+No new generated images/audio. Image credits: 0; ElevenLabs credits: 0. No new paid service or DNS change.
+
+Rollback: normal revert of the relevant release commits, retaining later unrelated episode publications and music changes. Original checkpoint: ca3f92a56a1f11e318fa5857314ea32d21c56187. Combined publication: e5d3e43746dcd31fab3d00ab1c2701ff3a5364fa. Cover lifecycle fix: f6f6b180bc7dbc4e7042d0262ad6ff4efea8ea16; cache refresh: 744f1dd13ad10dadf3b7175d8744efadfcc8c296.
