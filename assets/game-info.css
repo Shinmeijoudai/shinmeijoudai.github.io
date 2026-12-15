@@ -3,3 +3,22 @@
 .game-details-dialog{padding:0;border:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;background:#fff8ed;color:#214b6a;overflow:hidden}.game-details-dialog::backdrop{background:#18314977}.game-dialog-bar{height:64px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;padding:8px 16px;background:white;border-bottom:2px solid #e1e5ed;gap:12px}.game-dialog-bar h2{font-size:21px;margin:0}.game-dialog-close{width:48px;height:48px;flex-shrink:0;border-radius:50%;border:2px solid #e3d6c1;background:#fff3df;color:#654525;font-size:32px;line-height:1;cursor:pointer}.game-dialog-close:focus-visible{outline:3px solid #174a6b;outline-offset:2px}.game-details-dialog iframe{display:block;border:0;width:100%;height:calc(100% - 64px);background:#fff8ed}.game-details-dialog[open]{animation:game-details-in .18s ease-out}@keyframes game-details-in{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
 @media(max-width:767px){.gi-main{padding:24px 18px 32px}.gi-hero{grid-template-columns:1fr;gap:22px}.gi-cover{max-width:480px;margin:auto;border-radius:24px}.gi-main h1{font-size:32px}.gi-intro{font-size:18px}.gi-benefits{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gi-benefits li{flex-direction:column;text-align:center;padding:14px 10px;font-size:16px}.gi-promises{gap:12px 18px}.gi-learning{margin-top:26px}.gi-actions .btn{font-size:17px}.gi-page .nav-links{width:100%;order:3}.gi-page .nav-links a{font-size:15px}.gi-family{padding:18px 12px}}
 @media(prefers-reduced-motion:reduce){.game-details-dialog[open]{animation:none}}
+
+
+/* Momo Kids Lab custom icons — approved icon sheet, 3 columns x 4 rows.
+   One lightweight sprite loads all 11 illustrations. */
+.gi-page .gi-icon-sprite{display:inline-block;box-sizing:border-box;flex:0 0 44px;width:44px;height:44px;border:0;border-radius:11px;background-color:transparent;background-image:url('/assets/img/icons/momo-yummy-icon-sprite.png');background-repeat:no-repeat;background-size:300% 400%;font-size:0;line-height:0}
+.gi-page .gi-icon-food{background-position:0% 0%}
+.gi-page .gi-icon-instructions{background-position:50% 0%}
+.gi-page .gi-icon-coordination{background-position:100% 0%}
+.gi-page .gi-icon-memory{background-position:0% 33.3333%}
+.gi-page .gi-icon-culture{background-position:50% 33.3333%}
+.gi-page .gi-icon-life{background-position:100% 33.3333%}
+.gi-page .gi-icon-no-ads{background-position:0% 66.6667%}
+.gi-page .gi-icon-no-subscriptions{background-position:50% 66.6667%}
+.gi-page .gi-icon-offline{background-position:100% 66.6667%}
+.gi-page .gi-icon-no-account{background-position:0% 100%}
+.gi-page .gi-icon-one-time{background-position:50% 100%}
+.gi-page .gi-promises .gi-icon-sprite{flex-basis:34px;width:34px;height:34px;border-radius:8px}
+.gi-page .gi-promises li{gap:8px}
+@media(max-width:767px){.gi-page .gi-benefits li{gap:8px}.gi-page .gi-icon-sprite{flex-basis:42px;width:42px;height:42px}.gi-page .gi-promises .gi-icon-sprite{flex-basis:30px;width:30px;height:30px}}
