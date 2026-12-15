@@ -11,7 +11,7 @@ function translate(){const text=copy[document.documentElement.lang]||copy.en;doc
 button.addEventListener('click',event=>{
   event.stopPropagation();
   if(iframe)return;
-  videoHasSoundFocus=true;pauseBackground();
+  document.dispatchEvent(new CustomEvent('momo-media-claim',{detail:{owner:'tv'}}));document.dispatchEvent(new CustomEvent('momo-media-focus'));videoHasSoundFocus=true;pauseBackground();
   iframe=document.createElement('iframe');
   iframe.title=(copy[document.documentElement.lang]||copy.en).label;
   const url=new URL('https://www.youtube-nocookie.com/embed/2603TiR8VqM');
@@ -21,6 +21,9 @@ button.addEventListener('click',event=>{
   iframe.referrerPolicy='strict-origin-when-cross-origin';
   shell.classList.add('is-loaded');screen.replaceChildren(iframe);iframe.focus();
 });
+function stopTV(){if(!iframe)return;iframe.remove();iframe=null;videoHasSoundFocus=false;screen.replaceChildren(button);shell.classList.remove('is-loaded');}
+document.addEventListener('momo-media-claim',event=>{if(event.detail?.owner!=='tv')stopTV();});
+document.addEventListener('momo-media-stop',stopTV);
 background()?.addEventListener('play',()=>{if(videoHasSoundFocus)pauseBackground();});
 document.addEventListener('click',event=>{
   if(iframe&&event.target.closest('#momo-music-toggle')){
@@ -32,3 +35,4 @@ document.addEventListener('momo-language-change',translate);
 new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 translate();
 })();
+

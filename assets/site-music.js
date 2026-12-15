@@ -42,9 +42,10 @@
   try { saved = JSON.parse(sessionStorage.getItem('momo-music-session') || '{}') || {}; } catch (_) {}
   var track = Number.isInteger(saved.track) && saved.track >= 0 && saved.track < playlist.length ? saved.track : 0;
   var enabled = saved.enabled !== false;
-  var pageMuted = document.body.dataset.backgroundMusic === 'off';
+  var pageMuted = document.body.dataset.backgroundMusic === 'off' || document.documentElement.classList.contains('yw-dialog-view');
   var resumeAt = Number.isFinite(saved.time) && saved.time >= 0 ? saved.time : 0;
   var busy = false;
+  var externalMedia = false;
   var blocked = false;
   music.preload = pageMuted ? 'none' : 'auto';
   music.autoplay = false;
@@ -64,12 +65,15 @@
   music.src = playlist[track];
   document.body.appendChild(music);
   async function startMusic(){
-    if (pageMuted || busy || !enabled) return;
+    if (pageMuted || externalMedia || busy || !enabled) return;
     busy = true;
-    try { restorePosition(); music.muted=false; await music.play(); blocked=false; }
+    try { restorePosition(); music.muted=false; await music.play(); if(externalMedia){music.muted=true;music.pause();} blocked=false; }
     catch (_) { blocked=true; music.muted=true; music.pause(); }
     finally { busy=false; render(); }
   }
+  document.addEventListener('momo-media-focus',function(){externalMedia=true;music.muted=true;music.pause();render();});
+  document.addEventListener('momo-media-release',function(){externalMedia=false;if(enabled&&!pageMuted)startMusic();});
+  music.addEventListener('play',function(){if(externalMedia){music.muted=true;music.pause();}});
   music.addEventListener('timeupdate',remember);
   music.addEventListener('ended',function(){
     track = (track + 1) % playlist.length;
@@ -89,6 +93,7 @@
     if(pageMuted){var silentLabels={en:'Background music is off for bedtime stories',th:'ปิดเพลงพื้นหลังในหน้านิทานก่อนนอน',es:'La música de fondo está desactivada en los cuentos','zh-CN':'睡前故事页面已关闭背景音乐',ja:'お話のページではBGMはオフです'};button.title=silentLabels[document.documentElement.lang]||silentLabels.en;button.setAttribute('aria-label',button.title)}
   }
   button.addEventListener('click',async function(){
+    if(externalMedia){document.dispatchEvent(new CustomEvent('momo-media-stop'));externalMedia=false;}
     status.textContent = '';
     if (pageMuted) return;
     if (!music.paused && !music.muted) {
@@ -110,3 +115,5 @@
   render();
   startMusic();
 })();
+
+
