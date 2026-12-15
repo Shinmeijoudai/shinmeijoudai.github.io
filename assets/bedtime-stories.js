@@ -6,8 +6,8 @@ const labels={en:{close:'Close story',error:'Video could not be played. You can 
 const text=()=>labels[document.documentElement.lang]||labels.en;
 function silence(){const a=document.getElementById('momo-background-music');if(a){a.muted=true;a.pause()}}
 function stop(player){
- const card=player.closest('.story-card');if(active?.element===player){try{active.api?.destroy()}catch(_){}active=null;}
- if(player.querySelector('iframe,video'))player.innerHTML=covers.get(player);
+ const hadMedia=!!player.querySelector('iframe,video');const card=player.closest('.story-card');if(active?.element===player){try{active.api?.destroy()}catch(_){}active=null;}
+ if(hadMedia)player.innerHTML=covers.get(player);
  card.querySelector('.story-close')?.remove();card.querySelector('.story-player-error')?.remove();const b=card.querySelector('.story-start');if(b){b.disabled=false;b.setAttribute('aria-pressed','false')}
 }
 function ready(){if(window.YT?.Player)return Promise.resolve();if(apiPromise)return apiPromise;apiPromise=new Promise((resolve,reject)=>{const old=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{old?.();resolve()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.async=true;s.onerror=reject;document.head.append(s)});return apiPromise;}
