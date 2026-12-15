@@ -381,8 +381,8 @@
         "Say thank you"
       ],
       "cover": "/assets/img/stories/ep08-cover.webp",
-      "youtubeId": null,
-      "status": "coming_soon",
+      "youtubeId": "fonAkEbJr3Q",
+      "status": "published",
       "narrationLanguage": "en",
       "translationSource": "catalog",
       "translations": {
@@ -416,7 +416,9 @@
       "whatChildrenLearn": [
         "Notice everyday kindness, Say thank you",
         "Talk together about the character’s choices and feelings."
-      ]
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=fonAkEbJr3Q",
+      "start": 0
     },
     {
       "number": 9,
@@ -428,8 +430,8 @@
         "Appreciate meaningful gifts"
       ],
       "cover": "/assets/img/stories/ep09-cover.webp",
-      "youtubeId": null,
-      "status": "coming_soon",
+      "youtubeId": "eeCXw5rxvTM",
+      "status": "published",
       "narrationLanguage": "en",
       "translationSource": "catalog",
       "translations": {
@@ -463,7 +465,9 @@
       "whatChildrenLearn": [
         "Treasure memories, Appreciate meaningful gifts",
         "Talk together about the character’s choices and feelings."
-      ]
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=eeCXw5rxvTM",
+      "start": 0
     },
     {
       "number": 10,
