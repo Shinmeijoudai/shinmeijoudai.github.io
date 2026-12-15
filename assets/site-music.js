@@ -43,7 +43,9 @@
   var track = Number.isInteger(saved.track) && saved.track >= 0 && saved.track < playlist.length ? saved.track : 0;
   var enabled = saved.enabled !== false;
   var pageMuted = document.body.dataset.backgroundMusic === 'off' || document.documentElement.classList.contains('yw-dialog-view');
+  // Keep the exact saved timestamp. Never advance the song while the bedtime page is silent.
   var resumeAt = Number.isFinite(saved.time) && saved.time >= 0 ? saved.time : 0;
+  var intendedPlaying = saved.wasPlaying !== false && enabled;
   var busy = false;
   var externalMedia = false;
   var blocked = false;
@@ -54,22 +56,42 @@
   music.muted = pageMuted || !enabled;
   music.setAttribute('aria-hidden','true');
   function remember(){
-    try { sessionStorage.setItem('momo-music-session', JSON.stringify({track:track,time:resumeAt || music.currentTime || 0,enabled:enabled})); } catch (_) {}
+    var position = resumeAt > 0 ? resumeAt : (Number.isFinite(music.currentTime) ? music.currentTime : 0);
+    try {
+      sessionStorage.setItem('momo-music-session', JSON.stringify({
+        track:track, time:position, enabled:enabled, wasPlaying:intendedPlaying,
+        savedAt:Date.now()
+      }));
+    } catch (_) {}
   }
   function restorePosition(){
     if (!resumeAt || !Number.isFinite(music.duration)) return;
-    music.currentTime = Math.min(resumeAt, Math.max(0,music.duration - 0.1));
-    resumeAt = 0;
+    try {
+      music.currentTime = Math.min(resumeAt, Math.max(0,music.duration - 0.1));
+      resumeAt = 0;
+    } catch (_) { /* Seek again once the audio is ready. */ }
   }
   music.addEventListener('loadedmetadata',restorePosition);
   music.src = playlist[track];
   document.body.appendChild(music);
   async function startMusic(){
-    if (pageMuted || externalMedia || busy || !enabled) return;
+    if (pageMuted || externalMedia || busy || !enabled || !intendedPlaying) return;
     busy = true;
-    try { restorePosition(); music.muted=false; await music.play(); if(externalMedia){music.muted=true;music.pause();} blocked=false; }
-    catch (_) { blocked=true; music.muted=true; music.pause(); }
-    finally { busy=false; render(); }
+    try {
+      restorePosition();
+      music.muted = false;
+      await music.play();
+      if (externalMedia) { music.muted = true; music.pause(); }
+      blocked = false;
+      status.textContent = '';
+      remember();
+    } catch (_) {
+      blocked = true;
+      music.muted = true;
+      music.pause();
+      // The browser may require a fresh gesture after a full-page navigation.
+      status.textContent = copy().error;
+    } finally { busy = false; render(); }
   }
   document.addEventListener('momo-media-focus',function(){externalMedia=true;music.muted=true;music.pause();render();});
   document.addEventListener('momo-media-release',function(){externalMedia=false;if(enabled&&!pageMuted)startMusic();});
@@ -78,6 +100,7 @@
   music.addEventListener('ended',function(){
     track = (track + 1) % playlist.length;
     resumeAt = 0;
+    intendedPlaying = enabled;
     music.src = playlist[track];
     remember();
     startMusic();
@@ -97,23 +120,33 @@
     status.textContent = '';
     if (pageMuted) return;
     if (!music.paused && !music.muted) {
-      enabled=false; blocked=false; music.muted=true; music.pause(); remember(); render(); return;
+      enabled=false; intendedPlaying=false; blocked=false; music.muted=true; music.pause(); remember(); render(); return;
     }
-    enabled=true; remember(); await startMusic();
+    enabled=true; intendedPlaying=true; remember(); await startMusic();
     if (blocked) status.textContent=copy().error;
   });
   ['play','pause','volumechange'].forEach(function(event){music.addEventListener(event,render);});
   music.addEventListener('error',function(){music.pause();music.muted=true;status.textContent=copy().error;render();});
   if (language) language.addEventListener('change',render);
   new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  // Save immediately before navigation, then restore near this timestamp on the next page.
   window.addEventListener('pagehide',remember);
-  window.addEventListener('pageshow',function(event){if(event.persisted && enabled) startMusic();});
-  // Retry permitted playback on the visitor's first interaction after a browser block.
-  document.addEventListener('click',function(event){
-    if (blocked && enabled && !button.contains(event.target)) startMusic();
+  window.addEventListener('beforeunload',remember);
+  window.addEventListener('pageshow',function(event){
+    if (event.persisted && enabled && intendedPlaying) startMusic();
   });
+  // Autoplay permissions do not necessarily survive a full document navigation.
+  // A real tap/keyboard gesture lets the music continue without losing its place.
+  function retryAfterGesture(event){
+    if (!blocked || !enabled || !intendedPlaying || pageMuted || externalMedia) return;
+    if (event.target && button.contains(event.target)) return;
+    startMusic();
+  }
+  document.addEventListener('pointerdown',retryAfterGesture,{passive:true});
+  document.addEventListener('keydown',retryAfterGesture);
+  document.addEventListener('click',retryAfterGesture);
   render();
-  startMusic();
+  if (enabled && intendedPlaying) startMusic();
 })();
 
 
