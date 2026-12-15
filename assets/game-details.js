@@ -19,7 +19,7 @@ function open(link,push){
  if(dialog)return;trigger=link;savedScroll=window.scrollY;savedBody=document.body.style.cssText;savedRestoration=history.scrollRestoration||'auto';history.scrollRestoration='manual';
  dialog=document.createElement('dialog');dialog.className='game-details-dialog';dialog.setAttribute('aria-labelledby','game-dialog-title');
  const bar=document.createElement('div');bar.className='game-dialog-bar';const title=document.createElement('h2');title.id='game-dialog-title';title.textContent=text('Game details');const button=document.createElement('button');button.type='button';button.className='game-dialog-close';button.textContent='×';button.setAttribute('aria-label',text('Close game details'));button.onclick=close;bar.append(title,button);
- frame=document.createElement('iframe');frame.title=link.dataset.gameName+' — '+text('Game details');frame.src=link.getAttribute('href')+'?dialog=1';dialog.append(bar,frame);document.body.append(dialog);
+ frame=document.createElement('iframe');frame.title=link.dataset.gameName+' — '+text('Game details');const frameUrl=new URL(link.getAttribute('href'),location.origin);frameUrl.searchParams.set('dialog','1');frame.src=frameUrl.href;dialog.append(bar,frame);document.body.append(dialog);
  document.dispatchEvent(new CustomEvent('momo-media-stop'));document.body.style.position='fixed';document.body.style.top=-savedScroll+'px';document.body.style.width='100%';document.body.style.overflow='hidden';
  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});dialog.showModal();button.focus();
  if(push)history.pushState({...history.state,momoGameDialog:link.dataset.gameDetails},'','#'+link.dataset.gameDetails+'-details');
