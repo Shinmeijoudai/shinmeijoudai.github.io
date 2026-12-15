@@ -49,6 +49,10 @@
   var busy = false;
   var externalMedia = false;
   var blocked = false;
+  var fadeFrame = 0;
+  var fadeGeneration = 0;
+  var leaving = false;
+  var normalVolume = 0.5;
   music.preload = pageMuted ? 'none' : 'auto';
   music.autoplay = false;
   music.loop = false;
@@ -67,21 +71,73 @@
   function restorePosition(){
     if (!resumeAt || !Number.isFinite(music.duration)) return;
     try {
-      music.currentTime = Math.min(resumeAt, Math.max(0,music.duration - 0.1));
-      resumeAt = 0;
+      var destination = Math.min(resumeAt, Math.max(0,music.duration - 0.15));
+      music.currentTime = destination;
+      // Leave the position pending if the browser has not completed the seek.
+      if (!music.seeking && Math.abs(music.currentTime - destination) < 0.35) resumeAt = 0;
     } catch (_) { /* Seek again once the audio is ready. */ }
   }
   music.addEventListener('loadedmetadata',restorePosition);
+  music.addEventListener('seeked',function(){
+    if (resumeAt && Math.abs(music.currentTime - resumeAt) < 0.4) resumeAt = 0;
+    remember();
+  });
+  function waitForEvent(node, eventName, timeout) {
+    return new Promise(function(resolve,reject){
+      var done = false;
+      var timer = setTimeout(function(){ finish(false); }, timeout);
+      function finish(ok){
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        node.removeEventListener(eventName,success);
+        node.removeEventListener('error',failure);
+        ok ? resolve() : reject(new Error('Audio not ready'));
+      }
+      function success(){finish(true);}
+      function failure(){finish(false);}
+      node.addEventListener(eventName,success,{once:true});
+      node.addEventListener('error',failure,{once:true});
+    });
+  }
+  function fadeTo(target, duration) {
+    cancelAnimationFrame(fadeFrame);
+    var generation = ++fadeGeneration;
+    var from = music.volume;
+    var started = performance.now();
+    return new Promise(function(resolve){
+      function step(now){
+        if (generation !== fadeGeneration) {resolve();return;}
+        var t = Math.min(1,(now-started)/duration);
+        music.volume = from + (target-from)*t;
+        if(t < 1) fadeFrame = requestAnimationFrame(step);
+        else resolve();
+      }
+      fadeFrame = requestAnimationFrame(step);
+    });
+  }
   music.src = playlist[track];
   document.body.appendChild(music);
   async function startMusic(){
-    if (pageMuted || externalMedia || busy || !enabled || !intendedPlaying) return;
+    if (pageMuted || externalMedia || busy || leaving || !enabled || !intendedPlaying) return;
     busy = true;
     try {
-      restorePosition();
+      // A freshly loaded audio element must seek to its saved time BEFORE playback.
+      // Otherwise visitors briefly hear the song's beginning at every page change.
+      if (music.readyState < 1) await waitForEvent(music,'loadedmetadata',5000);
+      if (resumeAt > 0) {
+        restorePosition();
+        if (music.seeking) await waitForEvent(music,'seeked',3500);
+        if (resumeAt > 0) throw new Error('Audio position not restored');
+      }
+      if (pageMuted || externalMedia || leaving || !enabled || !intendedPlaying) return;
+      cancelAnimationFrame(fadeFrame);
+      ++fadeGeneration;
+      music.volume = 0;
       music.muted = false;
       await music.play();
-      if (externalMedia) { music.muted = true; music.pause(); }
+      if (externalMedia || leaving) {music.muted=true;music.pause();return;}
+      fadeTo(normalVolume,300);
       blocked = false;
       status.textContent = '';
       remember();
@@ -89,7 +145,6 @@
       blocked = true;
       music.muted = true;
       music.pause();
-      // The browser may require a fresh gesture after a full-page navigation.
       status.textContent = copy().error;
     } finally { busy = false; render(); }
   }
@@ -97,6 +152,7 @@
   document.addEventListener('momo-media-release',function(){externalMedia=false;if(enabled&&!pageMuted)startMusic();});
   music.addEventListener('play',function(){if(externalMedia){music.muted=true;music.pause();}});
   music.addEventListener('timeupdate',remember);
+  music.addEventListener('pause',function(){cancelAnimationFrame(fadeFrame);++fadeGeneration;});
   music.addEventListener('ended',function(){
     track = (track + 1) % playlist.length;
     resumeAt = 0;
@@ -132,6 +188,25 @@
   // Save immediately before navigation, then restore near this timestamp on the next page.
   window.addEventListener('pagehide',remember);
   window.addEventListener('beforeunload',remember);
+  // Full-page navigation cannot keep the same audio element alive. Fade out
+  // gently before leaving; the next page restores exactly where it stopped.
+  document.addEventListener('click',function(event){
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey ||
+        event.shiftKey || event.altKey || leaving || pageMuted) return;
+    var link = event.target.closest && event.target.closest('a[href]');
+    if (!link || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
+    var target;
+    try {target = new URL(link.href,location.href);} catch (_) {return;}
+    if (target.origin !== location.origin || target.pathname === location.pathname ||
+        !/^https?:$/.test(target.protocol) || link.dataset.noAudioTransition !== undefined) return;
+    if (music.paused || music.muted || !enabled || !intendedPlaying) return;
+    event.preventDefault();
+    leaving = true;
+    remember();
+    var navigate = function(){remember();location.assign(target.href);};
+    fadeTo(0,170).then(navigate);
+    setTimeout(function(){if(leaving)navigate();},300);
+  });
   window.addEventListener('pageshow',function(event){
     if (event.persisted && enabled && intendedPlaying) startMusic();
   });
