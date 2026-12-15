@@ -203,12 +203,22 @@
     event.preventDefault();
     leaving = true;
     remember();
-    var navigate = function(){remember();location.assign(target.href);};
+    var hasNavigated = false;
+    var navigate = function(){
+      if (hasNavigated) return;
+      hasNavigated = true;
+      remember();
+      location.assign(target.href);
+    };
     fadeTo(0,170).then(navigate);
-    setTimeout(function(){if(leaving)navigate();},300);
+    setTimeout(navigate,300);
   });
   window.addEventListener('pageshow',function(event){
-    if (event.persisted && enabled && intendedPlaying) startMusic();
+    if (!event.persisted) return;
+    leaving = false;
+    if (pageMuted) return;
+    if (!music.paused && enabled && intendedPlaying) fadeTo(normalVolume,250);
+    else if (enabled && intendedPlaying) startMusic();
   });
   // Autoplay permissions do not necessarily survive a full document navigation.
   // A real tap/keyboard gesture lets the music continue without losing its place.
