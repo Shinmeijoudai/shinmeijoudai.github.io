@@ -42,5 +42,8 @@ document.addEventListener('click',function(event){
   button.disabled=true;
   button.setAttribute('aria-pressed','true');
 });
+document.addEventListener('bedtime-chapter-change',()=>{
+  players.filter(player=>player.closest('[data-chapter][hidden]')).forEach(stop);
+});
 window.addEventListener('pagehide',()=>players.forEach(stop));
 })();
