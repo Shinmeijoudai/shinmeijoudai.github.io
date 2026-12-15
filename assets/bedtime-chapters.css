@@ -1,4 +1,18 @@
-.bedtime-page {background:linear-gradient(160deg,#15163f 0,#242054 900px,#eee8fb 1260px,#fff6e8 100%);}
+.bedtime-page {
+  isolation: isolate;
+  background: radial-gradient(ellipse at 50% 22%, #382966 0%, #242054 50%, #15163f 100%);
+}
+.bedtime-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("/assets/img/bedtime-story-backdrop.webp") center / contain no-repeat;
+  opacity: .17;
+  filter: blur(4px);
+}
+.bedtime-page .bedtime-footer {color:#eee8ff;}
 .bedtime-main {max-width:1120px;}
 .bedtime-main .bedtime-art {width:min(100%,780px);display:block;}
 .bedtime-main h1,.chapter-intro,.chapter-intro h2 {color:#fff3d4;text-shadow:0 2px 12px #150e35;}
