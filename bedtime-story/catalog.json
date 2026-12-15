@@ -479,8 +479,8 @@
         "Care for living things"
       ],
       "cover": "/assets/img/stories/ep10-cover.webp",
-      "youtubeId": null,
-      "status": "coming_soon",
+      "youtubeId": "Tk-XUDa-L9U",
+      "status": "published",
       "narrationLanguage": "en",
       "translationSource": "catalog",
       "translations": {
@@ -514,7 +514,9 @@
       "whatChildrenLearn": [
         "Appreciate nature, Care for living things",
         "Talk together about the character’s choices and feelings."
-      ]
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=Tk-XUDa-L9U",
+      "start": 0
     },
     {
       "number": 11,
