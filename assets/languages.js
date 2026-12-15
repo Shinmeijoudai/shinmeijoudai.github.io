@@ -92,6 +92,7 @@ const translations = {
     "zh-CN": "玩耍 · 学习 · 成长",
     "ja": "遊ぶ・学ぶ・育つ"
   },
+  "Music": { "es": "Música", "th": "เพลง", "zh-CN": "音乐", "ja": "音楽" },
   "Games": {
     "es": "Juegos",
     "th": "เกม",
