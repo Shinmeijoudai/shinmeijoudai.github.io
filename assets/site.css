@@ -405,3 +405,22 @@ body.beta-open{overflow:hidden}
  .nav{justify-content:center;column-gap:12px;row-gap:10px}
  .nav .language-picker{margin-left:0}
 }
+
+
+/* Momo music album section. Local playback stays hidden until licensed tracks exist. */
+.momo-music-section{padding:52px 0;background:linear-gradient(180deg,#f3fbff 0%,#fff5e9 100%)}
+.momo-music-card{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:32px;padding:28px 36px;border:3px solid #d9e7ff;border-radius:32px;background:#fff;box-shadow:0 8px 0 #d9e7ff}
+.momo-music-visual{flex:0 0 230px;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;border-radius:24px;background:linear-gradient(145deg,#fff5d7,#e5f5ff);overflow:hidden}
+.momo-music-visual img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain}
+.momo-music-copy{flex:1;min-width:0}
+.momo-music-copy h2{font-family:var(--display);font-size:clamp(25px,3vw,36px);line-height:1.2;color:var(--navy);margin:7px 0 10px}
+.momo-music-copy p{margin:10px 0 16px;font-size:clamp(15px,1.5vw,18px);line-height:1.55;color:var(--ink)}
+.momo-music-link{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.momo-music-copy .momo-music-note{margin:10px 0 0;font-size:13px;color:#56718b}
+.momo-music-player{margin-top:17px;padding:14px;border-radius:16px;background:#eef8ff;border:1px solid #c2def3}
+.momo-music-player[hidden]{display:none}
+.momo-music-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.momo-music-controls button{border:0;border-radius:12px;background:#123e68;color:#fff;min-height:40px;padding:8px 13px;cursor:pointer;font-weight:700}
+.momo-music-controls label{display:flex;align-items:center;gap:7px;font-size:13px;color:#123e68}
+.momo-music-controls input{max-width:120px}
+@media(max-width:700px){.momo-music-section{padding:34px 0}.momo-music-card{padding:20px;flex-direction:column;gap:18px}.momo-music-visual{flex-basis:auto;width:100%;max-height:140px}.momo-music-visual img{max-height:130px}.momo-music-copy{text-align:center}.momo-music-controls{justify-content:center}}
