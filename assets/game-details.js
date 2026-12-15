@@ -24,7 +24,12 @@ function open(link,push){
  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});dialog.showModal();button.focus();
  if(push)history.pushState({...history.state,momoGameDialog:link.dataset.gameDetails},'','#'+link.dataset.gameDetails+'-details');
 }
-// More Details is a standard link on every screen size; do not intercept navigation.
+// Keep the home page (and its music) alive while visitors read game details.
+links.forEach(link=>link.addEventListener('click',e=>{
+ if(e.defaultPrevented || e.button!==0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || link.target==='_blank')return;
+ e.preventDefault();
+ open(link,true);
+}));
 window.addEventListener('popstate',()=>{const slug=history.state?.momoGameDialog;if(slug){const link=links.find(l=>l.dataset.gameDetails===slug);if(link)open(link,false)}else restore()});
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame?.contentWindow)return;if(e.data?.type==='momo:game-details-close')close();if(e.data?.type==='momo:game-register'&&['yummy-world','dreamy-puzzleland'].includes(e.data.game)){pendingRegistration=e.data.game;close()}});
 document.addEventListener('momo-language-change',()=>{if(!dialog)return;dialog.querySelector('h2').textContent=text('Game details');dialog.querySelector('button').setAttribute('aria-label',text('Close game details'))});
