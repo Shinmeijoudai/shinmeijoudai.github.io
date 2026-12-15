@@ -1,0 +1,984 @@
+{
+  "chapters": [
+    {
+      "id": "emotional-learning",
+      "number": 1,
+      "accent": "lavender",
+      "through": 6,
+      "translations": {
+        "en": {
+          "title": "Emotional Learning",
+          "filter": "Feelings",
+          "description": "Discover gentle stories that help children understand their emotions, feel safe expressing themselves, and find comfort during difficult moments."
+        },
+        "es": {
+          "title": "Aprendizaje emocional",
+          "filter": "Emociones",
+          "description": "Cuentos para entender y expresar lo que sentimos y encontrar consuelo."
+        },
+        "th": {
+          "title": "เรียนรู้อารมณ์",
+          "filter": "ความรู้สึก",
+          "description": "นิทานอ่อนโยนที่ช่วยให้เด็กเข้าใจและบอกความรู้สึก พร้อมหาวิธีปลอบใจ"
+        },
+        "ja": {
+          "title": "気持ちを学ぶ",
+          "filter": "気持ち",
+          "description": "気持ちを知り、安心して伝え、つらいときの心の支えを見つけるお話です。"
+        },
+        "zh-CN": {
+          "title": "情绪学习",
+          "filter": "情绪",
+          "description": "通过温柔的故事认识情绪、安心表达感受，并在难过时找到安慰。"
+        }
+      }
+    },
+    {
+      "id": "gratitude",
+      "number": 2,
+      "accent": "gold",
+      "through": 10,
+      "translations": {
+        "en": {
+          "title": "Gratitude and Appreciation",
+          "filter": "Gratitude",
+          "description": "Explore the joy of being thankful, appreciating what we have, and discovering treasures that money can’t buy."
+        },
+        "es": {
+          "title": "Gratitud y aprecio",
+          "filter": "Gratitud",
+          "description": "Descubre la alegría de agradecer y valorar los pequeños tesoros de cada día."
+        },
+        "th": {
+          "title": "ขอบคุณและเห็นคุณค่า",
+          "filter": "ความขอบคุณ",
+          "description": "ค้นพบความสุขจากการขอบคุณและเห็นคุณค่าในสิ่งเล็ก ๆ ที่มีอยู่"
+        },
+        "ja": {
+          "title": "感謝と大切にする心",
+          "filter": "感謝",
+          "description": "ありがとうの喜びや、身近にある宝物を見つけるお話です。"
+        },
+        "zh-CN": {
+          "title": "感谢与珍惜",
+          "filter": "感恩",
+          "description": "发现道谢的快乐，珍惜已经拥有的东西和买不到的宝藏。"
+        }
+      }
+    },
+    {
+      "id": "manners",
+      "number": 3,
+      "accent": "sky",
+      "through": 14,
+      "translations": {
+        "en": {
+          "title": "Manners and Respect",
+          "filter": "Manners",
+          "description": "Learn how thoughtful words, patience, and listening can make everyday moments kinder."
+        },
+        "es": {
+          "title": "Modales y respeto",
+          "filter": "Modales",
+          "description": "Aprende cómo las palabras amables, la paciencia y la escucha alegran el día."
+        },
+        "th": {
+          "title": "มารยาทและความเคารพ",
+          "filter": "มารยาท",
+          "description": "เรียนรู้การพูดอย่างสุภาพ ความอดทน และการตั้งใจฟัง"
+        },
+        "ja": {
+          "title": "マナーと思いやり",
+          "filter": "マナー",
+          "description": "やさしい言葉、待つこと、よく聞くことを学びます。"
+        },
+        "zh-CN": {
+          "title": "礼貌与尊重",
+          "filter": "礼貌",
+          "description": "学习礼貌用语、耐心等待和认真倾听。"
+        }
+      }
+    },
+    {
+      "id": "kindness",
+      "number": 4,
+      "accent": "rose",
+      "through": 18,
+      "translations": {
+        "en": {
+          "title": "Kindness, Friendship and Empathy",
+          "filter": "Kindness",
+          "description": "Discover how kindness, acceptance, and working together help everyone feel welcome."
+        },
+        "es": {
+          "title": "Amabilidad, amistad y empatía",
+          "filter": "Amabilidad",
+          "description": "Descubre cómo la amabilidad, la aceptación y la cooperación hacen que todos se sientan bienvenidos."
+        },
+        "th": {
+          "title": "ความเมตตา มิตรภาพ และความเข้าใจ",
+          "filter": "ความเมตตา",
+          "description": "เรียนรู้การยอมรับ ช่วยเหลือกัน และทำให้ทุกคนรู้สึกเป็นส่วนหนึ่ง"
+        },
+        "ja": {
+          "title": "やさしさ・友情・共感",
+          "filter": "やさしさ",
+          "description": "相手を受け入れ、力を合わせて、みんなが安心できる場所をつくります。"
+        },
+        "zh-CN": {
+          "title": "善良、友谊与同理心",
+          "filter": "善良",
+          "description": "学习接纳和合作，让每个人都感到受欢迎。"
+        }
+      }
+    },
+    {
+      "id": "growing-up",
+      "number": 5,
+      "accent": "mint",
+      "through": 22,
+      "translations": {
+        "en": {
+          "title": "Growing into a Wonderful Person",
+          "filter": "Growing Up",
+          "description": "Encourage little dreamers to grow with confidence through honesty, perseverance, responsibility, and personal boundaries."
+        },
+        "es": {
+          "title": "Crecer con confianza",
+          "filter": "Crecer",
+          "description": "Crece con confianza practicando la honestidad, la perseverancia, la responsabilidad y el respeto por tus límites."
+        },
+        "th": {
+          "title": "เติบโตอย่างมั่นใจ",
+          "filter": "การเติบโต",
+          "description": "ฝึกความซื่อสัตย์ ความพยายาม ความรับผิดชอบ และการเคารพขอบเขตของตัวเอง"
+        },
+        "ja": {
+          "title": "すてきに成長する",
+          "filter": "成長",
+          "description": "正直さや粘り強さ、責任、自分の境界を大切にすることを学びます。"
+        },
+        "zh-CN": {
+          "title": "自信地成长",
+          "filter": "成长",
+          "description": "学习诚实、坚持、负责，以及尊重自己的界限。"
+        }
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "character": "The Little Star",
+      "title": "The Little Star Who Couldn’t Sleep",
+      "description": "A magical bedtime story about a little star who struggles to fall asleep and discovers the peaceful magic of slowing down, relaxing, and finding comfort in the night.",
+      "learningThemes": [
+        "Relaxation, bedtime routines & emotional comfort."
+      ],
+      "cover": "/assets/img/stories/ep01-cover.webp",
+      "youtubeId": "3wISfxsVHcs",
+      "start": 12,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "website dictionary",
+      "id": "ep01",
+      "chapterId": "emotional-learning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3wISfxsVHcs"
+    },
+    {
+      "number": 2,
+      "character": "The Little Cloud",
+      "title": "The Little Cloud Who Was Afraid to Rain",
+      "description": "A heartwarming story about a little cloud who learns that it's okay to express feelings, let go of worries, and embrace every emotion.",
+      "learningThemes": [
+        "Understanding feelings & emotional expression."
+      ],
+      "cover": "/assets/img/stories/ep02-cover.webp",
+      "youtubeId": "8VL1JGGprlU",
+      "start": 0,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "website dictionary",
+      "id": "ep02",
+      "chapterId": "emotional-learning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8VL1JGGprlU"
+    },
+    {
+      "number": 3,
+      "character": "Ember",
+      "title": "The Little Dragon with a Big Feeling",
+      "description": "Join Ember, a little dragon who learns how to understand his anger, take calming breaths, and make kind choices when big feelings arise. A gentle story that teaches children healthy ways to express their emotions and practice patience.",
+      "learningThemes": [
+        "Managing anger & big emotions."
+      ],
+      "cover": "/assets/img/stories/ep03-cover.webp",
+      "youtubeId": "VDavsR5huZ0",
+      "start": 0,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "website dictionary",
+      "id": "ep03",
+      "chapterId": "emotional-learning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VDavsR5huZ0"
+    },
+    {
+      "number": 4,
+      "character": "Luna",
+      "title": "The Bunny Who Was Afraid of the Dark",
+      "description": "Follow Luna on a magical nighttime adventure as she discovers that darkness can be beautiful and that courage begins with small steps. A comforting story that helps children understand their fears, build confidence, and feel safe at bedtime.",
+      "learningThemes": [
+        "Overcoming fear & finding courage."
+      ],
+      "cover": "/assets/img/stories/ep04-cover.webp",
+      "youtubeId": "xc6qjyKdIU4",
+      "start": 0,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "website dictionary",
+      "id": "ep04",
+      "chapterId": "emotional-learning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xc6qjyKdIU4"
+    },
+    {
+      "number": 5,
+      "character": "Henry",
+      "title": "The Hedgehog Who Needed a Hug",
+      "description": "Meet Henry, a little hedgehog who learns that it's okay to feel sad, ask for comfort, and share his feelings with those who care about him. A heartwarming story that encourages kindness, emotional expression, and compassion for others.",
+      "learningThemes": [
+        "Accepting sadness, empathy & emotional comfort."
+      ],
+      "cover": "/assets/img/stories/ep05-cover.webp",
+      "youtubeId": "8xwmWb58vwI",
+      "start": 7,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "website dictionary",
+      "id": "ep05",
+      "chapterId": "emotional-learning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8xwmWb58vwI"
+    },
+    {
+      "number": 6,
+      "character": "Freddie",
+      "title": "The Frog Who Wanted Butterfly Wings",
+      "description": "Join Freddie on a heartwarming adventure as he discovers his own special talents and learns that being himself is a wonderful thing. An inspiring story that encourages children to appreciate their unique abilities, celebrate differences, and love themselves just the way they are.",
+      "learningThemes": [
+        "Self-acceptance, self-worth & self-love."
+      ],
+      "cover": "/assets/img/stories/ep06-cover.webp",
+      "youtubeId": "wrSPtbHETv4",
+      "start": 0,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "website dictionary",
+      "id": "ep06",
+      "chapterId": "emotional-learning",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wrSPtbHETv4"
+    },
+    {
+      "number": 7,
+      "character": "Benny",
+      "title": "The Bear Who Always Wanted More",
+      "description": "Join Benny, a little bear who always wishes for more. With Momo and Bibi, he discovers the joy of friendship, sharing, and appreciating the little things he already has.",
+      "learningThemes": [
+        "Gratitude, appreciation, sharing, and contentment."
+      ],
+      "cover": "/assets/img/stories/ep07-cover.webp",
+      "youtubeId": "2WlC_7BdkIU",
+      "start": 0,
+      "status": "published",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El osito que siempre quería más",
+          "Benny desea tener más cosas. Con Momo y Bibi, descubre la alegría de compartir y apreciar lo que ya tiene.",
+          "Gratitud, generosidad y aprecio por lo que ya tenemos."
+        ],
+        "th": [
+          "หมีน้อยที่อยากได้เพิ่มเสมอ",
+          "เบนนี่อยากได้ของเพิ่มเสมอ โมโม่กับบีบี้ชวนเขาค้นพบความสุขจากมิตรภาพ การแบ่งปัน และสิ่งเล็ก ๆ รอบตัว",
+          "ความขอบคุณ การแบ่งปัน และความพอใจในสิ่งที่มี"
+        ],
+        "ja": [
+          "もっと欲しがったくま",
+          "もっと欲しいと思うベニーが、モモとビビと一緒に友情や分かち合う喜びに気づきます。",
+          "感謝、分かち合い、身近なものを大切にする心。"
+        ],
+        "zh-CN": [
+          "总想要更多的小熊",
+          "本尼总想要更多东西。和莫莫与比比一起，他发现了友谊、分享和珍惜身边事物的快乐。",
+          "感恩、分享与知足。"
+        ]
+      },
+      "id": "ep07",
+      "chapterId": "gratitude",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2WlC_7BdkIU"
+    },
+    {
+      "number": 8,
+      "character": "Poppy",
+      "title": "The Little Jar of Thank-Yous",
+      "description": "Poppy starts a thank-you jar and looks for little kindnesses worth remembering. Join her, Momo, and Bibi as everyday moments give her something new to put inside.",
+      "learningThemes": [
+        "Notice everyday kindness",
+        "Say thank you"
+      ],
+      "cover": "/assets/img/stories/ep08-cover.webp",
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El frasquito de los agradecimientos",
+          "Poppy guarda pequeños momentos de bondad en su frasco de agradecimientos.",
+          "Reconocer la bondad y dar las gracias"
+        ],
+        "th": [
+          "โหลคำขอบคุณของป๊อปปี้",
+          "ป๊อปปี้เก็บเรื่องดี ๆ ที่พบในแต่ละวันไว้ในโหลคำขอบคุณ",
+          "สังเกตความใจดีและกล่าวขอบคุณ"
+        ],
+        "ja": [
+          "ありがとうの小さなびん",
+          "ポピーは毎日の小さな親切を、ありがとうのびんに集めます。",
+          "親切に気づき、ありがとうを伝える"
+        ],
+        "zh-CN": [
+          "装满谢谢的小罐子",
+          "波比把每天遇到的小小善意收进感谢罐里。",
+          "发现善意并表达感谢"
+        ]
+      },
+      "id": "ep08",
+      "chapterId": "gratitude"
+    },
+    {
+      "number": 9,
+      "character": "Hazel",
+      "title": "The Acorn That Was Worth More Than Gold",
+      "description": "Hazel finds a special acorn and wonders what makes a treasure truly precious. A woodland visit invites her to look more closely at the memories that ordinary things can hold.",
+      "learningThemes": [
+        "Treasure memories",
+        "Appreciate meaningful gifts"
+      ],
+      "cover": "/assets/img/stories/ep09-cover.webp",
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La bellota que valía más que el oro",
+          "Hazel encuentra una bellota especial y descubre el valor de los recuerdos.",
+          "Atesorar recuerdos y valorar regalos significativos"
+        ],
+        "th": [
+          "ลูกโอ๊กที่มีค่ากว่าทอง",
+          "เฮเซลพบลูกโอ๊กพิเศษและเรียนรู้คุณค่าของความทรงจำ",
+          "เห็นคุณค่าของความทรงจำและของขวัญที่มีความหมาย"
+        ],
+        "ja": [
+          "金より大切などんぐり",
+          "ヘーゼルは特別などんぐりを見つけ、思い出の大切さに気づきます。",
+          "思い出と心のこもった贈り物を大切にする"
+        ],
+        "zh-CN": [
+          "比黄金更珍贵的橡果",
+          "榛榛发现一颗特别的橡果，并体会回忆的珍贵。",
+          "珍惜回忆和有意义的礼物"
+        ]
+      },
+      "id": "ep09",
+      "chapterId": "gratitude"
+    },
+    {
+      "number": 10,
+      "character": "Daisy",
+      "title": "The Garden That Said Thank You",
+      "description": "Daisy plants a little seed and tends her garden through sunshine and rain. As it grows, she notices the many small helpers that make a garden feel alive.",
+      "learningThemes": [
+        "Appreciate nature",
+        "Care for living things"
+      ],
+      "cover": "/assets/img/stories/ep10-cover.webp",
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El jardín que dijo gracias",
+          "Daisy cuida una semilla y descubre quiénes ayudan a crecer al jardín.",
+          "Apreciar la naturaleza y cuidar a los seres vivos"
+        ],
+        "th": [
+          "สวนที่เอ่ยคำขอบคุณ",
+          "เดซี่ดูแลเมล็ดเล็ก ๆ และค้นพบผู้ช่วยมากมายในสวน",
+          "เห็นคุณค่าของธรรมชาติและดูแลสิ่งมีชีวิต"
+        ],
+        "ja": [
+          "ありがとうと言った庭",
+          "デイジーは小さな種を育て、庭を支える仲間たちに気づきます。",
+          "自然に感謝し、生き物を大切にする"
+        ],
+        "zh-CN": [
+          "说谢谢的花园",
+          "黛西照顾一颗小种子，发现帮助花园成长的小伙伴。",
+          "珍爱自然并照顾生命"
+        ]
+      },
+      "id": "ep10",
+      "chapterId": "gratitude"
+    },
+    {
+      "number": 11,
+      "character": "Finn",
+      "title": "The Fox and the Three Magic Words",
+      "description": "A woodland picnic gives Finn the chance to try three little words that can make a big difference. Momo and Bibi help him see when each word is most helpful.",
+      "learningThemes": [
+        "Say please, thank you, and sorry",
+        "Respect others’ answers"
+      ],
+      "cover": "/assets/img/stories/ep11-cover.webp",
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El zorro y las tres palabras mágicas",
+          "En un pícnic, Finn aprende cuándo usar tres palabras amables.",
+          "Decir por favor, gracias y perdón; respetar las respuestas"
+        ],
+        "th": [
+          "สุนัขจิ้งจอกกับคำวิเศษสามคำ",
+          "ฟินน์เรียนรู้การใช้คำสุภาพสามคำระหว่างปิกนิกในป่า",
+          "พูดขอร้อง ขอบคุณ และขอโทษ พร้อมเคารพคำตอบ"
+        ],
+        "ja": [
+          "きつねと三つの魔法の言葉",
+          "森のピクニックでフィンは三つのやさしい言葉を使ってみます。",
+          "お願い、ありがとう、ごめんなさいを伝える"
+        ],
+        "zh-CN": [
+          "狐狸和三个魔法词",
+          "芬恩在森林野餐时练习三个礼貌用语。",
+          "说请、谢谢和对不起，并尊重他人的回答"
+        ]
+      },
+      "id": "ep11",
+      "chapterId": "manners"
+    },
+    {
+      "number": 12,
+      "character": "Dottie",
+      "title": "The Duckling Who Couldn't Wait",
+      "description": "Dottie is eager for her turn. A playful day with friends gives the little duckling a chance to practice waiting and find fun in the moments in between.",
+      "learningThemes": [
+        "Practice patience",
+        "Take turns"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La patita que no podía esperar",
+          "Dottie tiene muchas ganas de jugar y practica esperar su turno.",
+          "Tener paciencia y respetar los turnos"
+        ],
+        "th": [
+          "ลูกเป็ดที่รอไม่ไหว",
+          "ดอตตี้อยากเล่นมากและได้ฝึกรอคิวกับเพื่อน ๆ",
+          "ฝึกความอดทนและผลัดกันเล่น"
+        ],
+        "ja": [
+          "待てないアヒルの子",
+          "遊びたくてたまらないドッティが、友だちと順番を待つ練習をします。",
+          "がまんすることと順番を守ること"
+        ],
+        "zh-CN": [
+          "等不及的小鸭子",
+          "多蒂很想玩，她和朋友一起练习排队等候。",
+          "耐心等待并轮流玩"
+        ]
+      },
+      "id": "ep12",
+      "chapterId": "manners"
+    },
+    {
+      "number": 13,
+      "character": "Ellie",
+      "title": "The Elephant Who Forgot to Listen",
+      "description": "Ellie has lots to say and sometimes misses what her friends are telling her. Join the little elephant as she discovers how much she can learn when she listens closely.",
+      "learningThemes": [
+        "Listen closely",
+        "Make room for others to speak"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La elefanta que olvidó escuchar",
+          "Ellie descubre lo que puede aprender cuando escucha a sus amigos.",
+          "Escuchar con atención y dejar hablar a los demás"
+        ],
+        "th": [
+          "ช้างน้อยที่ลืมฟัง",
+          "เอลลี่ค้นพบสิ่งใหม่เมื่อเธอตั้งใจฟังเพื่อน ๆ",
+          "ตั้งใจฟังและเปิดโอกาสให้คนอื่นพูด"
+        ],
+        "ja": [
+          "聞くことを忘れたぞう",
+          "エリーは友だちの話をよく聞くと、新しいことに気づきます。",
+          "よく聞き、相手にも話す時間をつくる"
+        ],
+        "zh-CN": [
+          "忘记倾听的小象",
+          "艾莉认真听朋友说话时，发现自己能学到很多。",
+          "认真倾听并让别人有机会说话"
+        ]
+      },
+      "id": "ep13",
+      "chapterId": "manners"
+    },
+    {
+      "number": 14,
+      "character": "Millie",
+      "title": "The Moonlight Tea Party",
+      "description": "Millie is getting ready for a moonlit tea party. When her guests like different things, she has a chance to think about what makes each friend feel welcome.",
+      "learningThemes": [
+        "Practice considerate manners",
+        "Respect differences"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La merienda bajo la luna",
+          "Millie prepara una merienda y piensa cómo hacer sentir bien a cada invitado.",
+          "Tratar con atención y respetar las diferencias"
+        ],
+        "th": [
+          "งานเลี้ยงน้ำชาใต้แสงจันทร์",
+          "มิลลี่จัดงานเลี้ยงน้ำชาและคิดว่าจะต้อนรับเพื่อนแต่ละคนอย่างไร",
+          "เอาใจใส่และเคารพความแตกต่าง"
+        ],
+        "ja": [
+          "月明かりのお茶会",
+          "ミリーはお茶会で友だち一人ひとりを迎える工夫をします。",
+          "相手を思いやり、違いを尊重する"
+        ],
+        "zh-CN": [
+          "月光茶会",
+          "米莉准备茶会，想让喜好各异的朋友都感到受欢迎。",
+          "体贴待人并尊重差异"
+        ]
+      },
+      "id": "ep14",
+      "chapterId": "manners"
+    },
+    {
+      "number": 15,
+      "character": "Pip",
+      "title": "The Penguin with the Warmest Heart",
+      "description": "Pip sees someone who could use a little help. In a chilly world, the young penguin discovers the warmth that a small, thoughtful act can bring to a friend.",
+      "learningThemes": [
+        "Notice when someone needs help",
+        "Offer kindness"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El pingüino del corazón más cálido",
+          "Pip descubre cómo un pequeño gesto puede ayudar a un amigo.",
+          "Reconocer quién necesita ayuda y ofrecerla"
+        ],
+        "th": [
+          "เพนกวินหัวใจอบอุ่น",
+          "พิปพบว่าความช่วยเหลือเล็ก ๆ ทำให้เพื่อนอบอุ่นใจได้",
+          "สังเกตผู้ที่ต้องการความช่วยเหลือและยื่นมือช่วย"
+        ],
+        "ja": [
+          "いちばん心のあたたかいペンギン",
+          "ピップは小さな親切が友だちの心をあたためると知ります。",
+          "困っている人に気づいて助ける"
+        ],
+        "zh-CN": [
+          "最暖心的小企鹅",
+          "皮普发现小小的善举也能温暖朋友的心。",
+          "留意他人的需要并主动帮助"
+        ]
+      },
+      "id": "ep15",
+      "chapterId": "kindness"
+    },
+    {
+      "number": 16,
+      "character": "Dino",
+      "title": "The Dinosaur Who Learned to Say Sorry",
+      "description": "When a little mistake upsets a friend, Dino has to find the words to make things right. Follow the young dinosaur as he learns what a thoughtful apology can mean.",
+      "learningThemes": [
+        "Apologize sincerely",
+        "Repair mistakes"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El dinosaurio que aprendió a pedir perdón",
+          "Dino busca cómo arreglar un error que entristeció a un amigo.",
+          "Pedir perdón con sinceridad y reparar errores"
+        ],
+        "th": [
+          "ไดโนเสาร์ที่เรียนรู้คำว่าขอโทษ",
+          "ไดโนหาทางแก้ไขเมื่อความผิดพลาดทำให้เพื่อนเสียใจ",
+          "ขอโทษอย่างจริงใจและแก้ไขความผิดพลาด"
+        ],
+        "ja": [
+          "ごめんなさいを覚えた恐竜",
+          "ディノは友だちを悲しませた失敗をどう直せるか考えます。",
+          "心から謝り、失敗を直す"
+        ],
+        "zh-CN": [
+          "学会说对不起的小恐龙",
+          "迪诺犯了个小错误，让朋友难过，他开始想办法弥补。",
+          "真诚道歉并弥补过错"
+        ]
+      },
+      "id": "ep16",
+      "chapterId": "kindness"
+    },
+    {
+      "number": 17,
+      "character": "Milo",
+      "title": "The Little Monster Who Didn't Fit In",
+      "description": "Milo wonders where he belongs when he feels different from everyone else. A gentle woodland adventure gives him and his new friends a chance to see one another differently.",
+      "learningThemes": [
+        "Welcome differences",
+        "Help others feel included"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El monstruito que no encajaba",
+          "Milo se siente diferente y aprende con sus amigos a valorar lo que los hace únicos.",
+          "Aceptar diferencias e incluir a los demás"
+        ],
+        "th": [
+          "เจ้าตัวน้อยที่รู้สึกไม่เข้าพวก",
+          "ไมโลรู้สึกแตกต่างและเรียนรู้กับเพื่อนว่าความแตกต่างมีคุณค่า",
+          "ยอมรับความแตกต่างและชวนคนอื่นเข้าร่วม"
+        ],
+        "ja": [
+          "なじめなかった小さなモンスター",
+          "ミロは新しい友だちと、お互いの違いを大切にすることを学びます。",
+          "違いを受け入れ、仲間に迎える"
+        ],
+        "zh-CN": [
+          "觉得格格不入的小怪兽",
+          "米洛和新朋友一起发现，每个人的不同都值得珍惜。",
+          "接纳差异，让别人融入"
+        ]
+      },
+      "id": "ep17",
+      "chapterId": "kindness"
+    },
+    {
+      "number": 18,
+      "character": "Maple and Brook",
+      "title": "The Bridge Built by Two Friends",
+      "description": "Maple and Brook want to get across a little stream. The two friends bring different ideas to their bridge-building project and find out what they can do together.",
+      "learningThemes": [
+        "Share ideas",
+        "Work as a team"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El puente que construyeron dos amigos",
+          "Maple y Brook reúnen sus ideas para construir un puente.",
+          "Compartir ideas y trabajar en equipo"
+        ],
+        "th": [
+          "สะพานที่เพื่อนสองคนสร้าง",
+          "เมเปิลกับบรู๊คนำความคิดของทั้งคู่มาสร้างสะพาน",
+          "แบ่งปันความคิดและร่วมมือกัน"
+        ],
+        "ja": [
+          "ふたりの友だちが作った橋",
+          "メープルとブルックはアイデアを出し合い、橋を作ります。",
+          "考えを出し合い、協力する"
+        ],
+        "zh-CN": [
+          "两个朋友搭的桥",
+          "梅普尔和布鲁克把各自的点子结合起来搭一座桥。",
+          "分享想法并团队合作"
+        ]
+      },
+      "id": "ep18",
+      "chapterId": "kindness"
+    },
+    {
+      "number": 19,
+      "character": "Toby",
+      "title": "The Turtle Who Never Gave Up",
+      "description": "Toby sets out to do something that takes practice. When the task feels tricky, the little turtle tries another way and learns when to ask a friend for help.",
+      "learningThemes": [
+        "Keep trying",
+        "Ask for help"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La tortuga que nunca se rindió",
+          "Toby intenta otra manera cuando una tarea se complica y aprende a pedir ayuda.",
+          "Perseverar y pedir ayuda"
+        ],
+        "th": [
+          "เต่าน้อยที่ไม่ยอมแพ้",
+          "เมื่อเจองานที่ยาก โทบี้ลองวิธีใหม่และหัดขอความช่วยเหลือ",
+          "พยายามต่อไปและรู้จักขอความช่วยเหลือ"
+        ],
+        "ja": [
+          "あきらめなかったカメ",
+          "トビーは難しいことに別の方法を試し、助けを求めます。",
+          "粘り強く取り組み、助けを求める"
+        ],
+        "zh-CN": [
+          "从不放弃的小乌龟",
+          "托比遇到难题时尝试新方法，也学会请朋友帮忙。",
+          "坚持尝试并主动求助"
+        ]
+      },
+      "id": "ep19",
+      "chapterId": "growing-up"
+    },
+    {
+      "number": 20,
+      "character": "Rory",
+      "title": "The Raccoon and the Missing Blueberries",
+      "description": "Some blueberries have gone missing, and Rory has something important to share. The little raccoon discovers what it feels like to tell the truth and take responsibility.",
+      "learningThemes": [
+        "Tell the truth",
+        "Take responsibility"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "El mapache y los arándanos desaparecidos",
+          "Al desaparecer unos arándanos, Rory aprende a decir la verdad.",
+          "Decir la verdad y asumir responsabilidades"
+        ],
+        "th": [
+          "แร็กคูนกับบลูเบอร์รีที่หายไป",
+          "เมื่อบลูเบอร์รีหายไป รอรีได้เรียนรู้ที่จะพูดความจริง",
+          "พูดความจริงและรับผิดชอบ"
+        ],
+        "ja": [
+          "アライグマと消えたブルーベリー",
+          "ブルーベリーがなくなり、ローリーは本当のことを話す大切さを学びます。",
+          "正直に話し、責任を持つ"
+        ],
+        "zh-CN": [
+          "浣熊和不见的蓝莓",
+          "蓝莓不见了，罗里学着说出真相。",
+          "诚实并承担责任"
+        ]
+      },
+      "id": "ep20",
+      "chapterId": "growing-up"
+    },
+    {
+      "number": 21,
+      "character": "Cleo",
+      "title": "The Kitten and the Sleepy Toys",
+      "description": "Cleo has had a wonderful day playing, but her toys are still scattered about. A cozy bedtime routine helps the kitten give each favorite toy a place to rest.",
+      "learningThemes": [
+        "Care for belongings",
+        "Practice tidying up"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La gatita y los juguetes dormilones",
+          "Antes de dormir, Cleo le busca un lugar a cada juguete.",
+          "Cuidar las pertenencias y ordenar"
+        ],
+        "th": [
+          "ลูกแมวกับของเล่นง่วงนอน",
+          "ก่อนเข้านอน คลีโอหาที่พักให้ของเล่นทุกชิ้น",
+          "ดูแลของใช้และฝึกเก็บของ"
+        ],
+        "ja": [
+          "子ねことねむたいおもちゃ",
+          "眠る前にクレオはおもちゃを一つずつ片づけます。",
+          "持ち物を大切にして片づける"
+        ],
+        "zh-CN": [
+          "小猫和困倦的玩具",
+          "睡觉前，克莉奥把每件玩具放回自己的位置。",
+          "爱惜物品并练习整理"
+        ]
+      },
+      "id": "ep21",
+      "chapterId": "growing-up"
+    },
+    {
+      "number": 22,
+      "character": "Olive",
+      "title": "The Little Owl Who Learned to Say No",
+      "description": "Olive wants to be kind, even when something doesn’t feel right to her. The little owl practices listening to her feelings and finding gentle, clear words for her own boundaries.",
+      "learningThemes": [
+        "Notice personal boundaries",
+        "Say no kindly and clearly"
+      ],
+      "cover": null,
+      "youtubeId": null,
+      "status": "coming_soon",
+      "narrationLanguage": "en",
+      "translationSource": "catalog",
+      "translations": {
+        "es": [
+          "La lechucita que aprendió a decir no",
+          "Olive escucha sus sentimientos y practica decir no con claridad y amabilidad.",
+          "Reconocer los límites y decir no con respeto"
+        ],
+        "th": [
+          "นกฮูกน้อยที่เรียนรู้การปฏิเสธ",
+          "โอลีฟฟังความรู้สึกของตัวเองและฝึกพูดว่าไม่อย่างสุภาพ",
+          "รู้จักขอบเขตของตัวเองและปฏิเสธอย่างชัดเจน"
+        ],
+        "ja": [
+          "いやと言えるようになったフクロウ",
+          "オリーブは自分の気持ちを聞き、やさしくはっきりと断る練習をします。",
+          "自分の境界に気づき、丁寧に断る"
+        ],
+        "zh-CN": [
+          "学会说不的小猫头鹰",
+          "奥莉芙倾听自己的感受，练习温和而清楚地说不。",
+          "认识个人界限并礼貌拒绝"
+        ]
+      },
+      "id": "ep22",
+      "chapterId": "growing-up"
+    }
+  ],
+  "interface": {
+    "tagline": {
+      "en": "Little stories. Big lessons. Beautiful dreams.",
+      "es": "Pequeños cuentos. Grandes lecciones. Dulces sueños.",
+      "th": "นิทานเรื่องเล็ก บทเรียนยิ่งใหญ่ ฝันสวยงาม",
+      "ja": "小さなお話、大切な学び、すてきな夢。",
+      "zh-CN": "小故事，大道理，好梦相伴。"
+    },
+    "intro": {
+      "en": "Join Momo and Bibi on magical bedtime adventures filled with gentle storytelling, lovable characters, and meaningful lessons about feelings, kindness, and growing with confidence.",
+      "es": "Acompaña a Momo y Bibi antes de dormir con cuentos tiernos y aventuras sobre las emociones, la bondad y la confianza.",
+      "th": "ออกผจญภัยก่อนนอนกับโมโม่และบีบี้ ผ่านนิทานอ่อนโยนเรื่องความรู้สึก ความเมตตา และการเติบโตอย่างมั่นใจ",
+      "ja": "モモとビビと一緒に、気持ちややさしさ、自信を学ぶおやすみの冒険に出かけましょう。",
+      "zh-CN": "与莫莫和比比一起踏上温柔的睡前冒险，认识情绪、学习善良，自信成长。"
+    },
+    "audience": {
+      "en": "Ages 3–7 · Free to watch on our website",
+      "es": "De 3 a 7 años · Gratis en nuestro sitio web",
+      "th": "สำหรับเด็ก 3–7 ปี · ดูฟรีบนเว็บไซต์ของเรา",
+      "ja": "3〜7歳向け · ウェブサイトで無料視聴",
+      "zh-CN": "适合3–7岁 · 可在本站免费观看"
+    },
+    "all": {
+      "en": "All Stories",
+      "es": "Todos los cuentos",
+      "th": "นิทานทั้งหมด",
+      "ja": "すべてのお話",
+      "zh-CN": "全部故事"
+    },
+    "featured": {
+      "en": "Latest story",
+      "es": "Último cuento",
+      "th": "นิทานเรื่องล่าสุด",
+      "ja": "最新のお話",
+      "zh-CN": "最新故事"
+    },
+    "soon": {
+      "en": "Coming Soon",
+      "es": "Próximamente",
+      "th": "เร็ว ๆ นี้",
+      "ja": "近日公開",
+      "zh-CN": "即将推出"
+    },
+    "learn": {
+      "en": "What children learn",
+      "es": "Qué aprenden los niños",
+      "th": "สิ่งที่เด็ก ๆ จะได้เรียนรู้",
+      "ja": "子どもが学ぶこと",
+      "zh-CN": "孩子能学到什么"
+    },
+    "youtube": {
+      "en": "Watch on YouTube",
+      "es": "Ver en YouTube",
+      "th": "ดูบน YouTube",
+      "ja": "YouTubeで見る",
+      "zh-CN": "在 YouTube 上观看"
+    },
+    "parentHeading": {
+      "en": "For parents",
+      "es": "Para familias",
+      "th": "สำหรับผู้ปกครอง",
+      "ja": "保護者の方へ",
+      "zh-CN": "家长信息"
+    },
+    "parentInfo": {
+      "en": "Pick a chapter that fits your child’s day. After the story, ask which moment they remember or how a character felt.",
+      "es": "Elige un capítulo para el momento de tu hijo. Después del cuento, pregúntale qué recuerda o cómo se sintió un personaje.",
+      "th": "เลือกบทให้เหมาะกับลูก หลังฟังนิทาน ลองถามว่าจำฉากไหนได้หรือตัวละครรู้สึกอย่างไร",
+      "ja": "お子さまの一日に合う章を選び、お話の後に覚えている場面や登場人物の気持ちを聞いてみましょう。",
+      "zh-CN": "选择适合孩子当天心情的章节。看完后，问问孩子记得哪个片段，或者人物有什么感受。"
+    },
+    "playInfo": {
+      "en": "Choose the red play button to watch here. The published stories are narrated in English.",
+      "es": "Pulsa el botón rojo para ver el cuento aquí. Los cuentos publicados están narrados en inglés.",
+      "th": "กดปุ่มเล่นสีแดงเพื่อดูที่นี่ นิทานที่เผยแพร่แล้วบรรยายเป็นภาษาอังกฤษ",
+      "ja": "赤い再生ボタンでここから視聴できます。公開中のお話は英語のナレーションです。",
+      "zh-CN": "点击红色播放按钮即可在本站观看。已发布的故事使用英语旁白。"
+    }
+  }
+}
+

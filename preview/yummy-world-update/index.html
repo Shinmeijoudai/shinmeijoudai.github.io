@@ -14,12 +14,10 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" as="image" href="/assets/img/hero.webp">
-<link rel="stylesheet" href="/assets/site.css?v=20261213-tv-original-ratio">
+<link rel="stylesheet" href="/assets/site.css?v=20261214-header-tight">
 <link rel="stylesheet" href="/assets/immersive.css?v=20261126-immersive">
 <link rel="stylesheet" href="/assets/dreamy-beta.css?v=20261211-beta">
-<link rel="stylesheet" href="/assets/game-previews.css?v=20261214">
-<link rel="stylesheet" href="/assets/yummy-world.css?v=20261214">
-<meta name="robots" content="noindex,nofollow"></head>
+<link rel="stylesheet" href="/assets/game-previews.css?v=20261214-final"><link rel="stylesheet" href="/assets/yummy-world.css?v=20261214-final"><meta name="robots" content="noindex,nofollow"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
@@ -40,12 +38,14 @@
       <img src="/assets/img/momo-face.webp" alt="" width="52" height="52">
       <span><span class="brand-name">Momo <span>Kids</span> Lab</span><span class="brand-tag">PLAY · LEARN · GROW</span></span>
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="main-nav-links">
       <a href="#games">Games</a>
       <a href="#meet-momo">Meet Momo</a>
-      <a href="/bedtime-story/">Bedtime Story</a>
+      <a href="/bedtime-story/">Bedtime Stories</a>
+      <a href="#momo-music">Music</a>
       <a href="#parents">For Parents</a>
       <a href="#contact">Contact</a>
+      <button class="btn btn-sun nav-mobile-register" type="button" data-open-news>Register</button>
     </div>
     <button class="btn btn-sun" type="button" data-open-news>Register</button>
     <label class="language-picker"><span aria-hidden="true">🌐</span><select id="site-language" aria-label="Choose language">
@@ -55,6 +55,7 @@
       <option value="zh-CN" lang="zh-CN">简体中文</option>
       <option value="ja" lang="ja">日本語</option>
     </select></label>
+    <button class="nav-menu-toggle" type="button" aria-controls="main-nav-links" aria-expanded="false" aria-label="Open menu"><span class="menu-icon" aria-hidden="true"></span></button>
   </nav>
 
   <div class="hero-copy">
@@ -109,6 +110,22 @@
   </div>
 </section>
 
+
+<section id="momo-music" class="momo-music-section" aria-labelledby="momo-music-heading">
+  <div class="wrap">
+    <div class="momo-music-card">
+      <div class="momo-music-visual" aria-hidden="true"><img src="/assets/img/momo-friends.webp" alt="" loading="lazy" width="220" height="160"></div>
+      <div class="momo-music-copy">
+        <span class="eyebrow">Music with Momo &amp; Bibi ♪</span>
+        <h2 id="momo-music-heading">Learn &amp; Sing with Momo and Bibi</h2>
+        <p>Playful songs and little learning adventures. Explore the Momo Kids Lab album on Suno!</p>
+        <a class="btn btn-sun momo-music-link" href="https://suno.com/album/20324673-e6bd-40e1-9740-e5704691c61b" target="_blank" rel="noopener noreferrer" aria-label="Listen to the Momo Kids Lab album on Suno (opens Suno)">♫ Listen to Our Songs on Suno</a>
+        <p class="momo-music-note">Opens Suno in a new tab. Suno may ask listeners to sign in.</p>
+
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="games" class="sec games">
   <div class="wrap games-inner">
@@ -325,9 +342,9 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
   placeBubble();
 })();
 </script>
-<script src="/assets/yummy-copy.js?v=20261214" defer></script>
-<script src="/assets/languages-review.js?v=20261214-yummy" defer></script>
-<script src="/assets/site-music-review.js?v=20261214-media" defer></script>
+<script src="/assets/yummy-copy.js?v=20261214-final" defer></script>
+<script src="/assets/languages-review.js?v=20261214-library-final" defer></script>
+<script src="/assets/site-music-review.js?v=20261214-media-final" defer></script>
 <dialog class="pop-dialog" id="news-dialog" aria-labelledby="news-title">
 <div class="pop-card">
 <button class="pop-close" type="button" data-news-close aria-label="Close">×</button>
@@ -357,10 +374,9 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
 <script src="/assets/news-popup.js?v=20261202-platform-testing" defer></script>
 <script src="/assets/dreamy-beta.js?v=20261211-limited-tester" defer></script>
 <script src="/assets/trailer-motion.js?v=20261211-click-motion" defer></script>
-<script src="/assets/momo-tv-review.js?v=20261214-media" defer></script>
-<script src="/assets/game-previews.js?v=20261214" defer></script>
-<script src="/assets/yummy-dialog.js?v=20261214" defer></script>
-</body>
+<script src="/assets/momo-tv-review.js?v=20261214-media-final" defer></script>
+<script src="/assets/mobile-nav.js?v=20261214-mobile-menu" defer></script>
+<script src="/assets/game-previews.js?v=20261214-final" defer></script><script src="/assets/yummy-dialog.js?v=20261214-final" defer></script></body>
 </html>
 
 

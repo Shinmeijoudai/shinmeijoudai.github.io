@@ -1,0 +1,47 @@
+.bedtime-page {background:linear-gradient(160deg,#15163f 0,#242054 900px,#eee8fb 1260px,#fff6e8 100%);}
+.bedtime-main {max-width:1120px;}
+.bedtime-main .bedtime-art {width:min(100%,780px);display:block;}
+.bedtime-main h1,.chapter-intro,.chapter-intro h2 {color:#fff3d4;text-shadow:0 2px 12px #150e35;}
+.bedtime-main .chapter-intro p {max-width:62ch;}
+.bedtime-main .chapter-audience {font-weight:700;font-size:1rem;}
+.chapter-filter {display:flex;gap:.5rem;max-width:100%;overflow-x:auto;padding:.75rem .5rem;scroll-padding-inline:.5rem;justify-content:safe center;border-radius:1rem;background:#201b43;}
+.chapter-filter button {flex:0 0 auto;min-height:44px;cursor:pointer;border:1px solid #9c8dcb;background:#34275d;color:#fff;padding:.55rem .95rem;border-radius:999px;font:inherit;font-weight:700;}
+.chapter-filter button[aria-pressed=true] {background:#ffdf8c;color:#251d3d;border-color:#ffdf8c;}
+.chapter-filter button:focus-visible,.chapter-featured a:focus-visible,.chapter-watch:focus-visible {outline:3px solid #1c7ccf;outline-offset:3px;}
+.chapter-featured {margin:1rem 0 1.75rem;padding:1rem;background:#fff1c2;border:1px solid #c99842;border-radius:1rem;color:#3a285b;}
+.chapter-featured strong {margin-right:.55rem;}
+.chapter-featured a,.chapter-watch {color:#542784;text-decoration:underline;text-underline-offset:.22em;}
+.bedtime-chapter {--chapter-color:#e5d6f8;margin:1.5rem 0;padding:clamp(.8rem,2vw,1.6rem);background:#fbf8ff;border:2px solid var(--chapter-color);border-radius:1.4rem;}
+.bedtime-chapter[hidden] {display:none;}
+.bedtime-chapter>header {padding:.8rem;background:var(--chapter-color);border-radius:1rem;}
+.bedtime-chapter>header h2 {color:#3d285c;margin:.25rem 0 .5rem;}
+.bedtime-chapter>header p {margin:0 auto .25rem;font-size:1rem;color:#3d3150;max-width:66ch;}
+.accent-gold {--chapter-color:#f9e3a9;}
+.accent-sky {--chapter-color:#d7edfa;}
+.accent-rose {--chapter-color:#f8dce8;}
+.accent-mint {--chapter-color:#d5efdf;}
+.bedtime-chapter .story-grid {margin:1.2rem 0 0;gap:1.25rem;}
+.bedtime-chapter .story-card h3 {margin:0;color:#432b65;font-size:clamp(1.2rem,2.65vw,1.65rem);line-height:1.22;scroll-margin-top:6rem;}
+.bedtime-chapter .story-lesson {background:var(--chapter-color);color:#3e2b55;}
+.story-preview,.bedtime-chapter .story-player {position:relative;aspect-ratio:16/9;overflow:hidden;}
+.story-preview img {object-fit:cover;}
+.story-placeholder {display:grid;place-items:center;height:100%;font-size:clamp(3rem,9vw,6rem);background:radial-gradient(ellipse at center,#5b437c,#252048);color:#ffdf8c;}
+.chapter-soon {position:absolute;right:.65rem;bottom:.65rem;background:#fff5dc;color:#4b2a65;padding:.4rem .7rem;border-radius:999px;font-weight:700;}
+.chapter-upcoming-title {grid-column:1/-1;margin:.25rem 0 0;text-align:left;color:#523674;}
+.chapter-watch {display:inline-flex;align-items:center;min-height:44px;}
+.chapter-parent {padding:1rem;background:#fbf8ff;border:1px solid #ded1ef;border-radius:1.25rem;margin-bottom:1.5rem;color:#3e3056;}
+.chapter-parent p {font-size:1rem;margin:.5rem auto;max-width:65ch;}
+@media(max-width:640px) {
+  .bedtime-chapter .story-body {padding:1rem;}
+  .chapter-filter {justify-content:flex-start;}
+  .bedtime-main .story-description {font-size:1rem;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .bedtime-main * {scroll-behavior:auto!important;transition:none!important;}
+}
+
+
+@media(min-width:1100px){.bedtime-chapter .story-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:641px) and (max-width:1099px){.bedtime-chapter .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.bedtime-chapter .story-grid{grid-template-columns:1fr}}
+.story-card .story-player iframe{width:100%;height:100%}.story-card .story-close{position:absolute;right:8px;top:8px;z-index:2;width:44px;height:44px;background:white;border:2px solid #d8c8eb;border-radius:50%;font-size:26px;color:#34204e;cursor:pointer}.story-player-error{position:absolute;inset:auto 8px 8px;background:#fff;padding:10px;border-radius:10px;color:#35214f;font-size:15px}

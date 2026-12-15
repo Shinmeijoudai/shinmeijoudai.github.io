@@ -35,3 +35,4 @@ document.addEventListener('momo-language-change',translate);
 new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 translate();
 })();
+
