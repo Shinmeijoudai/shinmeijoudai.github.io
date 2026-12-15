@@ -48,7 +48,7 @@ def card(e, chapter):
     return f"""<article class="story-card" aria-labelledby="{episode}-title" data-status="{e['status']}">
 {player}
 <div class="story-body"><div class="story-episode-row"><span class="story-episode">EP.{num}</span>{action}</div>
-{heading}{desc}<div class="story-lesson">{label('learn','strong')}{theme}</div>{fallback}
+{heading}{desc}<div class="story-lesson">{label('learn','strong')}<ul><li>{theme}</li><li>{label('discuss','span')}</li></ul></div>{fallback}
 </div></article>"""
 
 chapters=catalog['chapters']
@@ -81,7 +81,7 @@ generated='\n'.join([
     f'<nav class="chapter-filter" aria-label="Story chapters">{"".join(filters)}</nav>',
     f'<aside class="chapter-featured">{label("featured","strong")} {featured_title}</aside>',
     *sections,
-    f'<section class="chapter-parent">{label("parentHeading","h2")}{label("parentInfo","p")}{label("playInfo","p")}</section>',
+    f'<section class="chapter-parent">{label("parentHeading","h2")}{label("parentInfo","p")}{label("playInfo","p")}{label("privacy","p")}</section>',
 ])
 data={'@context':'https://schema.org','@type':'ItemList','name':'Sweet Dreams with Momo','itemListElement':[{'@type':'ListItem','position':e['number'],'name':e['title'],'url':'https://momokidslab.com/bedtime-story/#'+e['id']+'-title'} for e in episodes]}
 source,count=re.subn(r'(?s)(<!-- catalog:start -->).*?(<!-- catalog:end -->)',lambda m:m[1]+'\n'+generated+'\n'+m[2],source)

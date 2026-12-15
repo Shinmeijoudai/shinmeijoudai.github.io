@@ -183,7 +183,15 @@
       "translationSource": "website dictionary",
       "id": "ep01",
       "chapterId": "emotional-learning",
-      "youtubeUrl": "https://www.youtube.com/watch?v=3wISfxsVHcs"
+      "youtubeUrl": "https://www.youtube.com/watch?v=3wISfxsVHcs",
+      "duration": null,
+      "coverAlt": "The Little Star Who Couldn’t Sleep",
+      "publicationStatus": "published",
+      "translationStatus": "existing website dictionary",
+      "whatChildrenLearn": [
+        "Relaxation, bedtime routines & emotional comfort.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 2,
@@ -201,7 +209,15 @@
       "translationSource": "website dictionary",
       "id": "ep02",
       "chapterId": "emotional-learning",
-      "youtubeUrl": "https://www.youtube.com/watch?v=8VL1JGGprlU"
+      "youtubeUrl": "https://www.youtube.com/watch?v=8VL1JGGprlU",
+      "duration": null,
+      "coverAlt": "The Little Cloud Who Was Afraid to Rain",
+      "publicationStatus": "published",
+      "translationStatus": "existing website dictionary",
+      "whatChildrenLearn": [
+        "Understanding feelings & emotional expression.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 3,
@@ -219,7 +235,15 @@
       "translationSource": "website dictionary",
       "id": "ep03",
       "chapterId": "emotional-learning",
-      "youtubeUrl": "https://www.youtube.com/watch?v=VDavsR5huZ0"
+      "youtubeUrl": "https://www.youtube.com/watch?v=VDavsR5huZ0",
+      "duration": null,
+      "coverAlt": "The Little Dragon with a Big Feeling",
+      "publicationStatus": "published",
+      "translationStatus": "existing website dictionary",
+      "whatChildrenLearn": [
+        "Managing anger & big emotions.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 4,
@@ -237,7 +261,15 @@
       "translationSource": "website dictionary",
       "id": "ep04",
       "chapterId": "emotional-learning",
-      "youtubeUrl": "https://www.youtube.com/watch?v=xc6qjyKdIU4"
+      "youtubeUrl": "https://www.youtube.com/watch?v=xc6qjyKdIU4",
+      "duration": null,
+      "coverAlt": "The Bunny Who Was Afraid of the Dark",
+      "publicationStatus": "published",
+      "translationStatus": "existing website dictionary",
+      "whatChildrenLearn": [
+        "Overcoming fear & finding courage.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 5,
@@ -255,7 +287,15 @@
       "translationSource": "website dictionary",
       "id": "ep05",
       "chapterId": "emotional-learning",
-      "youtubeUrl": "https://www.youtube.com/watch?v=8xwmWb58vwI"
+      "youtubeUrl": "https://www.youtube.com/watch?v=8xwmWb58vwI",
+      "duration": null,
+      "coverAlt": "The Hedgehog Who Needed a Hug",
+      "publicationStatus": "published",
+      "translationStatus": "existing website dictionary",
+      "whatChildrenLearn": [
+        "Accepting sadness, empathy & emotional comfort.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 6,
@@ -273,7 +313,15 @@
       "translationSource": "website dictionary",
       "id": "ep06",
       "chapterId": "emotional-learning",
-      "youtubeUrl": "https://www.youtube.com/watch?v=wrSPtbHETv4"
+      "youtubeUrl": "https://www.youtube.com/watch?v=wrSPtbHETv4",
+      "duration": null,
+      "coverAlt": "The Frog Who Wanted Butterfly Wings",
+      "publicationStatus": "published",
+      "translationStatus": "existing website dictionary",
+      "whatChildrenLearn": [
+        "Self-acceptance, self-worth & self-love.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 7,
@@ -313,7 +361,15 @@
       },
       "id": "ep07",
       "chapterId": "gratitude",
-      "youtubeUrl": "https://www.youtube.com/watch?v=2WlC_7BdkIU"
+      "youtubeUrl": "https://www.youtube.com/watch?v=2WlC_7BdkIU",
+      "duration": null,
+      "coverAlt": "The Bear Who Always Wanted More",
+      "publicationStatus": "published",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Gratitude, appreciation, sharing, and contentment.",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 8,
@@ -352,7 +408,15 @@
         ]
       },
       "id": "ep08",
-      "chapterId": "gratitude"
+      "chapterId": "gratitude",
+      "duration": null,
+      "coverAlt": "The Little Jar of Thank-Yous",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Notice everyday kindness, Say thank you",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 9,
@@ -391,7 +455,15 @@
         ]
       },
       "id": "ep09",
-      "chapterId": "gratitude"
+      "chapterId": "gratitude",
+      "duration": null,
+      "coverAlt": "The Acorn That Was Worth More Than Gold",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Treasure memories, Appreciate meaningful gifts",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 10,
@@ -430,7 +502,15 @@
         ]
       },
       "id": "ep10",
-      "chapterId": "gratitude"
+      "chapterId": "gratitude",
+      "duration": null,
+      "coverAlt": "The Garden That Said Thank You",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Appreciate nature, Care for living things",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 11,
@@ -469,7 +549,15 @@
         ]
       },
       "id": "ep11",
-      "chapterId": "manners"
+      "chapterId": "manners",
+      "duration": null,
+      "coverAlt": "The Fox and the Three Magic Words",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Say please, thank you, and sorry, Respect others’ answers",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 12,
@@ -508,7 +596,15 @@
         ]
       },
       "id": "ep12",
-      "chapterId": "manners"
+      "chapterId": "manners",
+      "duration": null,
+      "coverAlt": "The Duckling Who Couldn't Wait",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Practice patience, Take turns",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 13,
@@ -547,7 +643,15 @@
         ]
       },
       "id": "ep13",
-      "chapterId": "manners"
+      "chapterId": "manners",
+      "duration": null,
+      "coverAlt": "The Elephant Who Forgot to Listen",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Listen closely, Make room for others to speak",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 14,
@@ -586,7 +690,15 @@
         ]
       },
       "id": "ep14",
-      "chapterId": "manners"
+      "chapterId": "manners",
+      "duration": null,
+      "coverAlt": "The Moonlight Tea Party",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Practice considerate manners, Respect differences",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 15,
@@ -625,7 +737,15 @@
         ]
       },
       "id": "ep15",
-      "chapterId": "kindness"
+      "chapterId": "kindness",
+      "duration": null,
+      "coverAlt": "The Penguin with the Warmest Heart",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Notice when someone needs help, Offer kindness",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 16,
@@ -664,7 +784,15 @@
         ]
       },
       "id": "ep16",
-      "chapterId": "kindness"
+      "chapterId": "kindness",
+      "duration": null,
+      "coverAlt": "The Dinosaur Who Learned to Say Sorry",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Apologize sincerely, Repair mistakes",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 17,
@@ -703,7 +831,15 @@
         ]
       },
       "id": "ep17",
-      "chapterId": "kindness"
+      "chapterId": "kindness",
+      "duration": null,
+      "coverAlt": "The Little Monster Who Didn't Fit In",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Welcome differences, Help others feel included",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 18,
@@ -742,7 +878,15 @@
         ]
       },
       "id": "ep18",
-      "chapterId": "kindness"
+      "chapterId": "kindness",
+      "duration": null,
+      "coverAlt": "The Bridge Built by Two Friends",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Share ideas, Work as a team",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 19,
@@ -781,7 +925,15 @@
         ]
       },
       "id": "ep19",
-      "chapterId": "growing-up"
+      "chapterId": "growing-up",
+      "duration": null,
+      "coverAlt": "The Turtle Who Never Gave Up",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Keep trying, Ask for help",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 20,
@@ -820,7 +972,15 @@
         ]
       },
       "id": "ep20",
-      "chapterId": "growing-up"
+      "chapterId": "growing-up",
+      "duration": null,
+      "coverAlt": "The Raccoon and the Missing Blueberries",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Tell the truth, Take responsibility",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 21,
@@ -859,7 +1019,15 @@
         ]
       },
       "id": "ep21",
-      "chapterId": "growing-up"
+      "chapterId": "growing-up",
+      "duration": null,
+      "coverAlt": "The Kitten and the Sleepy Toys",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Care for belongings, Practice tidying up",
+        "Talk together about the character’s choices and feelings."
+      ]
     },
     {
       "number": 22,
@@ -898,7 +1066,15 @@
         ]
       },
       "id": "ep22",
-      "chapterId": "growing-up"
+      "chapterId": "growing-up",
+      "duration": null,
+      "coverAlt": "The Little Owl Who Learned to Say No",
+      "publicationStatus": "coming_soon",
+      "translationStatus": "five languages in catalog",
+      "whatChildrenLearn": [
+        "Notice personal boundaries, Say no kindly and clearly",
+        "Talk together about the character’s choices and feelings."
+      ]
     }
   ],
   "interface": {
@@ -978,7 +1154,20 @@
       "th": "กดปุ่มเล่นสีแดงเพื่อดูที่นี่ นิทานที่เผยแพร่แล้วบรรยายเป็นภาษาอังกฤษ",
       "ja": "赤い再生ボタンでここから視聴できます。公開中のお話は英語のナレーションです。",
       "zh-CN": "点击红色播放按钮即可在本站观看。已发布的故事使用英语旁白。"
+    },
+    "privacy": {
+      "en": "Videos are hosted by YouTube and load after you press Play. An internet connection is needed; YouTube privacy practices and advertising may apply.",
+      "es": "Los vídeos se alojan en YouTube y se cargan al pulsar reproducir. Se necesita conexión a internet; pueden aplicarse las prácticas de privacidad y la publicidad de YouTube.",
+      "th": "วิดีโอให้บริการผ่าน YouTube และโหลดเมื่อกดเล่น ต้องใช้อินเทอร์เน็ต และอาจมีโฆษณาหรือการจัดการข้อมูลตามนโยบายของ YouTube",
+      "ja": "動画はYouTubeで配信され、再生を押した後に読み込まれます。インターネット接続が必要で、YouTubeのプライバシー方針や広告が適用される場合があります。",
+      "zh-CN": "视频由YouTube提供，按下播放后才会加载。需要联网，可能适用YouTube的隐私政策并显示广告。"
+    },
+    "discuss": {
+      "en": "Talk together about the character’s choices and feelings.",
+      "es": "Conversen sobre las decisiones y los sentimientos del personaje.",
+      "th": "พูดคุยด้วยกันเกี่ยวกับการตัดสินใจและความรู้สึกของตัวละคร",
+      "ja": "登場人物の選択や気持ちについて、一緒に話してみよう。",
+      "zh-CN": "一起聊聊角色的选择与感受。"
     }
   }
 }
-
