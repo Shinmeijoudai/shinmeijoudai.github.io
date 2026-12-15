@@ -15,3 +15,6 @@
  .gi-page svg.gi-custom-icon{flex:0 0 54px;width:54px;height:54px}
  .gi-page .gi-promises svg.gi-custom-icon{flex:0 0 32px;width:32px;height:32px}
 }
+
+/* On wide screens, show game details without navigating away or restarting BGM. */
+@media(min-width:768px){.game-details-dialog{width:min(1050px,calc(100% - 56px));height:min(90dvh,920px);max-height:90dvh;border-radius:24px;box-shadow:0 24px 72px #122e4880}.game-dialog-bar{border-radius:24px 24px 0 0}}
