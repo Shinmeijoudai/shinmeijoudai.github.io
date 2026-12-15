@@ -5,20 +5,13 @@
 @media(prefers-reduced-motion:reduce){.game-details-dialog[open]{animation:none}}
 
 
-/* Momo Kids Lab custom icons — approved icon sheet, 3 columns x 4 rows.
-   One lightweight sprite loads all 11 illustrations. */
-.gi-page .gi-icon-sprite{display:inline-block;box-sizing:border-box;flex:0 0 44px;width:44px;height:44px;border:0;border-radius:11px;background-color:transparent;background-image:url('/assets/img/icons/momo-yummy-icon-sprite.png');background-repeat:no-repeat;background-size:300% 400%;font-size:0;line-height:0}
-.gi-page .gi-icon-food{background-position:0% 0%}
-.gi-page .gi-icon-instructions{background-position:50% 0%}
-.gi-page .gi-icon-coordination{background-position:100% 0%}
-.gi-page .gi-icon-memory{background-position:0% 33.3333%}
-.gi-page .gi-icon-culture{background-position:50% 33.3333%}
-.gi-page .gi-icon-life{background-position:100% 33.3333%}
-.gi-page .gi-icon-no-ads{background-position:0% 66.6667%}
-.gi-page .gi-icon-no-subscriptions{background-position:50% 66.6667%}
-.gi-page .gi-icon-offline{background-position:100% 66.6667%}
-.gi-page .gi-icon-no-account{background-position:0% 100%}
-.gi-page .gi-icon-one-time{background-position:50% 100%}
-.gi-page .gi-promises .gi-icon-sprite{flex-basis:34px;width:34px;height:34px;border-radius:8px}
-.gi-page .gi-promises li{gap:8px}
-@media(max-width:767px){.gi-page .gi-benefits li{gap:8px}.gi-page .gi-icon-sprite{flex-basis:42px;width:42px;height:42px}.gi-page .gi-promises .gi-icon-sprite{flex-basis:30px;width:30px;height:30px}}
+/* Crisp Momo illustrations: scalable SVG symbols, not enlarged raster sprites. */
+.gi-page svg.gi-custom-icon{display:block;box-sizing:border-box;flex:0 0 54px;width:54px;height:54px;border:0;border-radius:0;background:transparent;color:inherit;overflow:visible}
+.gi-page .gi-benefits li{gap:13px}
+.gi-page .gi-promises li{gap:8px;align-items:center}
+.gi-page .gi-promises svg.gi-custom-icon{flex:0 0 34px;width:34px;height:34px;background:transparent}
+@media(max-width:767px){
+ .gi-page .gi-benefits li{gap:8px}
+ .gi-page svg.gi-custom-icon{flex:0 0 54px;width:54px;height:54px}
+ .gi-page .gi-promises svg.gi-custom-icon{flex:0 0 32px;width:32px;height:32px}
+}
