@@ -528,8 +528,8 @@
         "Respect others’ answers"
       ],
       "cover": "/assets/img/stories/ep11-cover.webp",
-      "youtubeId": null,
-      "status": "coming_soon",
+      "youtubeId": "iZDEBvYMudk",
+      "status": "published",
       "narrationLanguage": "en",
       "translationSource": "catalog",
       "translations": {
@@ -558,12 +558,14 @@
       "chapterId": "manners",
       "duration": null,
       "coverAlt": "The Fox and the Three Magic Words",
-      "publicationStatus": "coming_soon",
+      "publicationStatus": "published",
       "translationStatus": "five languages in catalog",
       "whatChildrenLearn": [
         "Say please, thank you, and sorry, Respect others’ answers",
         "Talk together about the character’s choices and feelings."
-      ]
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=iZDEBvYMudk",
+      "start": 0
     },
     {
       "number": 12,
@@ -574,9 +576,9 @@
         "Practice patience",
         "Take turns"
       ],
-      "cover": null,
-      "youtubeId": null,
-      "status": "coming_soon",
+      "cover": "https://i.ytimg.com/vi/a5_dh5oYYPo/hqdefault.jpg",
+      "youtubeId": "a5_dh5oYYPo",
+      "status": "published",
       "narrationLanguage": "en",
       "translationSource": "catalog",
       "translations": {
@@ -605,12 +607,14 @@
       "chapterId": "manners",
       "duration": null,
       "coverAlt": "The Duckling Who Couldn't Wait",
-      "publicationStatus": "coming_soon",
+      "publicationStatus": "published",
       "translationStatus": "five languages in catalog",
       "whatChildrenLearn": [
         "Practice patience, Take turns",
         "Talk together about the character’s choices and feelings."
-      ]
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=a5_dh5oYYPo",
+      "start": 0
     },
     {
       "number": 13,
@@ -621,9 +625,9 @@
         "Listen closely",
         "Make room for others to speak"
       ],
-      "cover": null,
-      "youtubeId": null,
-      "status": "coming_soon",
+      "cover": "https://i.ytimg.com/vi/P-JPrWp8XBM/hqdefault.jpg",
+      "youtubeId": "P-JPrWp8XBM",
+      "status": "published",
       "narrationLanguage": "en",
       "translationSource": "catalog",
       "translations": {
@@ -652,12 +656,14 @@
       "chapterId": "manners",
       "duration": null,
       "coverAlt": "The Elephant Who Forgot to Listen",
-      "publicationStatus": "coming_soon",
+      "publicationStatus": "published",
       "translationStatus": "five languages in catalog",
       "whatChildrenLearn": [
         "Listen closely, Make room for others to speak",
         "Talk together about the character’s choices and feelings."
-      ]
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=P-JPrWp8XBM",
+      "start": 0
     },
     {
       "number": 14,
