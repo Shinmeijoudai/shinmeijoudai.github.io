@@ -635,12 +635,6 @@ const translations = {
     "zh-CN": "隐私政策",
     "ja": "プライバシーポリシー"
   },
-  "Created by Pika Gallagher · Developed by Nontawat Kaewjeen": {
-    "es": "Creado por Pika Gallagher · Desarrollado por Nontawat Kaewjeen",
-    "th": "สร้างสรรค์โดย Pika Gallagher · พัฒนาโดย Nontawat Kaewjeen",
-    "zh-CN": "创作：Pika Gallagher · 开发：Nontawat Kaewjeen",
-    "ja": "制作：Pika Gallagher・開発：Nontawat Kaewjeen"
-  },
   "© 2026 Momo Kids Lab. All rights reserved.": {
     "es": "© 2026 Momo Kids Lab. Todos los derechos reservados.",
     "th": "© 2026 Momo Kids Lab สงวนลิขสิทธิ์",
@@ -1390,12 +1384,6 @@ const translations = {
     "th": "ลิขสิทธิ์ © 2026 Momo Kids Lab สงวนลิขสิทธิ์",
     "zh-CN": "版权所有 © 2026 Momo Kids Lab。保留所有权利。",
     "ja": "Copyright © 2026 Momo Kids Lab. 無断転載を禁じます。"
-  },
-  "Momo Math Island · Created by Pika Gallagher · Developed by Nontawat Kaewjeen · Published by Momo Kids Lab": {
-    "es": "Momo Math Island · Creado por Pika Gallagher · Desarrollado por Nontawat Kaewjeen · Publicado por Momo Kids Lab",
-    "th": "Momo Math Island · สร้างสรรค์โดย Pika Gallagher · พัฒนาโดย Nontawat Kaewjeen · เผยแพร่โดย Momo Kids Lab",
-    "zh-CN": "Momo Math Island · 创作：Pika Gallagher · 开发：Nontawat Kaewjeen · 发行：Momo Kids Lab",
-    "ja": "Momo Math Island · 制作：Pika Gallagher · 開発：Nontawat Kaewjeen · 発行：Momo Kids Lab"
   },
   "Momo Kids Lab Privacy Policy": {
     "es": "Política de privacidad de Momo Kids Lab",
