@@ -20,7 +20,7 @@ for(const[slug,g]of Object.entries(C.games)){
 const home=read('index.html');const w=wdom(home,'https://momokidslab.com/'),d=w.document;let mobile=true,scroll=1842;
 w.matchMedia=()=>({matches:mobile});Object.defineProperty(w,'scrollY',{get:()=>scroll});w.scrollTo=(x,y)=>{scroll=typeof x==='object'?x.top:y};w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};
 w.eval(read('assets/yummy-copy.js'));w.eval(read('assets/languages.js'));let registered=0;d.querySelector('[data-open-news][data-news-game]').addEventListener('click',()=>registered++);w.eval(read('assets/game-details.js'));
-const links=[...d.querySelectorAll('[data-game-details]')];assert.equal(links.length,4);assert.equal(d.querySelectorAll('.game-preview[data-preview-video]').length,3);
+const links=[...d.querySelectorAll('[data-game-details]')];assert.equal(links.length,4);assert.equal(d.querySelectorAll('.game-preview[data-preview-video]').length,4);
 for(const link of links){
  link.click();let modal=d.querySelector('.game-details-dialog');assert(modal.open);let frame=modal.querySelector('iframe');assert.equal(frame.getAttribute('src'),link.getAttribute('href')+'?dialog=1');assert.equal(d.body.style.position,'fixed');assert(w.history.state.momoGameDialog);assert.equal(w.history.scrollRestoration,'manual');
  modal.querySelector('.game-dialog-close').click();await tick();assert(!d.querySelector('.game-details-dialog'));assert.equal(d.body.style.position,'');assert.equal(scroll,1842);
@@ -30,7 +30,7 @@ w.dispatchEvent(new w.MessageEvent('message',{origin:w.location.origin,source:fr
 link.click();w.history.back();await tick();assert(!d.querySelector('.game-details-dialog'));w.history.forward();await tick();assert(d.querySelector('.game-details-dialog').open);w.history.back();await tick();
 mobile=false;const evt=new w.MouseEvent('click',{bubbles:true,cancelable:true});links[0].dispatchEvent(evt);assert.equal(evt.defaultPrevented,false);assert(!d.querySelector('.game-details-dialog'));
 results.push('All four mobile popups: shared page source, close, browser history, restored scroll/body, origin-checked registration handoff; desktop native navigation retained.');
-const ids=[...d.querySelectorAll('.game-preview')].map(e=>e.dataset.previewVideo);assert.deepEqual(ids,['8XTjZ3HhFVI','hiKnaeC-LvI','mo5wdbwEUOU']);
+const ids=[...d.querySelectorAll('.game-preview')].map(e=>e.dataset.previewVideo);assert.deepEqual(ids,['8XTjZ3HhFVI','hiKnaeC-LvI','J4voELIafNE','mo5wdbwEUOU']);
 const anchors=[...d.querySelectorAll('a')].map(a=>a.href);for(const target of['https://play.google.com/store/apps/details?id=com.momokidslab.momomathisland','https://play.google.com/store/apps/details?id=com.momokidslab.puzzleworld','https://testflight.apple.com/join/RrZvJymn','https://testflight.apple.com/join/wf2JP2ar'])assert(anchors.includes(target));assert(d.querySelector('[data-open-dreamy]'));assert(d.querySelector('#news-dialog'));assert(d.querySelector('a[href*="suno.com/album/"]'));
 results.push('Homepage preview IDs, centered cover buttons, store/TestFlight URLs, registration dialogs and Suno navigation retained.');
 w.close();for(const p of['assets/yummy-copy.js','assets/game-details.js','assets/game-previews.js'])new Function(read(p));
