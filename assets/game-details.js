@@ -12,7 +12,7 @@ if(inDialog){
 }
 const links=[...document.querySelectorAll('[data-game-details]')];if(!links.length)return;
 let dialog=null,frame=null,trigger=null,savedBody='',savedScroll=0,pendingRegistration=null,closing=false,savedRestoration='auto';
-function showRegistration(game){const target=game==='dreamy-puzzleland'?document.querySelector('[data-open-dreamy]'):game==='yummy-world'?document.querySelector('[data-open-news][data-news-game="Momo\'s Yummy World"]'):null;if(target){document.querySelector('dialog[open]')?.close();target.click();}}
+function showRegistration(game){const target=game==='dreamy-puzzleland'?document.querySelector('[data-open-dreamy]'):game==='yummy-world'?document.querySelector('[data-open-yummy]'):null;if(target){document.querySelector('dialog[open]')?.close();target.click();}}
 function restore(){if(!dialog)return;const d=dialog;dialog=null;frame=null;d.close();d.remove();document.body.style.cssText=savedBody;const restoreY=savedScroll,restoreMode=savedRestoration;window.scrollTo({left:0,top:restoreY,behavior:'instant'});trigger?.focus({preventScroll:true});requestAnimationFrame(()=>{if(!dialog){window.scrollTo({left:0,top:restoreY,behavior:'instant'});history.scrollRestoration=restoreMode;}});closing=false;if(pendingRegistration){const game=pendingRegistration;pendingRegistration=null;showRegistration(game);}}
 function close(){if(closing||!dialog)return;closing=true;if(history.state?.momoGameDialog)history.back();else restore();}
 function open(link,push){
