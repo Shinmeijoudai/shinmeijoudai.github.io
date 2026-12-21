@@ -1519,6 +1519,244 @@ const translations = {
   }
 };
 
+
+/* Pages added in December 2026: dedicated game catalog and updated privacy messaging. */
+Object.assign(translations,{
+  "Our Games": {
+    "es": "Nuestros juegos",
+    "th": "เกมของเรา",
+    "zh-CN": "我们的游戏",
+    "ja": "ゲーム一覧"
+  },
+  "Play · Learn · Explore": {
+    "es": "Juega · Aprende · Explora",
+    "th": "เล่น · เรียนรู้ · สำรวจ",
+    "zh-CN": "玩耍 · 学习 · 探索",
+    "ja": "遊ぶ · 学ぶ · 探検する"
+  },
+  "Fun learning adventures for ages 3+ and the whole family 💛": {
+    "es": "Divertidas aventuras educativas para mayores de 3 años y toda la familia 💛",
+    "th": "ผจญภัยเรียนรู้อย่างสนุกสำหรับวัย 3 ปีขึ้นไปและทุกคนในครอบครัว 💛",
+    "zh-CN": "适合3岁以上孩子和全家人的趣味学习冒险 💛",
+    "ja": "3歳以上のお子さまと家族で楽しめる学びの冒険 💛"
+  },
+  "100% Offline Games": {
+    "es": "Juegos 100 % sin conexión",
+    "th": "เกมออฟไลน์ 100%",
+    "zh-CN": "100% 离线游戏",
+    "ja": "完全オフラインゲーム"
+  },
+  "Play and learn without Wi-Fi. Great for trips and quiet time.": {
+    "es": "Juega y aprende sin Wi-Fi. Ideal para viajes y momentos tranquilos.",
+    "th": "เล่นและเรียนรู้ได้โดยไม่ต้องใช้ Wi-Fi เหมาะกับการเดินทางและเวลาพักผ่อน",
+    "zh-CN": "无需 Wi-Fi 即可玩耍和学习，适合旅行和安静时光。",
+    "ja": "Wi-Fiなしで遊んで学べます。旅行や静かな時間にもぴったり。"
+  },
+  "Offline + Optional Online": {
+    "es": "Sin conexión + conexión opcional",
+    "th": "ออฟไลน์ + ออนไลน์ทางเลือก",
+    "zh-CN": "离线 + 可选在线",
+    "ja": "オフライン＋選べるオンライン"
+  },
+  "Practice offline, then connect for friendly family challenges when available.": {
+    "es": "Practica sin conexión y participa en retos familiares cuando estén disponibles.",
+    "th": "ฝึกเล่นออฟไลน์ แล้วเชื่อมต่อเล่นกับครอบครัวเมื่อเปิดให้บริการ",
+    "zh-CN": "离线练习，待功能推出后可与家人在线友好挑战。",
+    "ja": "オフラインで練習し、提供開始後は家族とオンライン対戦できます。"
+  },
+  "Count, compare and explore a world of playful math.": {
+    "es": "Cuenta, compara y explora un mundo de matemáticas divertidas.",
+    "th": "นับเลข เปรียบเทียบ และผจญภัยในโลกคณิตศาสตร์แสนสนุก",
+    "zh-CN": "数数、比较，探索有趣的数学世界。",
+    "ja": "数えたり比べたり、楽しい算数の世界を冒険しよう。"
+  },
+  "Solve 100 puzzles, explore five worlds and unlock outfits.": {
+    "es": "Resuelve 100 puzles, explora cinco mundos y desbloquea atuendos.",
+    "th": "แก้ปริศนา 100 ด่าน สำรวจ 5 โลก และปลดล็อกชุดแต่งตัว",
+    "zh-CN": "挑战100个拼图，探索五个世界并解锁服装。",
+    "ja": "100種類のパズルと5つの世界を楽しみ、衣装をアンロック。"
+  },
+  "Magical picture jigsaws across ten dreamy worlds.": {
+    "es": "Rompecabezas mágicos en diez mundos de ensueño.",
+    "th": "จิ๊กซอว์ภาพมหัศจรรย์ใน 10 โลกแห่งความฝัน",
+    "zh-CN": "在十个梦幻世界里体验神奇拼图。",
+    "ja": "10の夢の世界で楽しむ魔法のジグソーパズル。"
+  },
+  "Discover ingredients and cook dishes from around the world.": {
+    "es": "Descubre ingredientes y cocina platos de todo el mundo.",
+    "th": "ค้นพบวัตถุดิบและทำอาหารจากทั่วโลก",
+    "zh-CN": "认识食材，烹饪世界各地的美食。",
+    "ja": "食材を発見して世界のお料理を作ろう。"
+  },
+  "Offline · Ages 3+": {
+    "es": "Sin conexión · Desde 3 años",
+    "th": "ออฟไลน์ · อายุ 3 ปีขึ้นไป",
+    "zh-CN": "离线 · 3岁以上",
+    "ja": "オフライン · 3歳以上"
+  },
+  "Available on App Store and Google Play": {
+    "es": "Disponible en App Store y Google Play",
+    "th": "ดาวน์โหลดได้บน App Store และ Google Play",
+    "zh-CN": "已上架 App Store 和 Google Play",
+    "ja": "App Store と Google Play で配信中"
+  },
+  "Closed beta": {
+    "es": "Beta cerrada",
+    "th": "ทดสอบแบบปิด",
+    "zh-CN": "封闭测试",
+    "ja": "クローズドベータ"
+  },
+  "More Details ›": {
+    "es": "Más detalles ›",
+    "th": "ดูรายละเอียดเพิ่มเติม ›",
+    "zh-CN": "了解详情 ›",
+    "ja": "詳しく見る ›"
+  },
+  "💕 Offline + Online Games": {
+    "es": "💕 Juegos sin conexión y en línea",
+    "th": "💕 เกมออฟไลน์และออนไลน์",
+    "zh-CN": "💕 离线与在线游戏",
+    "ja": "💕 オフライン＋オンラインゲーム"
+  },
+  "Offline + Online Games": {
+    "es": "Juegos sin conexión y en línea",
+    "th": "เกมออฟไลน์และออนไลน์",
+    "zh-CN": "离线与在线游戏",
+    "ja": "オフライン＋オンラインゲーム"
+  },
+  "Coming Soon": {
+    "es": "Próximamente",
+    "th": "เร็ว ๆ นี้",
+    "zh-CN": "即将推出",
+    "ja": "近日公開"
+  },
+  "Practice math at your own pace. Optional online friendly challenges with friends and family are planned.": {
+    "es": "Practica matemáticas a tu ritmo. Se planean retos en línea opcionales con amigos y familiares.",
+    "th": "ฝึกคณิตศาสตร์ตามจังหวะของตัวเอง พร้อมวางแผนโหมดออนไลน์เล่นกับเพื่อนและครอบครัว",
+    "zh-CN": "按自己的节奏练习数学。计划推出可选的亲友在线挑战。",
+    "ja": "自分のペースで算数を練習。友だちや家族とのオンライン対戦も計画中。"
+  },
+  "🎮 Play Offline — Practice & Learn": {
+    "es": "🎮 Jugar sin conexión — Practicar y aprender",
+    "th": "🎮 เล่นออฟไลน์ — ฝึกฝนและเรียนรู้",
+    "zh-CN": "🎮 离线游玩 — 练习与学习",
+    "ja": "🎮 オフライン — 練習して学ぶ"
+  },
+  "👨‍👩‍👧 Play Online — Planned": {
+    "es": "👨‍👩‍👧 Juego en línea — Previsto",
+    "th": "👨‍👩‍👧 เล่นออนไลน์ — กำลังวางแผน",
+    "zh-CN": "👨‍👩‍👧 在线游玩 — 计划中",
+    "ja": "👨‍👩‍👧 オンライン — 開発予定"
+  },
+  "Ages 3+": {
+    "es": "Desde 3 años",
+    "th": "อายุ 3 ปีขึ้นไป",
+    "zh-CN": "3岁以上",
+    "ja": "3歳以上"
+  },
+  "Online features, privacy controls and availability will be confirmed before launch.": {
+    "es": "Las funciones en línea, los controles de privacidad y la disponibilidad se confirmarán antes del lanzamiento.",
+    "th": "จะแจ้งรายละเอียดโหมดออนไลน์ การควบคุมความเป็นส่วนตัว และวันเปิดให้บริการก่อนเปิดตัว",
+    "zh-CN": "在线功能、隐私控制和上线时间将在推出前确认。",
+    "ja": "オンライン機能・プライバシー管理・提供時期は公開前にお知らせします。"
+  },
+  "Back to Homepage": {
+    "es": "Volver al inicio",
+    "th": "กลับหน้าหลัก",
+    "zh-CN": "返回主页",
+    "ja": "ホームに戻る"
+  },
+  "Privacy Policy": {
+    "es": "Política de privacidad",
+    "th": "นโยบายความเป็นส่วนตัว",
+    "zh-CN": "隐私政策",
+    "ja": "プライバシーポリシー"
+  },
+  "Offline learning": {
+    "es": "Aprendizaje sin conexión",
+    "th": "เรียนรู้ออฟไลน์",
+    "zh-CN": "离线学习",
+    "ja": "オフライン学習"
+  },
+  "No accounts for offline play": {
+    "es": "Sin cuentas para jugar sin conexión",
+    "th": "เล่นออฟไลน์ไม่ต้องมีบัญชี",
+    "zh-CN": "离线游玩无需账号",
+    "ja": "オフラインプレイにアカウント不要"
+  },
+  "Kids just open and play": {
+    "es": "Los niños solo abren el juego y empiezan",
+    "th": "เด็ก ๆ เปิดเกมแล้วเล่นได้เลย",
+    "zh-CN": "打开游戏就能玩",
+    "ja": "開いてすぐに遊べます"
+  },
+  "Private offline play": {
+    "es": "Juego sin conexión y privado",
+    "th": "เล่นออฟไลน์อย่างเป็นส่วนตัว",
+    "zh-CN": "私密离线游玩",
+    "ja": "安心のオフラインプレイ"
+  },
+  "Current offline games need no player account. Progress stays on your device.": {
+    "es": "Los juegos sin conexión actuales no requieren cuenta. El progreso se guarda en el dispositivo.",
+    "th": "เกมออฟไลน์ปัจจุบันไม่ต้องใช้บัญชี และบันทึกความคืบหน้าไว้ในอุปกรณ์",
+    "zh-CN": "现有离线游戏无需账号，进度保存在设备上。",
+    "ja": "現在のオフラインゲームはアカウント不要。進行状況は端末に保存されます。"
+  },
+  "Offline or optional online": {
+    "es": "Sin conexión o conexión opcional",
+    "th": "ออฟไลน์หรือออนไลน์ทางเลือก",
+    "zh-CN": "离线或可选在线",
+    "ja": "オフライン／選べるオンライン"
+  },
+  "Current games play offline. Mathtopia is planned to offer optional online challenges for friends and family.": {
+    "es": "Los juegos actuales funcionan sin conexión. Mathtopia planea ofrecer retos opcionales en línea para familiares y amigos.",
+    "th": "เกมปัจจุบันเล่นออฟไลน์ได้ ส่วน Mathtopia วางแผนเพิ่มการแข่งขันออนไลน์กับเพื่อนและครอบครัว",
+    "zh-CN": "现有游戏支持离线游玩。Mathtopia 计划提供可选的亲友在线挑战。",
+    "ja": "今のゲームはオフラインで遊べます。Mathtopiaでは家族や友だちとのオンライン対戦を計画中です。"
+  },
+  "One-time purchase": {
+    "es": "Compra única",
+    "th": "ซื้อครั้งเดียว",
+    "zh-CN": "一次性购买",
+    "ja": "買い切り"
+  },
+  "Our current paid games have no subscriptions or in-app shop.": {
+    "es": "Nuestros juegos de pago actuales no tienen suscripciones ni tienda integrada.",
+    "th": "เกมแบบชำระเงินปัจจุบันไม่มีการสมัครสมาชิกหรือร้านค้าในแอป",
+    "zh-CN": "现有付费游戏没有订阅或应用内商店。",
+    "ja": "現在の有料ゲームには定期購入やアプリ内ショップがありません。"
+  },
+  "Games": {
+    "es": "Juegos",
+    "th": "เกม",
+    "zh-CN": "游戏",
+    "ja": "ゲーム"
+  },
+  "Meet Momo": {
+    "es": "Conoce a Momo",
+    "th": "รู้จักโมโม่",
+    "zh-CN": "认识 Momo",
+    "ja": "モモについて"
+  },
+  "Music": {
+    "es": "Música",
+    "th": "เพลง",
+    "zh-CN": "音乐",
+    "ja": "音楽"
+  },
+  "For Parents": {
+    "es": "Para padres",
+    "th": "สำหรับผู้ปกครอง",
+    "zh-CN": "家长专区",
+    "ja": "保護者の方へ"
+  },
+  "Contact": {
+    "es": "Contacto",
+    "th": "ติดต่อเรา",
+    "zh-CN": "联系我们",
+    "ja": "お問い合わせ"
+  }
+});
 (function () {
   'use strict';
   const supported = ['en','es','th','zh-CN','ja'];
