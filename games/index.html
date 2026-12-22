@@ -1,40 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Games | Momo Kids Lab</title>
-<meta name="description" content="Explore Momo Kids Lab learning games: offline adventures in math, puzzles and cooking, plus future optional friends-and-family online play.">
-<link rel="canonical" href="https://momokidslab.com/games/"><link rel="icon" href="/favicon.png">
-<link rel="stylesheet" href="/assets/site.css?v=20261221-active-tabs">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(#eaf8ff,#fffaf2 58%,#e8f9ed);color:#154063;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:inherit}.games-nav{background:#fffffff2;box-shadow:0 3px 14px #2264a215;position:relative;z-index:2}.games-nav nav{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1160px;margin:auto;padding:12px 22px}.games-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;color:#173e69;font-size:21px}.games-brand img{height:48px;width:48px;object-fit:contain}.games-nav-links{display:flex;align-items:center;gap:clamp(9px,2vw,24px);flex-wrap:wrap}.games-nav-links a{font-weight:700;text-decoration:none;font-size:15px}.games-nav-links a[aria-current]{color:#008de5}.games-nav-links a:hover{text-decoration:underline}
-.games-hero{min-height:320px;display:flex;justify-content:flex-end;align-items:center;background:linear-gradient(90deg,#d3edff15,#95dbff33),url('/assets/img/hero.webp') 17% center/cover no-repeat;position:relative;isolation:isolate}.games-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 25%,#e8f8fff0 72%);z-index:-1}.games-hero-inner{max-width:1160px;width:100%;margin:auto;padding:40px 28px;display:flex;justify-content:flex-end}.games-hero-copy{text-align:center;max-width:530px}.games-hero h1{font-size:clamp(45px,5.5vw,78px);color:#0b6cba;text-shadow:3px 3px 0 white;margin:0;line-height:1.08;font-weight:950}.games-hero .ribbon{display:inline-block;background:#ffca47;color:#173c69;font-size:clamp(16px,2vw,22px);font-weight:900;transform:rotate(-2deg);padding:9px 28px;border:3px solid white;box-shadow:0 6px 0 #e4a71b;border-radius:9px;margin:14px 0 22px}.games-hero p{font-size:clamp(17px,1.8vw,22px);font-weight:800;line-height:1.35;background:#fffffff0;border-radius:30px;padding:12px 20px}
-.games-wrap{max-width:1190px;padding:20px 25px 72px;margin:0 auto}.games-types{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:4px auto 26px}.games-type{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:28px;background:#dff3ff;border:1px solid #c4e7ff}.games-type.pink{background:#ffe5f1;border-color:#ffd2e5}.games-type-icon{font-size:43px;line-height:1}.games-type h2{font-size:22px;margin:0 0 4px;font-weight:900}.games-type p{margin:0;line-height:1.4}
-.games-section-title{font-size:clamp(23px,2.7vw,31px);display:inline-flex;align-items:center;gap:10px;margin:7px 0 16px;color:white;background:#329af1;border-radius:999px;padding:10px 24px;box-shadow:0 5px 0 #bfdef8}.games-section-title.pink{background:#f466a7;box-shadow:0 5px 0 #ffd0e4}.games-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.games-card{background:white;border:2px solid #d8e8ff;border-radius:25px;overflow:hidden;box-shadow:0 7px 0 #d6e7fa;display:flex;flex-direction:column;min-width:0}.games-card img{width:100%;aspect-ratio:1.45;object-fit:cover;display:block}.games-card-body{display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;padding:15px 16px 20px;flex:1}.games-card h3{font-size:21px;color:#103d6a;line-height:1.15;margin:0;font-weight:900}.games-card p{font-size:15px;margin:0;line-height:1.43;flex:1}.games-pill{display:inline-block;background:#fff2d2;color:#9d5f0c;padding:7px 13px;border-radius:30px;font-size:13px;font-weight:800}.games-link{display:inline-block;border-radius:30px;background:linear-gradient(#54c5ff,#168be8);color:white;text-decoration:none;padding:10px 21px;font-size:15px;font-weight:900;min-width:148px;box-shadow:0 4px 0 #b6e2fb}.games-link:hover{filter:brightness(1.06);transform:translateY(-1px)}.games-status{font-weight:800;font-size:13px;color:#5b6580}
-.mathtopia{background:linear-gradient(125deg,#ffe5f0,#fff7fd 64%,#eaf5ff);border-radius:30px;padding:18px;margin-top:24px;border:2px solid #ffd7e8}.mathtopia-card{display:grid;grid-template-columns:36% 1fr;gap:22px;align-items:center;background:white;border-radius:23px;padding:16px;box-shadow:0 4px 14px #f6a9c622}.mathtopia-art{width:100%;height:100%;min-height:190px;max-height:260px;object-fit:cover;border-radius:18px}.mathtopia h3{font-size:clamp(24px,3vw,35px);margin:0 0 9px;font-weight:950;color:#113d6b}.mathtopia p{font-size:17px;line-height:1.5;margin:0 0 13px}.mathtopia-mode{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.mathtopia-mode span{padding:9px 15px;border-radius:18px;background:#eef8ff;font-size:14px;font-weight:800}.mathtopia-mode span:last-child{background:#fff0f8}.coming{display:inline-block;background:#fff0bf;color:#8c4a13;border-radius:25px;font-size:13px;font-weight:900;padding:7px 13px;vertical-align:middle}.mathtopia small{display:block;color:#59748f;margin-top:8px}.games-footer{text-align:center;padding:24px;background:#e8f5ff;font-size:14px}.games-footer a{color:#165b95}
-@media(max-width:900px){.games-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.games-hero{background-position:28% center}.games-hero:after{background:linear-gradient(90deg,#e8f8ff55,#e8f8ffee 58%)}.games-hero-copy{max-width:430px}}
-@media(max-width:600px){.games-nav nav{flex-wrap:wrap;justify-content:center}.games-nav-links{justify-content:center}.games-nav-links a{font-size:13px}.games-hero{min-height:280px;background-position:29% center}.games-hero:after{background:#e8f8ffb5}.games-hero-inner{justify-content:center;padding:24px 16px}.games-hero-copy{max-width:100%}.games-hero h1{font-size:44px}.games-types{grid-template-columns:1fr;gap:12px}.games-wrap{padding:14px 14px 42px}.games-section-title{font-size:20px;padding:10px 18px}.games-grid{gap:11px}.games-card h3{font-size:17px}.games-card-body{padding:13px 8px 16px}.games-card p{font-size:13px}.games-link{min-width:0;width:100%;font-size:14px;padding:10px 7px}.mathtopia-card{grid-template-columns:1fr}.mathtopia-art{max-height:210px}.mathtopia{padding:12px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
- .games-landing .nav-solid{position:relative;z-index:4}.games-landing .nav{width:100%}.games-landing .nav-links{display:flex}.games-landing .nav .brand{white-space:nowrap}.games-landing .games-hero{isolation:isolate}@media(max-width:820px){.games-landing .nav-links{display:none}.games-landing .nav-links.is-open{display:flex}}
-</style>
+<meta name="description" content="Explore Momo Kids Lab games: offline educational adventures, YouTube previews, and planned friends-and-family play in Mathtopia.">
+<meta name="theme-color" content="#EAF6FF">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Momo Kids Lab — Learning games for curious kids">
+<meta property="og:description" content="Explore offline learning games and future optional online family challenges.">
+<meta property="og:url" content="https://momokidslab.com/games/">
+<meta property="og:image" content="https://shinmeijoudai.github.io/assets/img/og-image.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/img/hero.webp">
+<link rel="stylesheet" href="assets/site.css?v=20261221-games-categories">
+<link rel="stylesheet" href="assets/immersive.css?v=20261126-immersive">
+<link rel="stylesheet" href="/assets/dreamy-beta.css?v=20261211-beta">
+<link rel="stylesheet" href="/assets/yummy-beta.css?v=20261220-beta">
+<link rel="stylesheet" href="/assets/game-previews.css?v=20261214-final"><link rel="stylesheet" href="/assets/game-info.css?v=20261215-badges-dialog-centered"><link rel="canonical" href="https://momokidslab.com/games/">
 </head>
-<body class="games-landing">
-<header class="nav-solid"><nav class="nav" aria-label="Main">
-    <a class="brand" href="/">
-      <img src="/assets/img/momo-face.webp" alt="" width="52" height="52">
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <img class="hero-img" src="assets/img/hero.webp" alt="Momo, a cheerful explorer girl in a fox-ear hat, runs across a flowery floating island with Bibi toward a signpost that reads Learn, Explore, Grow" fetchpriority="high">
+  <div class="hero-fx hero-fx-back" aria-hidden="true">
+    <span class="fx-sun"></span><span class="fx-rays"></span>
+    <span class="fx-mist fx-mist-1"></span><span class="fx-mist fx-mist-2"></span><span class="fx-mist fx-mist-3"></span>
+  </div>
+  <div class="hero-fade"></div>
+  <div class="hero-fx hero-fx-front" aria-hidden="true">
+    <div class="fx-particles"></div>
+    <span class="fx-bokeh fx-bokeh-1"></span><span class="fx-bokeh fx-bokeh-2"></span><span class="fx-bokeh fx-bokeh-3"></span>
+  </div>
+
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="./">
+      <img src="assets/img/momo-face.webp" alt="" width="52" height="52">
       <span><span class="brand-name">Momo <span>Kids</span> Lab</span><span class="brand-tag">PLAY · LEARN · GROW</span></span>
     </a>
     <div class="nav-links" id="main-nav-links">
-      <a href="/games/" aria-current="page">Games</a>
-      <a href="/#meet-momo">Meet Momo</a>
+      <a href="/games/">Games</a>
+      <a href="#meet-momo">Meet Momo</a>
       <a href="/bedtime-story/">Bedtime Stories</a>
-      <a href="/#momo-music">Music</a>
-      <a href="/#parents">For Parents</a>
-      <a href="/#contact">Contact</a>
-      
+      <a href="#momo-music">Music</a>
+      <a href="#parents">For Parents</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-sun nav-mobile-register" type="button" data-open-news>Register</button>
     </div>
-    
+    <button class="btn btn-sun" type="button" data-open-news>Register</button>
     <label class="language-picker"><span aria-hidden="true">🌐</span><select id="site-language" aria-label="Choose language">
       <option value="en" lang="en">English</option>
       <option value="es" lang="es">Español</option>
@@ -43,22 +59,355 @@ a{color:inherit}.games-nav{background:#fffffff2;box-shadow:0 3px 14px #2264a215;
       <option value="ja" lang="ja">日本語</option>
     </select></label>
     <button class="nav-menu-toggle" type="button" aria-controls="main-nav-links" aria-expanded="false" aria-label="Open menu"><span class="menu-icon" aria-hidden="true"></span></button>
-  </nav></header
-<section class="games-hero"><div class="games-hero-inner"><div class="games-hero-copy"><h1>Our Games</h1><div class="ribbon">Play · Learn · Explore</div><p>Fun learning adventures for ages 3+ and the whole family 💛</p></div></div></section>
-<main class="games-wrap">
-<div class="games-types"><div class="games-type"><div class="games-type-icon" aria-hidden="true">🌤️</div><div><h2>100% Offline Games</h2><p>Play and learn without Wi-Fi. Great for trips and quiet time.</p></div></div><div class="games-type pink"><div class="games-type-icon" aria-hidden="true">👨‍👩‍👧</div><div><h2>Offline + Optional Online</h2><p>Practice offline, then connect for friendly family challenges when available.</p></div></div></div>
-<section aria-labelledby="offline-title"><h2 class="games-section-title" id="offline-title">☁️ 100% Offline Games</h2>
-<div class="games-grid">
-<article class="games-card"><img src="/assets/img/act-add.webp" alt="Momo and Bibi exploring Math Island"><div class="games-card-body"><h3>Momo Math Island</h3><p>Count, compare and explore a world of playful math.</p><span class="games-pill">Offline · Ages 3+</span><span class="games-status">Available on App Store and Google Play</span><a class="games-link" href="/math-island/">More Details ›</a></div></article>
-<article class="games-card"><img src="/assets/img/act-count.webp" alt="Momo and Bibi solving puzzles"><div class="games-card-body"><h3>Momo Puzzle World</h3><p>Solve 100 puzzles, explore five worlds and unlock outfits.</p><span class="games-pill">Offline · Ages 3+</span><span class="games-status">Available on App Store and Google Play</span><a class="games-link" href="/puzzle-world/">More Details ›</a></div></article>
-<article class="games-card"><img src="/assets/img/game-dreamy-puzzleland.webp" alt="Momo Dreamy Puzzleland colorful game artwork"><div class="games-card-body"><h3>Momo Dreamy Puzzleland</h3><p>Magical picture jigsaws across ten dreamy worlds.</p><span class="games-pill">Offline · Ages 3+</span><span class="games-status">Closed beta</span><a class="games-link" href="/dreamy-puzzleland/">More Details ›</a></div></article>
-<article class="games-card"><img src="/assets/img/game-yummy-world.webp" alt="Momo and Bibi cooking in Yummy World"><div class="games-card-body"><h3>Momo's Yummy World</h3><p>Discover ingredients and cook dishes from around the world.</p><span class="games-pill">Offline · Ages 3+</span><span class="games-status">Closed beta</span><a class="games-link" href="/yummy-world/">More Details ›</a></div></article>
-</div></section>
-<section aria-labelledby="online-title" style="margin-top:30px"><h2 class="games-section-title pink" id="online-title">💕 Offline + Online Games</h2><div class="mathtopia"><div class="mathtopia-card"><img class="mathtopia-art" src="/assets/img/hero.webp" alt="Momo and Bibi on an island adventure; placeholder artwork for upcoming Mathtopia"><div><h3>Momo Mathtopia <span class="coming">Coming Soon</span></h3><p>Practice math at your own pace. Optional online friendly challenges with friends and family are planned.</p><div class="mathtopia-mode"><span>🎮 Play Offline — Practice &amp; Learn</span><span>👨‍👩‍👧 Play Online — Planned</span></div><span class="games-pill">Ages 3+</span><small>Online features, privacy controls and availability will be confirmed before launch.</small></div></div></div></section>
+  </nav>
+
+  <div class="hero-copy">
+    <div class="hero-copy-inner">
+      <span class="pill">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>
+        Learning games for ages 3–7
+      </span>
+      <h1>Hi, we’re Momo &amp; Bibi!</h1>
+      <h2 style="font-size:clamp(32px,3.2vw,40px);line-height:1.15"><span style="color:var(--orange)">Little adventures.</span> <span style="color:var(--navy);display:inline-block;white-space:nowrap">Big discoveries.</span></h2>
+      <p class="hero-text">Join curious Momo and her playful friend Bibi as they explore colorful worlds filled with numbers, puzzles, and little challenges. Each adventure encourages your child to think, solve problems, and build confidence at their own pace.</p>
+      <p class="hero-text">Made for little learners and peace of mind for parents: <strong>our current games play offline, with no ads or subscriptions.</strong> We're also planning optional online math challenges for friends and family in Momo Mathtopia.</p>
+      <div class="btn-row">
+        <a class="btn btn-sun btn-lg btn-glow" href="#games">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+          Explore our games</a>
+        <a class="btn btn-cloud btn-lg" href="#parents">For parents</a>
+      </div>
+      <div class="play-platform"><a class="google-play-badge" href="#games" aria-label="Explore Momo games on Google Play"><img src="assets/img/google-play-badge.png" width="194" height="75" alt="Get it on Google Play" loading="lazy"></a><a class="app-store-badge testflight-badge" href="#games" aria-label="Explore iOS games"><svg class="asb-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.6"/><path d="M10.5 5.2h3"/><circle cx="12" cy="18.3" r=".9" fill="currentColor" stroke="none"/></svg><span class="asb-text"><span class="asb-small">iOS</span><span class="asb-big">App Store</span></span></a></div>
+    </div>
+  </div>
+
+  <div class="bubble" style="translate:0 0" aria-hidden="true">Ready for an adventure?</div>
+
+  <ul class="promise">
+    <li><span class="ico o"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span>
+      <span><strong>No ads, ever</strong><span class="s">Nothing to tap by accident</span></span></li>
+    <li><span class="ico g"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+      <span><strong>No accounts for offline play</strong><span class="s">Kids just open and play</span></span></li>
+    <li><span class="ico b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M3 3l18 18"/></svg></span>
+      <span><strong>Offline learning</strong><span class="s">Great for trips and quiet time</span></span></li>
+    <li><span class="ico p"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg></span>
+      <span><strong>One-time purchase</strong><span class="s">No in-app shop, no surprises</span></span></li>
+  </ul>
+</header>
+
+<main id="main">
+
+<section class="momo-tv-section" id="momo-tv" aria-label="Momo Kids Lab TV">
+  <div class="wrap">
+    <div class="momo-tv">
+      <img class="momo-tv-frame" src="/assets/img/momo-tv-frame-v2.webp" width="1672" height="941" alt="Pink Momo Kids Lab TV frame with stars, a play logo and music notes" loading="lazy">
+      <div class="momo-tv-screen">
+        <button class="momo-tv-play" type="button" aria-label="Play Momo Kids Lab video">
+          <img src="/assets/img/youtube-play-red.webp" width="72" height="72" alt="" loading="lazy">
+          <span data-tv="play">Click to play</span>
+        </button>
+      </div>
+    </div>
+    <p class="momo-tv-note" data-tv="note">Press Play to watch all four videos · Playlist repeats</p>
+    <noscript><p class="momo-tv-note"><a href="https://www.youtube.com/watch?v=2603TiR8VqM" target="_blank" rel="noopener noreferrer">Watch Momo Kids Lab on YouTube</a></p></noscript>
+  </div>
+</section>
+
+
+<section id="momo-music" class="momo-music-section" aria-labelledby="momo-music-heading">
+  <div class="wrap">
+    <div class="momo-music-card">
+      <div class="momo-music-visual" aria-hidden="true"><img src="/assets/img/momo-friends.webp" alt="" loading="lazy" width="220" height="160"></div>
+      <div class="momo-music-copy">
+        <span class="eyebrow">Music with Momo &amp; Bibi ♪</span>
+        <h2 id="momo-music-heading">Learn &amp; Sing with Momo and Bibi</h2>
+        <p>Playful songs and little learning adventures. Explore the Momo Kids Lab album on Suno!</p>
+        <a class="btn btn-sun momo-music-link" href="https://suno.com/album/20324673-e6bd-40e1-9740-e5704691c61b" target="_blank" rel="noopener noreferrer" aria-label="Listen to the Momo Kids Lab album on Suno (opens Suno)">♫ Listen to Our Songs on Suno</a>
+        <p class="momo-music-note">Opens Suno in a new tab. Suno may ask listeners to sign in.</p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="games" class="sec games">
+  <div class="wrap games-inner">
+    <div class="center">
+      <span class="eyebrow">Our games</span>
+      <h2 class="h2">Every game is a new adventure</h2>
+      <p class="lead">Each Momo game focuses on one kind of learning, so kids can grow one skill at a time.</p>
+    </div>
+
+    <div class="momo-game-type-grid" aria-label="Game connectivity types">
+      <div class="momo-type-card offline"><span class="momo-type-icon" aria-hidden="true">🌤️</span><div><h3>100% Offline Games</h3><p>Play and learn without Wi-Fi. Great for trips and quiet time.</p></div></div>
+      <div class="momo-type-card hybrid"><span class="momo-type-icon" aria-hidden="true">👨‍👩‍👧</span><div><h3>Offline + Optional Online</h3><p>Practice offline, then connect for friendly family challenges when available.</p></div></div>
+    </div>
+
+    <h3 class="momo-category-heading offline" id="offline-games-heading"><span aria-hidden="true">☁️</span> <span>100% Offline Games</span></h3>
+    <div class="grid-2 game-grid" aria-labelledby="offline-games-heading">
+      <article class="card">
+        <div class="card-media game-preview" data-preview-video="8XTjZ3HhFVI"><div class="game-preview-stage"><img src="assets/img/act-add.webp" alt="Momo and her buddy ride a friendly green dragon past floating islands with apples and plus signs" loading="lazy" width="768" height="512"><button class="game-preview-play" type="button" aria-label="Play Momo Math Island preview" data-preview-label="Play Momo Math Island preview"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></button></div>
+          
+          
+        </div>
+        <div class="card-body">
+          <div class="game-title-row"><h3>Momo Math Island</h3></div>
+          <p>Count, compare, add and subtract on a sunny island full of friends. Momo cheers every answer and gently helps when kids try again. <a class="game-more-link" data-game-details="math-island" data-game-name="Momo Math Island" href="/math-island/?v=20261215-sharp-v3">More Details ›</a></p>
+          <ul class="tags"><li>Counting</li><li>Comparing</li><li>Adding</li><li>Subtracting</li></ul>
+          <div class="play-platform"><a class="google-play-badge" href="https://play.google.com/store/apps/details?id=com.momokidslab.momomathisland" aria-label="View game on Google Play"><img src="assets/img/google-play-badge.png" width="194" height="75" alt="Get it on Google Play" loading="lazy"></a><a class="app-store-badge testflight-badge" href="https://apps.apple.com/us/app/momo-math-island/id6837881295" target="_blank" rel="noopener noreferrer" aria-label="Download Momo Math Island on the App Store"><svg class="asb-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.6"/><path d="M10.5 5.2h3"/><circle cx="12" cy="18.3" r=".9" fill="currentColor" stroke="none"/></svg><span class="asb-text"><span class="asb-small">Download on the</span><span class="asb-big">App Store</span></span></a></div>
+        </div>
+        
+      </article>
+
+      <article class="card">
+        <div class="card-media game-preview" data-preview-video="hiKnaeC-LvI"><div class="game-preview-stage"><img src="assets/img/act-count.webp" alt="Momo sits in a sunny forest with her buddy, stacking colorful shape blocks" loading="lazy" width="768" height="512"><button class="game-preview-play" type="button" aria-label="Play Momo Puzzle World preview" data-preview-label="Play Momo Puzzle World preview"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></button></div>
+          
+          
+        </div>
+        <div class="card-body">
+          <div class="game-title-row"><h3>Momo Puzzle World</h3></div>
+          <p>Solve gentle puzzles with Momo and Bibi across five magical worlds — Forest, Ocean, Candy, Dinosaur and Space — and unlock hats for Momo's closet and furniture for her room. <a class="game-more-link" data-game-details="puzzle-world" data-game-name="Momo Puzzle World" href="/puzzle-world/?v=20261218-app-store">More Details ›</a></p>
+          <ul class="tags blue"><li>Logic</li><li>Patterns</li><li>Memory</li><li>Spatial sense</li><li>+4 more skills</li></ul>
+<div class="play-platform"><a class="google-play-badge" href="https://play.google.com/store/apps/details?id=com.momokidslab.puzzleworld" aria-label="View game on Google Play"><img src="assets/img/google-play-badge.png" width="194" height="75" alt="Get it on Google Play" loading="lazy"></a><a class="app-store-badge testflight-badge" href="https://apps.apple.com/us/app/id6837909223" target="_blank" rel="noopener noreferrer" aria-label="Download Momo Puzzle World on the App Store"><svg class="asb-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.6"/><path d="M10.5 5.2h3"/><circle cx="12" cy="18.3" r=".9" fill="currentColor" stroke="none"/></svg><span class="asb-text"><span class="asb-small">Download on the</span><span class="asb-big">App Store</span></span></a></div>
+        </div>
+        
+      </article>
+
+      <article class="card">
+        <div class="card-media game-preview" data-preview-video="J4voELIafNE"><div class="game-preview-stage"><img src="assets/img/game-yummy-world.webp" alt="Momo and Bibi cook vegetables together in an orange cat-face wok" loading="lazy" width="768" height="512"><button class="game-preview-play" type="button" aria-label="Play Momo’s Yummy World preview" data-preview-label="Play Momo’s Yummy World preview"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></button></div>
+          <span class="badge soft" data-yb-state>Android · Closed beta</span>
+        </div>
+        <div class="card-body">
+          <h3>Momo's Yummy World</h3>
+          <p>Cook with Momo and Bibi across six tasty worlds, from Sunny Snacktown to Sugarcloud Kingdom. Pick the right ingredients, tap COOK! at just the right moment and fill Momo's cookbook with 60 recipes. <a class="game-more-link" data-game-details="yummy-world" data-game-name="Momo's Yummy World" href="/yummy-world/?v=20261220-beta">More Details ›</a></p>
+          <ul class="tags"><li>Following steps</li><li>Timing</li><li>Matching</li><li>Foods of the world</li></ul>
+          <p class="yb-card-note" data-yb-label="badge">LIMITED TESTER</p><div class="card-foot"><button class="btn btn-sun" type="button" data-open-yummy data-yb-cta>Join Yummy closed beta</button></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media game-preview" data-preview-video="mo5wdbwEUOU"><div class="game-preview-stage"><img src="assets/img/game-dreamy-puzzleland.webp" alt="Momo and Bibi assemble a colorful castle jigsaw in a magical garden" loading="lazy" width="768" height="512"><button class="game-preview-play" type="button" aria-label="Play Momo Dreamy Puzzleland preview" data-preview-label="Play Momo Dreamy Puzzleland preview"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></button></div>
+          
+          <span class="badge soft" data-dd-state>Android · Closed beta</span>
+        </div>
+        <div class="card-body">
+          <div class="game-title-row"><h3>Momo Dreamy Puzzleland</h3></div>
+          <p>Put together cheerful picture jigsaws with Momo and Bibi in 10 dreamy worlds, from Animal Garden and ABC World to Ocean and Puzzle Master. Hints and peeks are always there, with no timers. <a class="game-more-link" data-game-details="dreamy-puzzleland" data-game-name="Momo Dreamy Puzzleland" href="/dreamy-puzzleland/?v=20261215-sharp-v3">More Details ›</a></p>
+          <ul class="tags blue"><li>Jigsaw puzzles</li><li>ABC</li><li>Numbers 1–20</li><li>Shapes &amp; colors</li></ul>
+          <p class="dd-card-note" data-dd-label="badge">LIMITED TESTER</p><div class="card-foot"><button class="btn btn-sun" type="button" data-open-dreamy data-dd-cta>Join Dreamy closed beta</button></div>
+        </div>
+        
+      </article>
+    </div>
+
+    <div class="momo-mathtopia-section" id="mathtopia">
+      <h3 class="momo-category-heading hybrid" id="mathtopia-heading"><span aria-hidden="true">💕</span> <span>Offline + Online Games</span></h3>
+      <article class="momo-mathtopia-card" aria-labelledby="mathtopia-title">
+        <img src="assets/img/hero.webp" alt="Momo and Bibi on a floating island, placeholder artwork for Momo Mathtopia" width="1536" height="1024" loading="lazy">
+        <div class="momo-mathtopia-content">
+          <div class="momo-mathtopia-title-row"><h4 id="mathtopia-title">Momo Mathtopia</h4><span class="momo-coming">Coming Soon</span></div>
+          <p>Practice math offline, or join optional friendly challenges with friends and family when online play launches.</p>
+          <div class="momo-modes"><span>🎮 Play Offline — Practice &amp; Learn</span><span>👨‍👩‍👧 Play Online — Planned</span></div>
+          <p class="momo-mathtopia-age">Ages 3+</p>
+          <details class="momo-mathtopia-details">
+            <summary class="btn btn-cloud">More Details ›</summary>
+            <div class="momo-mathtopia-expanded">
+              <p><strong>What is it?</strong> A playful math adventure for counting, number puzzles and friendly challenges.</p>
+              <p><strong>How it works:</strong> Practice on your own without internet. Optional online games with friends and family are planned.</p>
+              <p><strong>Why play?</strong> Build math confidence, problem-solving and teamwork at your own pace.</p>
+              <p class="momo-mathtopia-note">Online play is planned, not yet available. Parent controls and privacy details will be announced before launch.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+
+    <div class="more">
+      <img src="assets/img/decor-rainbow.webp" alt="" loading="lazy">
+      <div>
+        <h3>More adventures are on the way</h3>
+        <p>Momo is packing her bag for new learning worlds. Every game shares the same safe, kind rules.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec learn">
+  <div class="wrap stack">
+    <div class="center">
+      <span class="eyebrow green">How kids learn</span>
+      <h2 class="h2">Play first. Learning follows.</h2>
+    </div>
+    <div class="grid-4">
+      <div class="learn-item"><img src="assets/img/act-compare.webp" alt="Momo offers Bibi a pink flower in a sunny blossom garden" loading="lazy" width="768" height="512"><h3>Short, happy rounds</h3><p>Bite-sized activities fit little attention spans and end on a win.</p></div>
+      <div class="learn-item"><img src="assets/img/world-forest.webp" alt="Momo kindly helps Bibi find the matching shape in a puzzle" loading="lazy" width="768" height="512"><h3>Mistakes are welcome</h3><p>Wrong taps cost nothing. Momo encourages another try and offers a hint.</p></div>
+      <div class="learn-item"><img src="assets/img/world-sky.webp" alt="Momo and Bibi celebrate completing a puzzle with golden star rewards" loading="lazy" width="768" height="512"><h3>Rewards that feel earned</h3><p>Stars, outfits and room decorations — never coins to buy.</p></div>
+      <div class="learn-item"><img src="assets/img/act-subtract.webp" alt="Momo and Bibi relax with a storybook and gentle music in a cozy garden nook" loading="lazy" width="768" height="512"><h3>Calm by design</h3><p>Soft music, gentle colors and no timers racing the clock.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="meet-momo" class="sec meet">
+  <div class="wrap split">
+    <div class="stage">
+      <div class="stage-frame"><img id="outfit-img" src="assets/img/momo-friends.webp" alt="Momo in her explorer outfit waving beside her blue buddy" loading="lazy"></div>
+      <div class="outfits" role="group" aria-label="Choose an outfit">
+        <button class="outfit" type="button" aria-pressed="true" data-src="assets/img/momo-friends.webp" data-alt="Momo in her explorer outfit waving beside her blue buddy">Explorer</button>
+        <button class="outfit" type="button" aria-pressed="false" data-src="assets/img/ward-crown-clean.webp" data-alt="Momo wearing a little star crown beside her blue buddy">Star crown</button>
+        <button class="outfit" type="button" aria-pressed="false" data-src="assets/img/ward-bow-clean.webp" data-alt="Momo with a red ribbon bow on her hat beside her blue buddy">Ribbon bow</button>
+        <button class="outfit" type="button" aria-pressed="false" data-src="assets/img/ward-star-clean.webp" data-alt="Momo beside her blue buddy, who wears a bouncy star antenna">Buddy star</button>
+        <button class="outfit" type="button" aria-pressed="false" data-src="assets/img/ward-phones-clean.webp" data-alt="Momo beside her blue buddy, who wears rainbow headphones">Headphones</button>
+      </div>
+    </div>
+    <div class="copy">
+      <span class="eyebrow">Meet Momo</span>
+      <h2 class="h2">A brave little explorer who never gives up</h2>
+      <p>Momo wears her favorite fox-ear hat on every adventure. She cheers when kids get it right, offers a hint when they're stuck, and always says "Let's try again!"</p>
+      <p>Her blue buddy is always by her side — and both of them love new outfits. Kids earn crowns, bows, stars and headphones as they play.</p>
+      <p class="hint">Try it: tap an outfit to dress them up.</p>
+    </div>
+  </div>
+</section>
+
+<section id="parents" class="sec dark">
+  <div class="wrap stack">
+    <div class="dark-head">
+      <div>
+        <span class="eyebrow gold">For parents &amp; teachers</span>
+        <h2 class="h2">Our promise to your family</h2>
+        <p class="lead">Our current games are designed for offline play. Future games may include optional online challenges with their own privacy safeguards, explained before launch.</p>
+      </div>
+      <a class="btn btn-sun" href="/privacy-policy.html">Read our privacy policy</a>
+    </div>
+    <div class="grid-3">
+      <div class="tile"><h3>No ads or trackers</h3><p>No third-party advertising, no analytics following your child around.</p></div>
+      <div class="tile"><h3>Private offline play</h3><p>Current offline games need no player account. Progress stays on your device.</p></div>
+      <div class="tile"><h3>One-time purchase</h3><p>Our current paid games have no subscriptions or in-app shop.</p></div>
+      <div class="tile"><h3>Offline or optional online</h3><p>Current games play offline. Mathtopia is planned to offer optional online challenges for friends and family.</p></div>
+      <div class="tile"><h3>Kind feedback only</h3><p>No failure screens or lost lives. Stars reflect effort, not speed.</p></div>
+      <div class="tile"><h3>Made for many homes</h3><p>Play in English, Spanish or Thai, with big buttons for small hands.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-copy">
+        <span class="eyebrow">Say hello</span>
+        <h2>Questions, ideas or launch news?</h2>
+        <p class="lead">Parents, teachers and little fans are always welcome to write to Momo. We read every message.</p>
+        <a class="btn btn-sun" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=momokidslab%40gmail.com" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+          momokidslab@gmail.com</a>
+      </div>
+      <div class="contact-art">
+      <div class="duo" data-duo="greet" role="img" aria-label="Momo waves hello next to her best friend Bibi">
+        <span class="duo-ground" aria-hidden="true"></span>
+        <div class="sprite sprite-momo" data-sprite="momo"><img src="assets/img/sprites/momo-idle.webp" width="360" height="638" alt="" loading="lazy" decoding="async"></div>
+        <div class="sprite sprite-bibi" data-sprite="bibi"><img src="assets/img/sprites/bibi-idle.webp" width="260" height="348" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer class="games-footer">© 2026 Momo Kids Lab · <a href="/privacy-policy.html">Privacy Policy</a> · <a href="/">Back to Homepage</a></footer>
-<script src="/assets/languages.js?v=20261221-i18n-v4" defer></script>
-<script src="/assets/site-music.js?v=20261215-smooth-v2" defer></script>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/momo-face.webp" alt="" width="44" height="44"><span class="brand-name">Momo Kids Lab</span></a>
+    <nav aria-label="Footer">
+      <a href="#games">Games</a>
+      <a href="momo-math-island/">Momo Math Island</a>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=momokidslab%40gmail.com" target="_blank" rel="noopener noreferrer">Contact</a>
+    </nav>
+    <div class="footer-bottom">
+      <small>© 2026 Momo Kids Lab. All rights reserved.</small>
+      <div class="footer-esrb" aria-label="ESRB Everyone rating for Momo Puzzle World in North America"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/ESRB_2013_Everyone.svg" alt="ESRB Everyone — Momo Puzzle World" width="40" height="60" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.outfit').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    document.querySelectorAll('.outfit').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    btn.setAttribute('aria-pressed', 'true');
+    var img = document.getElementById('outfit-img');
+    img.src = btn.dataset.src;
+    img.alt = btn.dataset.alt;
+  });
+});
+</script>
+<script src="assets/immersive.js?v=20261126-immersive" defer></script>
+
+
+<script src="assets/sprites.js?v=20261126-sprites" defer></script>
+<script>
+(function(){
+  const hero=document.querySelector('.hero');
+  const image=hero.querySelector('.hero-img');
+  const bubble=hero.querySelector('.bubble');
+  function placeBubble(){
+    if(window.innerWidth<=820)return;
+    const w=image.clientWidth,h=image.clientHeight;
+    const iw=image.naturalWidth||1536,ih=image.naturalHeight||1024;
+    const scale=Math.max(w/iw,h/ih);
+    // The outer tip of Momo's right fox ear is at (1230, 325).
+    // Match object-fit: cover and object-position: 70% center.
+    const earX=(w-iw*scale)*0.7+1230*scale;
+    const earY=(h-ih*scale)*0.5+325*scale;
+    const left=Math.min(w-bubble.offsetWidth-12,earX+12);
+    const top=Math.max(112,earY-bubble.offsetHeight+25);
+    bubble.style.setProperty('--ear-bubble-left',left+'px');
+    bubble.style.setProperty('--ear-bubble-top',top+'px');
+  }
+  image.addEventListener('load',placeBubble);
+  window.addEventListener('resize',placeBubble);
+  new ResizeObserver(placeBubble).observe(hero);
+  if(document.fonts)document.fonts.ready.then(placeBubble);
+  placeBubble();
+})();
+</script>
+<script src="/assets/yummy-copy.js?v=20261220-beta" defer></script>
+<script src="/assets/languages.js?v=20261221-games-categories-v2" defer></script>
+<script src="assets/site-music.js?v=20261215-smooth-v2" defer></script>
+<dialog class="pop-dialog" id="news-dialog" aria-labelledby="news-title">
+<div class="pop-card">
+<button class="pop-close" type="button" data-news-close aria-label="Close">×</button>
+<div class="pop-hero" aria-hidden="true"><span class="pop-glow"></span><div class="duo" data-duo="pop"><span class="duo-ground"></span><div class="sprite sprite-momo" data-sprite="momo"><img src="assets/img/sprites/momo-idle.webp" width="360" height="638" alt="" loading="lazy"></div><div class="sprite sprite-bibi" data-sprite="bibi"><img src="assets/img/sprites/bibi-idle.webp" width="260" height="348" alt="" loading="lazy"></div></div></div>
+<div class="pop-body">
+<div id="pop-form-panel">
+<span class="pop-badge" data-news="1">STAY IN THE LOOP</span>
+<h2 id="news-title" data-news="2">More Momo adventures await!</h2>
+<p class="pop-desc" data-news="3">Register for game updates, new releases and future testing opportunities.</p>
+<p class="pop-offer" data-news="4">Selected testers may receive a free download or promo code for a future game. Invitations depend on availability; registering does not guarantee selection or a free game.</p>
+<form id="pop-form" novalidate>
+<div class="pop-field"><label for="news-email" data-news="5">Parent or guardian’s email</label><p class="pop-help" id="news-email-help" data-news="6">Enter an email you check regularly. Android and Apple families are welcome.</p><input id="news-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="news-email-help" placeholder="name@example.com"></div>
+<fieldset class="pop-field" id="news-platform-field"><legend data-news="21">Which devices does your family use?</legend><p class="pop-help" data-news="22">Select at least one. You can choose both.</p><div class="pop-chips"><label><input type="checkbox" name="platforms" value="android"><span data-news="23">Android</span></label><label><input type="checkbox" name="platforms" value="ios"><span data-news="24">iPhone / iPad (iOS)</span></label></div></fieldset>
+<label class="pop-check"><input id="news-tester" type="checkbox" name="futureTester"><span data-news="7">I’d like to be considered as a tester for future Momo games. (Optional)</span></label>
+<p class="pop-help" data-news="29">If you opt in to testing: we’ll use your Google Play email for eligible closed tests of Momo games that are not yet public, or email available TestFlight invitations for iOS. Access may take time; you must accept each invitation yourself.</p><div id="news-google-field" class="pop-ack" hidden><p class="pop-help" data-news="26">Android testers: use the email linked to your Google Play account.</p><label class="pop-check"><input type="checkbox" name="googlePlayEmailConfirmed"><span data-news="27">I confirm this email is linked to the Google Play account used for testing.</span></label></div>
+<label class="pop-check"><input id="news-consent" type="checkbox" name="consent" required><span data-news="8">I am a parent or guardian aged 18 or older, and I agree to receive Momo Kids Lab game news, updates and any testing invitations I have requested.</span></label>
+<details class="pop-ack"><summary data-news="9">Registration privacy</summary><p class="pop-help" data-news="10">Your email, tester preference and language are sent through FormSubmit to Momokidslab@gmail.com to manage these messages. No child’s personal information is requested. You can unsubscribe or request deletion by emailing us.</p><p class="pop-help" data-news="20">You can unsubscribe at any time by contacting Momokidslab@gmail.com.</p></details>
+<div class="pop-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div id="news-status" class="pop-status" role="alert" hidden></div>
+<button class="btn btn-sun pop-submit" type="submit" id="news-submit" data-news="0">Register</button>
+<p class="pop-foot" data-news="11">Free to register · No purchase required</p>
+</form>
+<button class="pop-later" type="button" data-news-close data-news="12">Maybe later</button>
+</div>
+<div id="pop-done-panel" hidden><h2 id="news-done-title" tabindex="-1" data-news="17">Thank you for registering!</h2><p data-news="18">We’ll email you about game updates and new releases. If you requested testing opportunities, we may contact you when a suitable game is ready. Please check your inbox and spam folder.</p><p class="pop-help" data-news="19">Tester invitations and free downloads are subject to availability.</p><button class="btn btn-sun" type="button" data-news-close data-news="13">Close</button></div>
+</div></div></dialog>
+<script src="assets/news-popup.js?v=20261202-platform-testing" defer></script>
+<script src="/assets/dreamy-beta.js?v=20261211-limited-tester" defer></script>
+<script src="/assets/yummy-beta.js?v=20261220-beta" defer></script>
+<script src="/assets/trailer-motion.js?v=20261211-click-motion" defer></script>
+<script src="/assets/momo-tv.js?v=20261214-media-final" defer></script>
 <script src="/assets/mobile-nav.js?v=20261214-mobile-menu" defer></script>
-<script src="/assets/nav-active.js?v=20261221-a" defer></script>
-</body></html>
+<script src="/assets/game-previews.js?v=20261214-final" defer></script><script src="/assets/game-details.js?v=20261220-beta" defer></script><script src="/assets/nav-active.js?v=20261221-scroll-games-v2" defer></script></body>
+</html>
+
+
