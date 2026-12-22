@@ -20,7 +20,7 @@
   var path=location.pathname.replace(/\/+$/,'/')||'/';
   var current='';
   if(path==='/games/')current='games';
-  else if(/^\/(math-island|puzzle-world|dreamy-puzzleland|yummy-world)\//.test(path))current='games';
+  else if(/^\/(math-island|puzzle-world|dreamy-puzzleland|yummy-world|mathtopia)\//.test(path))current='games';
   else if(path==='/bedtime-story/')current='stories';
   else if(path==='/') current=activeSection;
   links.forEach(function(link){
