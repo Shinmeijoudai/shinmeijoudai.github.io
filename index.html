@@ -14,7 +14,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" as="image" href="assets/img/hero.webp">
-<link rel="stylesheet" href="assets/site.css?v=20261221-games-categories">
+<link rel="stylesheet" href="assets/site.css?v=20261221-mathtopia-modal-icons">
 <link rel="stylesheet" href="assets/immersive.css?v=20261126-immersive">
 <link rel="stylesheet" href="/assets/dreamy-beta.css?v=20261211-beta">
 <link rel="stylesheet" href="/assets/yummy-beta.css?v=20261220-beta">
@@ -137,11 +137,11 @@
     </div>
 
     <div class="momo-game-type-grid" aria-label="Game connectivity types">
-      <div class="momo-type-card offline"><span class="momo-type-icon" aria-hidden="true">🌤️</span><div><h3>100% Offline Games</h3><p>Play and learn without Wi-Fi. Great for trips and quiet time.</p></div></div>
-      <div class="momo-type-card hybrid"><span class="momo-type-icon" aria-hidden="true">👨‍👩‍👧</span><div><h3>Offline + Optional Online</h3><p>Practice offline, then connect for friendly family challenges when available.</p></div></div>
+      <div class="momo-type-card offline"><img class="momo-type-icon" src="/assets/img/icons/momo-offline.svg" alt="" width="72" height="72"><div><h3>100% Offline Games</h3><p>Play and learn without Wi-Fi. Great for trips and quiet time.</p></div></div>
+      <div class="momo-type-card hybrid"><img class="momo-type-icon" src="/assets/img/icons/momo-hybrid.svg" alt="" width="72" height="72"><div><h3>Offline + Optional Online</h3><p>Practice offline, then connect for friendly family challenges when available.</p></div></div>
     </div>
 
-    <h3 class="momo-category-heading offline" id="offline-games-heading"><span aria-hidden="true">☁️</span> <span>100% Offline Games</span></h3>
+    <h3 class="momo-category-heading offline" id="offline-games-heading"><img class="momo-heading-icon" src="/assets/img/icons/momo-offline.svg" alt="" width="40" height="40"> <span>100% Offline Games</span></h3>
     <div class="grid-2 game-grid" aria-labelledby="offline-games-heading">
       <article class="card">
         <div class="card-media game-preview" data-preview-video="8XTjZ3HhFVI"><div class="game-preview-stage"><img src="assets/img/act-add.webp" alt="Momo and her buddy ride a friendly green dragon past floating islands with apples and plus signs" loading="lazy" width="768" height="512"><button class="game-preview-play" type="button" aria-label="Play Momo Math Island preview" data-preview-label="Play Momo Math Island preview"><img src="/assets/img/youtube-play-red.webp" width="80" height="80" alt=""></button></div>
@@ -199,23 +199,15 @@
     </div>
 
     <div class="momo-mathtopia-section" id="mathtopia">
-      <h3 class="momo-category-heading hybrid" id="mathtopia-heading"><span aria-hidden="true">💕</span> <span>Offline + Online Games</span></h3>
+      <h3 class="momo-category-heading hybrid" id="mathtopia-heading"><img class="momo-heading-icon" src="/assets/img/icons/momo-family.svg" alt="" width="40" height="40"> <span>Offline + Online Games</span></h3>
       <article class="momo-mathtopia-card" aria-labelledby="mathtopia-title">
         <img src="assets/img/hero.webp" alt="Momo and Bibi on a floating island, placeholder artwork for Momo Mathtopia" width="1536" height="1024" loading="lazy">
         <div class="momo-mathtopia-content">
           <div class="momo-mathtopia-title-row"><h4 id="mathtopia-title">Momo Mathtopia</h4><span class="momo-coming">Coming Soon</span></div>
           <p>Practice math offline, or join optional friendly challenges with friends and family when online play launches.</p>
-          <div class="momo-modes"><span>🎮 Play Offline — Practice &amp; Learn</span><span>👨‍👩‍👧 Play Online — Planned</span></div>
+          <div class="momo-modes"><span><img src="/assets/img/icons/momo-offline.svg" alt="" width="30" height="30"> Play Offline — Practice &amp; Learn</span><span><img src="/assets/img/icons/momo-online.svg" alt="" width="30" height="30"> Play Online — Planned</span></div>
           <p class="momo-mathtopia-age">Ages 3+</p>
-          <details class="momo-mathtopia-details">
-            <summary class="btn btn-cloud">More Details ›</summary>
-            <div class="momo-mathtopia-expanded">
-              <p><strong>What is it?</strong> A playful math adventure for counting, number puzzles and friendly challenges.</p>
-              <p><strong>How it works:</strong> Practice on your own without internet. Optional online games with friends and family are planned.</p>
-              <p><strong>Why play?</strong> Build math confidence, problem-solving and teamwork at your own pace.</p>
-              <p class="momo-mathtopia-note">Online play is planned, not yet available. Parent controls and privacy details will be announced before launch.</p>
-            </div>
-          </details>
+          <a class="btn btn-cloud momo-mathtopia-more" data-game-details="mathtopia" data-game-name="Momo Mathtopia" href="/mathtopia/">More Details ›</a>
         </div>
       </article>
     </div>
@@ -405,7 +397,7 @@ document.querySelectorAll('.outfit').forEach(function (btn) {
 <script src="/assets/trailer-motion.js?v=20261211-click-motion" defer></script>
 <script src="/assets/momo-tv.js?v=20261214-media-final" defer></script>
 <script src="/assets/mobile-nav.js?v=20261214-mobile-menu" defer></script>
-<script src="/assets/game-previews.js?v=20261214-final" defer></script><script src="/assets/game-details.js?v=20261220-beta" defer></script><script src="/assets/nav-active.js?v=20261221-scroll-games-v3" defer></script></body>
+<script src="/assets/game-previews.js?v=20261214-final" defer></script><script src="/assets/game-details.js?v=20261221-mathtopia-popup" defer></script><script src="/assets/nav-active.js?v=20261221-scroll-games-v3" defer></script></body>
 </html>
 
 
