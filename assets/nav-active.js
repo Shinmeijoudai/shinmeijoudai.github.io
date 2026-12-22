@@ -54,6 +54,21 @@
     routeTo(section,true);
    });
   });
+  // Also catch "Explore our games" and footer section links, not only header tabs.
+  // The address stays clean while preserving normal anchor links as a fallback.
+  Array.from(document.querySelectorAll('a[href]')).forEach(function(link){
+   if(link.closest('.nav-links'))return;
+   var raw=link.getAttribute('href')||'';
+   var target;
+   try{target=new URL(link.href,location.href);}catch(_){return;}
+   var section=Object.keys(menuSections).find(function(key){return '#'+menuSections[key]===target.hash;});
+   if(!section || target.origin!==location.origin || !['/','/games/'].includes(target.pathname))return;
+   link.addEventListener('click',function(event){
+    if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    routeTo(section,true);
+   });
+  });
   window.addEventListener('popstate',function(){
    if(location.pathname==='/games/'){activeSection='games';render();scrollToSection('games',true);}
    else if(location.pathname==='/'){
