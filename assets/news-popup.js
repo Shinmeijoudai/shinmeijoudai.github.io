@@ -67,7 +67,7 @@ submissionId:submissionId||window.MomoSignup.newId(),
 elapsedMs:Date.now()-openedAt,
 website:form.elements.namedItem('website').value,
 turnstileToken:tsWidget?tsWidget.token():''
-},{signal:controller.signal});
+},{signal:controller.signal,widget:tsWidget});
 if(!result.ok){if(tsWidget)tsWidget.reset();throw new Error('Submission not confirmed');}
 panel.hidden=true;done.hidden=false;dialog.querySelector('#news-done-title').focus();
 if(window.MomoSprites)window.MomoSprites.act(dialog,'cheer');
