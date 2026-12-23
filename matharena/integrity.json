@@ -1,0 +1,24 @@
+{
+ "kitVersion": "1.0.0",
+ "game": "Momo Mathtopia Math Arena — Web Basic Mode (website)",
+ "builtAt": "2026-12-23T21:44:42.268Z",
+ "minified": true,
+ "files": {
+  "basic.css": "3c8b4a37e703e50a28707b4f08b684664f1d69db31d7c7105b099a4d58fcfd7a",
+  "basic.js": "ddb86502422ef5c08a4d96c081403a36ced41e91f41659924636c73a77df1370",
+  "img/basket.webp": "7bedeba99f4798e97b5a21f8c96a126a910532d1c76dd04374a95d7d4c26e40f",
+  "img/berry.webp": "4d2554bf1dd7f7433e119dca4339d4a0c2ad3b0a8cc0a4ad140ece6b7f17d3e1",
+  "img/bibi.webp": "af87257cf273dd0a16b867324b7a0a6de1ee648ac668b2dea8d20c9d5b533f12",
+  "img/courtyard.webp": "068cb74ace73aedebe4955e17b3db5ee94eadf58fc2ffe6ff7cf354020c00786",
+  "img/lantern-lit.webp": "5cfe9e98f19926902258629d7642e501ed88f451d215d0d9d7fe9cc59ca8ff06",
+  "img/lilypad.webp": "5b9e2ca3f73093928a5a1eb14f4ecd515712dc4aa3a64f4f5f07b637a50b0bd8",
+  "img/logo.webp": "f34ef76ffb1e7840155316509c1966682e340cf6bc2a4d8f63b49e9637d91ced",
+  "img/momo.webp": "0f42bc51ee66ab4f34957f84b85257976ed5bd103ab490e5bf279930a45c7349",
+  "img/pancake.webp": "dc994d4130ea54fbd8dd426f6942d323aa99875aac35afc205209745a2f96d8e",
+  "img/pebble.webp": "d71ed6bd5c0f42b0fbc1bf19cf1d7d8e3364181a8f41c5d9281e4067eafef620",
+  "img/shell.webp": "43800a80f5d5be04ee8f83576ec518f4e15f2486e73801727133bf456f6120f4",
+  "img/star.webp": "b23e8f9e2fc17bc22f13785054466b3652f0aad5f3cc38c8e4442dc60ee2e5be",
+  "img/stone.webp": "d5d56db3585d34604711c27059d1ffaab3e8ce7d32018aa8f06968cd1a5ff705",
+  "index.html": "432b63ff73262fb6106b8b1d1ad1b4b1b5b53c30694e5671d4fd0e6d19ef1664"
+ }
+}
