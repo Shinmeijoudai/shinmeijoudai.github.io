@@ -1,7 +1,7 @@
 /* Momo Kids Lab registration pop-up.
    Sends the same data as the registration site's own form to its API, so
    registrations are saved and the notification email still reaches
-   Momokidslab@gmail.com. Needs the registration site's ALLOWED_ORIGINS
+   the studio inbox (set on the registration site, never in this page). Needs the registration site's ALLOWED_ORIGINS
    setting to include https://momokidslab.com. */
 (function () {
   'use strict';
