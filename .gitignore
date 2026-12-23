@@ -22,3 +22,8 @@ Claude outputs/
 !privacy-policy.md
 *.csv
 *.zip
+# Security round 2 (S-24): internal tooling lives in the private repo momokidslab-site-internal
+/docs/
+/tools/
+/tests/
+*.py

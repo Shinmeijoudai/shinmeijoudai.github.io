@@ -1,1 +1,0 @@
-{"private":true,"scripts":{"test":"node library-state.cjs"},"devDependencies":{"jsdom":"31.3.0"}}
