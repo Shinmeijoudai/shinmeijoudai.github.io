@@ -286,7 +286,7 @@
   "a/ui/voice_off.webp": "e9f45dd8a1d503cf4a34b4bfbe4dbf862845c27951e353d3e1a2d8d6a42a6744",
   "a/ui/voice_on.webp": "dbb7bf6d7d0c95e846af92480f79f487c8461ea02ef6ab25305cc5c3010d3fca",
   "game.css": "431eed3d1e2a19f0aab6e537389098f8d984f6b28dbd7d00161cc83a112ab1cd",
-  "game.js": "2c29acc1b30ce0dfa639ebd3e11ffe2be91719d936e646001af94df431c10059",
-  "index.html": "f772bef293d570256bed84c906d9e0701f1c2416634f03012852f8b39285dcc8"
+  "game.js": "ea0862ce2cbb55ca2fc4c8ab82faec0e2725f4d38c8555a0ebdc45a7aad3ed6d",
+  "index.html": "7cba7ac05f1a4f53a0d596462229523cd7c0c4a00cd1b7911a1c262b78106c51"
  }
 }
