@@ -44,3 +44,8 @@
   min-width:150px;
 }
 .gi-page .gi-actions .app-store-badge .asb-text {display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+
+/* 2026-12-29 Momo picture icons in the learning and promise lists */
+.gi-page img.gi-custom-icon{display:block;box-sizing:border-box;flex:0 0 54px;width:54px;height:54px;padding:3px;border:1px solid #ead9b5;border-radius:14px;background:#fff3d8;object-fit:contain}
+.gi-page .gi-promises img.gi-custom-icon{flex:0 0 34px;width:34px;height:34px;padding:2px;border-radius:9px}
+@media(max-width:750px){.gi-page .gi-promises img.gi-custom-icon{flex-basis:32px;width:32px;height:32px}}
