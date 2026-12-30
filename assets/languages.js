@@ -119,6 +119,7 @@ const translations = {
     "zh-CN": "家长专区",
     "ja": "保護者の方へ"
   },
+  "Join Testers": {"es":"Únete como tester","th":"สมัครเป็นผู้ทดสอบ","zh-CN":"成为测试者","ja":"テスターに参加"},
   "Contact": {
     "es": "Contacto",
     "th": "ติดต่อ",
