@@ -477,3 +477,14 @@ body.beta-open{overflow:hidden}
 .momo-category-heading{display:block;width:100%;box-sizing:border-box}
 .momo-category-heading .momo-heading-icon{width:48px;height:48px;margin:-6px 8px -6px 0}
 @media(max-width:750px){.momo-category-heading .momo-heading-icon{width:38px;height:38px;margin:-4px 6px -4px 0}}
+
+/* Game type cards jump to their game lists */
+a.momo-type-card{text-decoration:none;color:#133d65;cursor:pointer;transition:transform .15s,box-shadow .15s}
+a.momo-type-card:hover{transform:translateY(-3px);box-shadow:0 8px 0 #c7e3f8;color:#133d65}
+a.momo-type-card.hybrid:hover{box-shadow:0 8px 0 #f9d5e6}
+a.momo-type-card:focus-visible{outline:3px solid #1e88e5;outline-offset:4px}
+a.momo-type-card > div{flex:1}
+.momo-type-go{flex-shrink:0;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;color:#359eed;box-shadow:0 3px 0 #c7e3f8}
+a.momo-type-card.hybrid .momo-type-go{color:#f363a4;box-shadow:0 3px 0 #f9d5e6}
+#offline-games-heading,#mathtopia{scroll-margin-top:24px}
+@media(max-width:750px){.momo-type-go{width:34px;height:34px}}
