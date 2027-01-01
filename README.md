@@ -18,6 +18,7 @@ Website for **Momo Kids Lab**: educational games where kids play and learn basic
 - `momo-math-island/index.html` – Momo Math Island game page
 - `momo-puzzle-world/`, `momo-yummy-world/`, `momo-dreamy-puzzleland/` – privacy-policy links for those games (open the shared policy)
 - `assets/site.css` – shared styles; `assets/img/` – game art; `assets/fonts/` – Fredoka (self-hosted, OFL)
+- `mathtopia/play/` – Momo Mathtopia free demo (levels 1-10). Built from the private game source; do not edit by hand. `online.json` there is the on/off switch for online play.
 - No third-party scripts, fonts or trackers are loaded.
 
 ## Privacy Policy
